@@ -488,6 +488,14 @@
     "constituency": "Cavan-Monaghan",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Brendan Smith",
+        "department": "Rural",
+        "heading": "Men's Sheds",
+        "question": "90. Deputy Brendan Smith asked the Minister for Rural and Community Development and the Gaeltacht the proposed funding for organisations (details supplied) in 2027, taking into account the outcome of the streamlining of the application process. [85398/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/90/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Brendan Smith",
         "department": "Agriculture",
@@ -958,14 +966,6 @@
         "heading": "Departmental Strategies",
         "question": "86. Deputy Matt Carthy asked the Minister for Justice, Home Affairs and Migration whether the forthcoming national migration and integration strategy will include consideration of an all-island approach to the management of migration. [83233/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/86/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Matt Carthy",
-        "department": "Children",
-        "heading": "Disability Services",
-        "question": "723. Deputy Matt Carthy asked the Minister for Children, Disability and Equality the current capacity of HSE-funded disability day services in counties Cavan and Monaghan; the current number awaiting access to day services; and the additional resources being considered to improve access, particularly in rural communities. [83567/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/723/"
       }
     ]
   },
@@ -1458,6 +1458,46 @@
     "constituency": "Cork East",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "James O'Connor",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "8. Deputy James O'Connor asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [69906/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/8/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "James O'Connor",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "29. Deputy James O'Connor asked the Taoiseach when the new Cabinet committee on AI will meet next. [82785/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/29/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "James O'Connor",
+        "department": "Rural",
+        "heading": "Men's Sheds",
+        "question": "99. Deputy James O'Connor asked the Minister for Rural and Community Development and the Gaeltacht if he will update on the funding provided to men's sheds. [85407/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/99/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Liam Quaide",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "2. Deputy Liam Quaide asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions. [84441/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/2/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Liam Quaide",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "21. Deputy Liam Quaide asked the Taoiseach When the new Cabinet committee on AI will next meet. [84448/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/21/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "James O'Connor",
         "department": "Education",
@@ -1896,52 +1936,20 @@
         "heading": "Child and Family Agency",
         "question": "904. Deputy Pat Buckley asked the Minister for Health the number of referrals made by HSE hospitals and HSE-funded healthcare facilities to Tusla in each of the years 2021 to 2026, broken down by hospital and year; the number of such referrals involving children with disabilities, complex medical needs or additional needs; whether any referrals occurred following a formal complaint, disagreement over treatment or repeated requests by parents for further medical assessment; and if she will make a statement on the matter. [81235/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/904/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Pat Buckley",
-        "department": "Health",
-        "heading": "Child and Family Agency",
-        "question": "925. Deputy Pat Buckley asked the Minister for Health to outline the national policies, clinical guidelines and decision-making procedures governing referrals by hospital staff to Tusla; whether a referral requires approval from a designated liaison person or senior clinician; the documentation that must be recorded; and the way in which hospitals ensure that the statutory threshold for reporting child protection concerns is appropriately applied. [81239/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/925/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Pat Buckley",
-        "department": "Health",
-        "heading": "Child Protection",
-        "question": "923. Deputy Pat Buckley asked the Minister for Health the independent review mechanisms available to parents who consider a hospital made an inappropriate or unfounded referral concerning their child to Tusla; whether parents can request an examination of the circumstances and rationale for such a referral; the remedies that are available where procedures were not followed; and whether she will consider strengthening independent oversight of these decisions. [81245/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/923/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Pat Buckley",
-        "department": "Health",
-        "heading": "Child Protection",
-        "question": "924. Deputy Pat Buckley asked the Minister for Health whether the HSE has assessed the potential for child protection referral procedures to be misused, or perceived as being misused, in circumstances where parents challenge clinical decisions, seek second opinions, request specialist referrals or make formal complaints about the care provided to their children; and the protections that are in place to ensure that parents can exercise these rights without fear of adverse consequences. [81242/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/924/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Pat Buckley",
-        "department": "Health",
-        "heading": "Child Protection",
-        "question": "926. Deputy Pat Buckley asked the Minister for Health the safeguards in place to ensure that parents advocating for children with disabilities, complex medical conditions or additional needs are not subjected to inappropriate child protection referrals arising from disagreements with healthcare professionals; whether hospitals are required to distinguish between genuine child protection concerns and parental dissatisfaction with medical care; and the independent oversight that exists in relation to such referrals. [81238/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/926/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Pat Buckley",
-        "department": "Health",
-        "heading": "Health Service Executive",
-        "question": "908. Deputy Pat Buckley asked the Minister for Health whether the HSE recognises the potential chilling effect on parental advocacy where families fear that challenging medical decisions or pursuing complaints could result in a referral to Tusla; whether any assessment of this issue has been undertaken; and the measures being considered to ensure that families of children with complex medical and additional needs can advocate for appropriate care without fear of unjustified repercussions. [81250/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/908/"
       }
     ]
   },
   {
     "constituency": "Cork North-Central",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Colm Burke",
+        "department": "Rural",
+        "heading": "Departmental Funding",
+        "question": "92. Deputy Colm Burke asked the Minister for Rural and Community Development and the Gaeltacht to confirm when awards under the community centre investment fund are to be announced and whether options for new builds will be considered in the next iteration of the scheme. [84693/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/92/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Colm Burke",
@@ -2413,14 +2421,6 @@
         "heading": "School Curriculum",
         "question": "434. Deputy Eoghan Kenny asked the Minister for Education and Youth the steps she is taking to ensure every child receives classroom-based water safety education. [83136/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/434/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Eoghan Kenny",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "469. Deputy Eoghan Kenny asked the Minister for Education and Youth to provide a break-down of the costs for a primary and post primary child for use of school transport and maximum per family for the academic year 26/27 and 27/28. [83582/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/469/"
       }
     ]
   },
@@ -3398,6 +3398,22 @@
     "constituency": "Cork South-West",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Michael Collins",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "18. Deputy Michael Collins asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [85299/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/18/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Michael Collins",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "36. Deputy Michael Collins asked the Taoiseach when the new Cabinet committee on AI will meet next. [85302/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/36/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Holly Cairns",
         "department": "Health",
@@ -3860,22 +3876,6 @@
         "heading": "Arts Funding",
         "question": "536. Deputy Holly Cairns asked the Minister for Culture, Communications and Sport further to Parliamentary Question No. 69926/26, the estimated timeframe for when applicants to the basic income for the arts will be informed as to whether or not they will receive the payment; and to provide an estimated timeframe for the issuing of the first payment. [73421/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/536/"
-      },
-      {
-        "date": "2026-10-20",
-        "deputy": "Holly Cairns",
-        "department": "Justice",
-        "heading": "Departmental Functions",
-        "question": "715. Deputy Holly Cairns asked the Minister for Justice, Home Affairs and Migration the status of the transfer of responsibility for the Multi-Unit Developments Act 2011 from the Department of Justice to the Department of Housing, Local Government and Heritage; and to provide a timeline for the completion the transfer. [73967/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/715/"
-      },
-      {
-        "date": "2026-10-20",
-        "deputy": "Holly Cairns",
-        "department": "Health",
-        "heading": "Departmental Funding",
-        "question": "979. Deputy Holly Cairns asked the Minister for Health to detail the precise funding allocation which will be provided for the Understanding and Managing Adult ADHD programme for 2027; to provide details on when she said funding will be confirmed and communicated to the programme; and whether she would consider the introduction of multi-annual funding for the programme. [73961/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/979/"
       }
     ]
   },
@@ -4368,6 +4368,38 @@
     "constituency": "Dublin Bay North",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Barry Heneghan",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "3. Deputy Barry Heneghan asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [84861/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/3/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Barry Heneghan",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "23. Deputy Barry Heneghan asked the Taoiseach when the new Cabinet committee on AI will meet next. [84862/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/23/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Barry Heneghan",
+        "department": "Rural",
+        "heading": "Oideachas trí Ghaeilge",
+        "question": "120. D'fhiafraigh Deputy Barry Heneghan den Minister for Rural and Community Development and the Gaeltacht maidir leis an bPlean Gníomhaíochta do Sheirbhísí Poiblí Gaeilge 2026-2028 ina ndeirtear go gcuirfear cláir phrintíseachta trí Ghaeilge ar fáil agus go mbeidh modúl feasachta ar chearta teanga mar chuid de chúrsaí ollscoile a bhaineann leis an tseirbhís phoiblí ó 2026 ar aghaidh; anois agus deireadh 2026 buailte linn, cén dul chun cinn atá déanta ar na gealltanais seo. [85401/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/120/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Naoise Ó Muirí",
+        "department": "Rural",
+        "heading": "Dormant Accounts Fund",
+        "question": "96. Deputy Naoise Ó Muirí asked the Minister for Rural and Community Development and the Gaeltacht to provide details of the Dormant Accounts Fund action plan for 2027. [85307/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/96/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Barry Heneghan",
         "department": "Further and Higher Education",
@@ -4814,38 +4846,6 @@
         "heading": "Legislative Reviews",
         "question": "645. Deputy Naoise Ó Muirí asked the Minister for Justice, Home Affairs and Migration for an update on the review of section 111 of the Children Act 2001, relating to parental supervision orders; and whether any legislative changes are being considered as part of the forthcoming Youth Justice Strategy 2027. [83591/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/645/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Naoise Ó Muirí",
-        "department": "Justice",
-        "heading": "Online Safety",
-        "question": "123. Deputy Naoise Ó Muirí asked the Minister for Justice, Home Affairs and Migration the number of reported online fraud and scam offences in each of the past three years. [83257/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/123/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Naoise Ó Muirí",
-        "department": "Health",
-        "heading": "Public Sector Pay",
-        "question": "739. Deputy Naoise Ó Muirí asked the Minister for Health if she is aware of reports (details supplied) regarding newly qualified nurses salary increases. [82649/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/739/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Naoise Ó Muirí",
-        "department": "Education",
-        "heading": "Schools Building Projects",
-        "question": "467. Deputy Naoise Ó Muirí asked the Minister for Education and Youth the amount allocated for a school (details supplied) under the summer works scheme in the most recent tranche. [83576/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/467/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Tom Brabazon",
-        "department": "Health",
-        "heading": "Health Services Staff",
-        "question": "801. Deputy Tom Brabazon asked the Minister for Health when St. James’s Hospital expects to process retrospective payments dating back to 1 September 2025 for post-registration graduate nursing shifts and the 80% Intern Nurse rate, including applicable Sunday, night and public holiday premiums. [82903/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/801/"
       }
     ]
   },
@@ -7278,6 +7278,22 @@
     "constituency": "Dublin North-West",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Paul McAuliffe",
+        "department": "Rural",
+        "heading": "Community Development Projects",
+        "question": "94. Deputy Paul McAuliffe asked the Minister for Rural and Community Development and the Gaeltacht to outline if he intends to expand the SÍOL programme following its announcement earlier in 2026. [85233/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/94/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Paul McAuliffe",
+        "department": "Rural",
+        "heading": "Community Development Projects",
+        "question": "108. Deputy Paul McAuliffe asked the Minister for Rural and Community Development and the Gaeltacht following the announcement of the SÍOL programme earlier in 2026, if he will outline the programme's progress to date; and whether he intends to amend or expand it to other areas. [85234/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/108/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Paul McAuliffe",
         "department": "Culture",
@@ -7740,22 +7756,6 @@
         "heading": "Artists' Remuneration",
         "question": "978. Deputy Rory Hearne asked the Minister for Culture, Communications and Sport when the remaining cohort of applicants for the new basic income for the arts scheme will be notified of the outcome of their application; and the number of applicants still waiting to be informed of the outcome of their application. [77543/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/978/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Rory Hearne",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "1034. Deputy Rory Hearne asked the Minister for Housing, Local Government and Heritage the amount of accelerated CALF approved in 2026; the number of individual projects approved; and the number of AHBs these projects relate to, in tabular form. [75561/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1034/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Rory Hearne",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "1038. Deputy Rory Hearne asked the Minister for Housing, Local Government and Heritage the amount of accelerated CALF repaid for projects that received funds but subsequently did not commence for the years 2015 to 2025, in tabular form. [75560/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1038/"
       }
     ]
   },
@@ -8733,6 +8733,22 @@
     "constituency": "Dublin South-West",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Paul Murphy",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "10. Deputy Paul Murphy asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions. [81021/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/10/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Paul Murphy",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "31. Deputy Paul Murphy asked the Taoiseach when the new Cabinet committee on AI will next meet. [82945/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/31/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "John Lahart",
         "department": "Foreign",
@@ -9195,28 +9211,36 @@
         "heading": "Housing Policy",
         "question": "193. Deputy Paul Murphy asked the Minister for Housing, Local Government and Heritage the rationale behind the proposal to merge social and cost rental housing; if it will lead to increased rents for council and HAP tenants; and if he will make a statement on the matter. [82049/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/193/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Paul Murphy",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "446. Deputy Paul Murphy asked the Minister for Justice, Home Affairs and Migration to outline the criteria and assessment process used in the awarding and renewal of contracts for IPAS accommodation centres; the weighting that is given to accommodation capacity and the number of available bed spaces compared with the quality and suitability of accommodation, reception conditions and safeguarding provisions; to specify the minimum standards that must be met before a contract is awarded; the way in which compliance with these standards is assessed and monitored, particularly in centres that do not fall under the remit of HIQA; and if he will make a statement on the matter. [82189/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/446/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Paul Murphy",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "447. Deputy Paul Murphy asked the Minister for Justice, Home Affairs and Migration when, and according to what process, additional IPAS accommodation centres will come within the remit of HIQA; and if he will make a statement on the matter. [82188/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/447/"
       }
     ]
   },
   {
     "constituency": "Dublin West",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Roderic O'Gorman",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "14. Deputy Roderic O'Gorman asked the Taoiseach his views on the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [85271/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/14/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Roderic O'Gorman",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "35. Deputy Roderic O'Gorman asked the Taoiseach when the new Cabinet committee on AI will meet next. [85272/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/35/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Ruth Coppinger",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "12. Deputy Ruth Coppinger asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions. [83151/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/12/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Emer Currie",
@@ -9672,36 +9696,28 @@
         "heading": "Disability Services",
         "question": "694. Deputy Roderic O'Gorman asked the Minister for Children, Disability and Equality the number of WTE occupational therapists posts filled at Blanchardstown children's disability network team as of 11 November 2026, in tabular form. [82595/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/694/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Roderic O'Gorman",
-        "department": "Transport",
-        "heading": "Electric Vehicles",
-        "question": "225. Deputy Roderic O'Gorman asked the Minister for Transport for an update on his Department’s post-completion evaluation of the ICE2EV pilot scrappage scheme; the expected completion date of the evaluation; any preliminary findings regarding the scheme’s performance; and the anticipated timeline for a decision on whether to expand or repeat the scheme. [82513/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/225/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Roderic O'Gorman",
-        "department": "Public Expenditure",
-        "heading": "Environmental Policy",
-        "question": "337. Deputy Roderic O'Gorman asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation in regard to the use of herbicides under the arterial drainage maintenance scheme; to state the number of litres of herbicides that were used under the scheme; the cost in the last year for which figures are available; and if he will make a statement on the matter. [82593/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/337/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Roderic O'Gorman",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "488. Deputy Roderic O'Gorman asked the Minister for Housing, Local Government and Heritage on foot of the analysis by a campaign group (details supplied) that suggests up to €1.5 billion of local authority funds dedicated to housing were unspent, the action he intends to take on foot of the report. [82586/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/488/"
       }
     ]
   },
   {
     "constituency": "Dún Laoghaire",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Richard Boyd Barrett",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "9. Deputy Richard Boyd Barrett asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [81004/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/9/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Richard Boyd Barrett",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "30. Deputy Richard Boyd Barrett asked the Taoiseach when the new Cabinet committee on AI will meet next. [82943/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/30/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Barry Ward",
@@ -10165,28 +10181,20 @@
         "heading": "Social Welfare Payments",
         "question": "552. Deputy Barry Ward asked the Minister for Social Protection the basis for requiring the financial information of all adults in the household of someone applying for Jobseeker's Benefit and other social welfare supports, particularly in cases where the people in question maintain independent finances for any reason (details supplied). [83145/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/552/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Barry Ward",
-        "department": "Finance",
-        "heading": "Tax Collection",
-        "question": "291. Deputy Barry Ward asked the Tánaiste and Minister for Finance the EU legislative change that would be required in order to put the VAT rate of 23% applied to dog grooming services on par with the 9% VAT rate applied to hairdressing and barbering services; and if this is something being pursued at any level by his Department. [82500/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/291/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Barry Ward",
-        "department": "Education",
-        "heading": "Teaching Qualifications",
-        "question": "410. Deputy Barry Ward asked the Minister for Education and Youth her views on the merits of creating a pathway for people with third level teaching experience to become secondary school teachers through an affordable short term conversion course rather than requiring a full-two year master's programme. [82907/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/410/"
       }
     ]
   },
   {
     "constituency": "Galway East",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Albert Dolan",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "7. Deputy Albert Dolan asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [66611/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/7/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Albert Dolan",
@@ -10658,20 +10666,36 @@
         "heading": "Cabinet Committees",
         "question": "34. Deputy Louis O'Hara asked the Taoiseach when the Cabinet committee on disability will meet next. [75838/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/34/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Louis O'Hara",
-        "department": "Enterprise",
-        "heading": "Consumer Protection",
-        "question": "370. Deputy Louis O'Hara asked the Minister for Enterprise, Tourism and Employment whether his Department can advise of any routes to challenge a decision made through an industry complaints procedure (details supplied); and whether his Department is reviewing the effectiveness of industry complaints procedures. [81331/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/370/"
       }
     ]
   },
   {
     "constituency": "Galway West",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "John Connolly",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "28. Deputy John Connolly asked the Taoiseach when the new Cabinet committee on AI will meet next. [73684/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/28/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Seán Kyne",
+        "department": "Rural",
+        "heading": "Na hOileáin amach ón gCósta",
+        "question": "111. D'fhiafraigh Deputy Seán Kyne den Minister for Rural and Community Development and the Gaeltacht cad iad na pleananna atá ag an Roinn chun feabhas breise a chur ar an inrochtaineacht agus ar an tsábháilteacht ag an gCaladh Mór, Inis Meáin; agus cad é an maoiniú breise atá á bhreithniú nó na hoibreacha bonneagair atá á mbreithniú. [84933/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/111/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Seán Kyne",
+        "department": "Rural",
+        "heading": "Údarás na Gaeltachta",
+        "question": "89. Deputy Seán Kyne asked the Minister for Rural and Community Development and the Gaeltacht the supports currently available through his Department and its agencies for the cumasú programme, whether continued funding and support will be provided for the programme in the coming years; and if he will outline any plans to expand initiatives that encourage female entrepreneurship and enterprise development in Gaeltacht communities. [79459/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/89/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Seán Kyne",
@@ -11127,36 +11151,36 @@
         "heading": "Teaching Qualifications",
         "question": "474. Deputy John Connolly asked the Minister for Education and Youth if a committee (details supplied) established following teacher's unions raising a number of claims in relation to incremental credit including the recognition of private teaching service outside of the EU has considered such claims. [81568/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/474/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Mairéad Farrell",
-        "department": "Culture",
-        "heading": "Broadband Infrastructure",
-        "question": "98. Deputy Mairéad Farrell asked the Minister for Culture, Communications and Sport to provide an update on the rollout of the National Broadband Plan in County Galway; and if a schedule of the rollout will be published to give residents clarity on the timeframe for fibre broadband in their area. [80827/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/98/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Mairéad Farrell",
-        "department": "Children",
-        "heading": "Disability Services",
-        "question": "707. Deputy Mairéad Farrell asked the Minister for Children, Disability and Equality if funding is available for residential disability services to be administered by Corlann at Cúlgharraí, Rahoon, Galway; and to provide an update on the business case in relation to same. [80833/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/707/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Mairéad Farrell",
-        "department": "Climate",
-        "heading": "Fishing Industry",
-        "question": "202. Deputy Mairéad Farrell asked the Minister for Climate, Energy and the Environment if his officials ever issued Section 14 Authorisations (Ministerial Consent for ARCs) to Inland Fisheries Ireland (IFI) under the Fisheries (Consolidation) Act 1959 since July 2010 for the stocking or restocking of invasive/non-native freshwater fish species into Lough Corrib Special Area of Conservation (SAC) in County Galway, considering that Section 59 authorisations under the Inland Fisheries Act 2010 do not establish a Ministerial Consent for fish stocking or restocking in Natura 2000 sites. [81287/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/202/"
       }
     ]
   },
   {
     "constituency": "Kerry",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Danny Healy-Rae",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "16. Deputy Danny Healy-Rae asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum, that his Department should establish an economic regulators forum, to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [85291/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/16/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Danny Healy-Rae",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "32. Deputy Danny Healy-Rae asked the Taoiseach when the new Cabinet committee on AI will meet next. [85290/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/32/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Michael Healy-Rae",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "17. Deputy Michael Healy-Rae asked the Taoiseach his views on the recommendation in the recent report of the cost of business advisory forum, that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [85274/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/17/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Michael Cahill",
@@ -11612,36 +11636,44 @@
         "heading": "Aquaculture Industry",
         "question": "688. Deputy Michael Cahill asked the Minister for Agriculture, Food and the Marine the supports that have been provided to oyster farmers who suffered significant stock losses during 2023 and 2024, including reported losses of up to 70%; whether his Department has assessed the financial impact of these losses on affected producers; the engagements he or his Department have had with oyster farmers regarding these losses; and whether any further financial or recovery supports will be made available to affected producers. [83608/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/688/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Michael Cahill",
-        "department": "Agriculture",
-        "heading": "Aquaculture Industry",
-        "question": "689. Deputy Michael Cahill asked the Minister for Agriculture, Food and the Marine whether oyster farmers who use tractors and other fuel-powered machinery in their aquaculture operations are eligible for the recently announced fuel support schemes for the fishing and aquaculture sectors; if not, the reason they have been excluded; and whether he will consider extending the schemes to include such producers. [83606/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/689/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Michael Cahill",
-        "department": "Enterprise",
-        "heading": "Business Supports",
-        "question": "355. Deputy Michael Cahill asked the Minister for Enterprise, Tourism and Employment to include Cahersiveen town in County Kerry in the newly announced national scheme to turn empty shopfronts in towns across the country into local businesses (details supplied). [82776/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/355/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Michael Cahill",
-        "department": "Defence",
-        "heading": "Defence Forces",
-        "question": "206. Deputy Michael Cahill asked the Minister for Defence the specific actions being undertaken by her Department to implement the National Maritime Security Strategy 2026–2030; the progress made to date on establishing the proposed National Maritime Security Centre; the anticipated timeframe for its establishment and operation; and the funding allocated to implement the strategy and the role envisaged for the Naval Service and Air Corps in delivering enhanced maritime surveillance and security. [82763/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/206/"
       }
     ]
   },
   {
     "constituency": "Kildare North",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Joe Neville",
+        "department": "Rural",
+        "heading": "Community Development Projects",
+        "question": "112. Deputy Joe Neville asked the Minister for Rural and Community Development and the Gaeltacht to consider funding under the town and village renewal scheme to be allocated for the development of an amenity space and children's playground in Johnstown Bridge. [84830/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/112/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Naoise Ó Cearúil",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "11. Deputy Naoise Ó Cearúil asked the Taoiseach his views on the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [82784/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/11/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Naoise Ó Cearúil",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "27. Deputy Naoise Ó Cearúil asked the Taoiseach when the new Cabinet committee on AI will meet next. [73615/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/27/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Naoise Ó Cearúil",
+        "department": "Rural",
+        "heading": "Departmental Funding",
+        "question": "93. Deputy Naoise Ó Cearúil asked the Minister for Rural and Community Development and the Gaeltacht if consideration is being given to introducing a dedicated funding scheme for sister sheds, similar to the funding recently announced for men's sheds. [85236/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/93/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Aidan Farrelly",
@@ -12089,38 +12121,6 @@
         "heading": "Climate Change Policy",
         "question": "277. Deputy Réada Cronin asked the Minister for Climate, Energy and the Environment the level of State funding currently provided for research into extreme weather attribution, climate forecasting and the projected impacts of climate change on Ireland. [82214/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/277/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Réada Cronin",
-        "department": "Climate",
-        "heading": "Climate Change Policy",
-        "question": "278. Deputy Réada Cronin asked the Minister for Climate, Energy and the Environment whether local authorities have completed updated climate adaptation plans that specifically address increased risks from heatwaves, prolonged rainfall events and flooding; if so, the number that have completed them; and the actions that will be taken by his Department once all plans have been submitted. [82212/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/278/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Réada Cronin",
-        "department": "Climate",
-        "heading": "Climate Change Policy",
-        "question": "282. Deputy Réada Cronin asked the Minister for Climate, Energy and the Environment whether high-resolution climate projections have been produced for County Kildare; the projected changes in extreme rainfall, heatwaves and drought conditions for the county over the coming decades. [82222/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/282/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Réada Cronin",
-        "department": "Climate",
-        "heading": "Climate Change Policy",
-        "question": "283. Deputy Réada Cronin asked the Minister for Climate, Energy and the Environment the steps being taken to ensure that updated climate projections showing wetter winters, drier summers, more frequent heatwaves and more intense rainfall events are reflected in national adaptation policies and infrastructure planning. [82219/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/283/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Réada Cronin",
-        "department": "Agriculture",
-        "heading": "Climate Change Policy",
-        "question": "464. Deputy Réada Cronin asked the Minister for Agriculture, Food and the Marine the measures being taken to support farmers in adapting to the increased risk of wetter winters followed by drier summers, as highlighted by climate researchers. [82213/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/464/"
       }
     ]
   },
@@ -14553,6 +14553,22 @@
     "constituency": "Louth",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Paula Butterly",
+        "department": "Rural",
+        "heading": "Rural Schemes",
+        "question": "102. Deputy Paula Butterly asked the Minister for Rural and Community Development and the Gaeltacht in light of the increase in LEADER funding from €32 million to €43 million in budget 2027, the way in which this additional funding will be allocated; the way in which County Louth is expected to benefit from the increased allocation; and if he will make a statement on the matter. [84794/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/102/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Ruairí Ó Murchú",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "22. Deputy Ruairí Ó Murchú asked the Taoiseach when the new Cabinet committee on AI will meet next. [84797/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/22/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Erin McGreehan",
         "department": "Agriculture",
@@ -15015,28 +15031,44 @@
         "heading": "Commissions of Investigation",
         "question": "762. Deputy Paula Butterly asked the Minister for Health in view of the extension of the External Expert Panel Review into DDH surgeries at Children's Health Ireland Temple Street and the National Orthopaedic Hospital, Cappagh, the Government will expand the scope of the proposed Commission of Investigation to include surgeries performed and clinical decision-making undertaken before 2019, given that the review itself is examining cases dating back to 2010; and if she will make a statement on the matter. [82662/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/762/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Paula Butterly",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "487. Deputy Paula Butterly asked the Minister for Housing, Local Government and Heritage to review the property price ceiling under the first home scheme for County Louth, in view of rising house prices, and strong demand in the Greater Dublin commuter region, and the continuing €50,000 disparity between the County Louth ceiling of €425,000 and the County Meath ceiling of €475,000; and if he will make a statement on the matter. [82644/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/487/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Paula Butterly",
-        "department": "Health",
-        "heading": "Medical Aids and Appliances",
-        "question": "745. Deputy Paula Butterly asked the Minister for Health if she will review the current eligibility criteria for the provision of nappies and incontinence products through HSE services; whether she will consider introducing a national scheme to provide these products free of charge to all persons with a clinically verified need, irrespective of medical card status; and if she will make a statement on the matter. [82669/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/745/"
       }
     ]
   },
   {
     "constituency": "Mayo",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Paul Lawless",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "5. Deputy Paul Lawless asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [84890/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/5/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Paul Lawless",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "25. Deputy Paul Lawless asked the Taoiseach when the new Cabinet committee on AI will meet next. [84891/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/25/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Rose Conway-Walsh",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "13. Deputy Rose Conway-Walsh asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [83245/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/13/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Rose Conway-Walsh",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "34. Deputy Rose Conway-Walsh asked the Taoiseach when the Cabinet committee on AI will meet next. [85292/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/34/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Keira Keogh",
@@ -15484,44 +15516,28 @@
         "heading": "Deportation Orders",
         "question": "658. Deputy Paul Lawless asked the Minister for Justice, Home Affairs and Migration the procedures in place for the enforcement of deportation orders where a person is serving a custodial sentence; and the steps taken to ensure such persons are transferred to the custody of immigration authorities upon release where appropriate. [81498/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/658/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Paul Lawless",
-        "department": "Transport",
-        "heading": "Disability Issues",
-        "question": "288. Deputy Paul Lawless asked the Minister for Transport if he will review the eligibility criteria for the disabled parking permit scheme in respect of group permits for disability service providers; if he is aware of concerns that the current requirement for vehicles to be permanently adapted, including through the installation of wheelchair hoists, excludes many disability day services that transport people with significant mobility difficulties; and if he will consider introducing an alternative permit category for services transporting persons with disabilities who have genuine mobility needs. [81366/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/288/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Paul Lawless",
-        "department": "Climate",
-        "heading": "Renewable Energy Generation",
-        "question": "198. Deputy Paul Lawless asked the Minister for Climate, Energy and the Environment regarding the medically vulnerable solar PV scheme, the Government’s expected timeframe for completing the rollout of the scheme to eligible households. [81294/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/198/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Paul Lawless",
-        "department": "Climate",
-        "heading": "Renewable Energy Generation",
-        "question": "199. Deputy Paul Lawless asked the Minister for Climate, Energy and the Environment regarding medically vulnerable solar PV scheme, if consideration or priority will be given to households where a family member has significant medical needs and requires 24-hour care. [81293/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/199/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Paul Lawless",
-        "department": "Climate",
-        "heading": "Renewable Energy Generation",
-        "question": "200. Deputy Paul Lawless asked the Minister for Climate, Energy and the Environment regarding the medically vulnerable solar PV scheme, the reason there is no waiting list, application tracking facility or estimated rollout timeframe for eligible households. [81292/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/200/"
       }
     ]
   },
   {
     "constituency": "Meath East",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Darren O'Rourke",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "1. Deputy Darren O'Rourke asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [84250/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Darren O'Rourke",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "19. Deputy Darren O'Rourke asked the Taoiseach for an update on his new Cabinet committee on AI. [84251/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/19/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Darren O'Rourke",
@@ -15985,28 +16001,28 @@
         "heading": "Dublin Airport Authority",
         "question": "246. Deputy Darren O'Rourke asked the Minister for Transport further to Commission Decision (EU) 2026/836 of 10 February 2026, which is addressed to Ireland and requires Ireland to inform the European Commission of its intentions before introducing the operating restrictions at Dublin Airport, whether his Department has been told that the European Commission has been so informed; if so, the date; whether he or his Department has asked An Coimisiún Pleanála or Fingal County Council, since 10 February 2026, when the European Commission will be so informed; and the dates of any such correspondence. [80714/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/246/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Darren O'Rourke",
-        "department": "Transport",
-        "heading": "Dublin Airport Authority",
-        "question": "247. Deputy Darren O'Rourke asked the Minister for Transport whether he has examined, or intends to examine, the operation of the Aircraft Noise (Dublin Airport) Regulation Act 2019, under which the competent authority's regulatory decision and the appeal against it to An Coimisiún Pleanála were made, in light of the finding in Commission Decision (EU) 2026/836 that the operating restrictions at Dublin Airport do not fully follow the process set out in Regulation (EU) No 598/2014; and whether he intends to propose amendments to that Act. [80715/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/247/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Darren O'Rourke",
-        "department": "Transport",
-        "heading": "Dublin Airport Authority",
-        "question": "248. Deputy Darren O'Rourke asked the Minister for Transport further to Parliamentary Question No. 396, of 3 November 2026, and to his statement in Seanad Éireann on 8 July 2026 that \"We will get this legislation through and then the final decision will be made\", the Dublin Airport (Passenger Capacity) Act 2026 having been enacted on 16 July 2026, he will identify the final decision regarding the North Runway Relevant Action to which he referred; the body that will make it; and the statutory provision under which it will be made; whether that decision has now been made; and, if not, the date by which he expects it to be made. [80713/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/248/"
       }
     ]
   },
   {
     "constituency": "Meath West",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Peadar Tóibín",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "4. Deputy Peadar Tóibín asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [84840/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/4/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Peadar Tóibín",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "24. Deputy Peadar Tóibín asked the Taoiseach when the new Cabinet committee on AI will meet next. [84841/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/24/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Johnny Guirke",
@@ -16470,28 +16486,52 @@
         "heading": "Human Trafficking",
         "question": "628. Deputy Peadar Tóibín asked the Minister for Justice, Home Affairs and Migration the number of suspected victims of human trafficking for sexual exploitation identified in brothel-related investigations in each of the past five years. [80969/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/628/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Peadar Tóibín",
-        "department": "Justice",
-        "heading": "Human Trafficking",
-        "question": "629. Deputy Peadar Tóibín asked the Minister for Justice, Home Affairs and Migration the number of children identified by An Garda Síochána during operations involving suspected brothels or commercial sexual exploitation in each of the past five years. [80968/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/629/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Peadar Tóibín",
-        "department": "Justice",
-        "heading": "Human Trafficking",
-        "question": "631. Deputy Peadar Tóibín asked the Minister for Justice, Home Affairs and Migration the number of prosecutions initiated under legislation relating to brothel keeping, living on the earnings of prostitution, human trafficking for sexual exploitation, and related offences, in each of the past five years. [80967/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/631/"
       }
     ]
   },
   {
     "constituency": "Offaly",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "John Clendennen",
+        "department": "Rural",
+        "heading": "Departmental Schemes",
+        "question": "101. Deputy John Clendennen asked the Minister for Rural and Community Development and the Gaeltacht the number of applications received under the rural regeneration and development fund 2026 category 1 call; the total value of funding sought by applicants; and the funding available to support successful projects under the call. [85260/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/101/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "John Clendennen",
+        "department": "Rural",
+        "heading": "Emergency Planning",
+        "question": "110. Deputy John Clendennen asked the Minister for Rural and Community Development and the Gaeltacht the engagement his Department has had with the national directorate for fire and emergency management and local authorities regarding the identification and equipping of community centres in rural areas which could operate as community support centres during severe weather events and prolonged disruption to essential services; and whether dedicated funding will be considered to improve the emergency resilience of such centres, including backup power, communications, heating and other essential facilities. [85259/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/110/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Tony McCormack",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "6. Deputy Tony McCormack asked the Taoiseach his response to the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [66610/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/6/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Tony McCormack",
+        "department": "Rural",
+        "heading": "Business Supports",
+        "question": "88. Deputy Tony McCormack asked the Minister for Rural and Community Development and the Gaeltacht the measures being taken to support the development of small businesses and employment opportunities in rural towns and villages. [85327/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/88/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Tony McCormack",
+        "department": "Rural",
+        "heading": "Rural Schemes",
+        "question": "105. Deputy Tony McCormack asked the Minister for Rural and Community Development and the Gaeltacht whether greater priority will be given under the rural regeneration and development fund to communities most affected by the transition away from peat production and other traditional industries. [85337/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/105/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Carol Nolan",
@@ -16931,46 +16971,6 @@
         "heading": "Departmental Staff",
         "question": "681. Deputy Carol Nolan asked the Minister for Agriculture, Food and the Marine the number of assistant secretaries or assistant secretary general equivalent grades currently employed in his Department and Office, broken down by Department/Office, in tabular form, as at the most recent available date. [80772/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/681/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Carol Nolan",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "635. Deputy Carol Nolan asked the Minister for Justice, Home Affairs and Migration the number of individuals who have been granted international protection or leave to remain but who remain accommodated by IPAS; the total annual cost of continuing to accommodate this cohort; and the specific measures, with clear targets and timelines, that his Department is taking to reduce this number in line with the committee’s recommendation for a report within nine months detailing efforts and outcomes. [80975/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/635/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Carol Nolan",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "636. Deputy Carol Nolan asked the Minister for Justice, Home Affairs and Migration the number of the legacy IPAS contracts established during the emergency period of 2022–2024 still lack completed due diligence documentation, signed contracts, planning confirmation, insurance and fire certification as highlighted by the Comptroller and Auditor General and the Oireachtas Committee of Public Accounts; and the deadline by which all such contracts will be brought into full compliance or terminated. [80973/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/636/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Carol Nolan",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "637. Deputy Carol Nolan asked the Minister for Justice, Home Affairs and Migration further to the Committee of Public Accounts Report on International Protection and Temporary Protection (Ukraine) Expenditure 2024 and confirmation that ultimate statutory responsibility for age assessment of international protection applicants lies with his Department, the total number of persons referred to Tusla in 2024/2025 who were determined to be adults; the average duration of their placement with Tusla; and the specific steps by which his Department will fully discharge its responsibility under the new multidisciplinary system so that adults can no longer be referred to Tusla. [80972/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/637/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Carol Nolan",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "638. Deputy Carol Nolan asked the Minister for Justice, Home Affairs and Migration the total value of historical overpayments arising from discrepancies between contracted bed capacity and actual occupancy across IPAS centres that have been identified to date; the amount successfully recovered; the number of contractors still under investigation; and when the full retrospective reconciliation recommended by the Oireachtas Committee of Public Accounts, including recoupment plans for all confirmed overpayments, will be completed and published. [80970/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/638/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "John Clendennen",
-        "department": "Transport",
-        "heading": "Road Safety",
-        "question": "285. Deputy John Clendennen asked the Minister for Transport his views on restricting or prohibiting the sale and advertising, including through online platforms, of conversion kits and devices designed to increase the speed or power of e-bikes and e-scooters beyond the statutory limits applicable to those vehicle categories; whether his Department has examined the legislative options available to introduce such restrictions, having regard to road safety concerns and relevant EU requirements; and whether he intends to bring forward any such proposals. [81269/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/285/"
       }
     ]
   },
@@ -18918,6 +18918,14 @@
     "constituency": "Waterford",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Conor D. McGuinness",
+        "department": "Taoiseach",
+        "heading": "Business Supports",
+        "question": "15. Deputy Conor D. McGuinness asked the Taoiseach his views on the recommendation in the recent report of the cost of business advisory forum that his Department should establish an economic regulators forum to host quarterly meetings between regulatory bodies, the enterprise sector and trade unions on the cost of doing business. [85251/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/15/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Conor D. McGuinness",
         "department": "Further and Higher Education",
@@ -19388,14 +19396,6 @@
         "heading": "Cabinet Committees",
         "question": "12. Deputy Conor D. McGuinness asked the Taoiseach when the Cabinet committee on water quality will meet next. [79355/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/12/"
-      },
-      {
-        "date": "2026-11-10",
-        "deputy": "Conor D. McGuinness",
-        "department": "Social",
-        "heading": "Family Resource Centres",
-        "question": "594. Deputy Conor D. McGuinness asked the Minister for Social Protection if he will assist a family resource centre (details supplied) to access ESF+ food credits for a project. [78893/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/594/"
       }
     ]
   },
@@ -19888,6 +19888,14 @@
     "constituency": "Wicklow",
     "questions": [
       {
+        "date": "2026-12-01",
+        "deputy": "Jennifer Whitmore",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "33. Deputy Jennifer Whitmore asked the Taoiseach when the new Cabinet committee on AI will next meet. [85269/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/33/"
+      },
+      {
         "date": "2026-11-26",
         "deputy": "Edward Timmins",
         "department": "Agriculture",
@@ -20358,20 +20366,28 @@
         "heading": "Hospital Services",
         "question": "1008. Deputy Jennifer Whitmore asked the Minister for Health the current capacity of mother-and-baby mental health units nationally; the occupancy rates of these units; and whether additional capacity is planned. [79675/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/1008/"
-      },
-      {
-        "date": "2026-11-10",
-        "deputy": "Jennifer Whitmore",
-        "department": "Health",
-        "heading": "Hospital Services",
-        "question": "1009. Deputy Jennifer Whitmore asked the Minister for Health whether consideration has been given to extending routine postnatal mental health follow-up beyond the six-week postnatal check. [79674/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/1009/"
       }
     ]
   },
   {
     "constituency": "Wicklow-Wexford",
     "questions": [
+      {
+        "date": "2026-12-01",
+        "deputy": "Malcolm Byrne",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "20. Deputy Malcolm Byrne asked the Taoiseach to report on his attendance at the International Artificial Intelligence Summit on 14 October 2026. [84215/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/20/"
+      },
+      {
+        "date": "2026-12-01",
+        "deputy": "Malcolm Byrne",
+        "department": "Taoiseach",
+        "heading": "Cabinet Committees",
+        "question": "26. Deputy Malcolm Byrne asked the Taoiseach to report on the work of the Cabinet committee on artificial intelligence. [79713/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/26/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Brian Brennan",
@@ -20835,22 +20851,6 @@
         "heading": "Environmental Policy",
         "question": "214. Deputy Malcolm Byrne asked the Minister for Climate, Energy and the Environment the extent to which Ireland is dependent on critical minerals sourced from China; the level of risk assessment that has been carried out on this exposure, and the measures in place to deal with those risks. [81513/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/214/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Malcolm Byrne",
-        "department": "Further and Higher Education",
-        "heading": "Further and Higher Education",
-        "question": "1005. Deputy Malcolm Byrne asked the Minister for Further and Higher Education, Research, Innovation and Science the future envisioned for further and higher education programmes currently being offered by community schools, with particular reference to capital and current expenditure. [81176/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/1005/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Malcolm Byrne",
-        "department": "Finance",
-        "heading": "Illicit Trade",
-        "question": "331. Deputy Malcolm Byrne asked the Tánaiste and Minister for Finance the value of illicit cigarettes confiscated in Ireland over each of the past five years and to date in 2026; and to outline the measures taken to combat illicit cigarettes. [81403/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/331/"
       }
     ]
   }
