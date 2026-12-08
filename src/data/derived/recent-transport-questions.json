@@ -488,6 +488,14 @@
     "constituency": "Cavan-Monaghan",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Matt Carthy",
+        "department": "Transport",
+        "heading": "Departmental Schemes",
+        "question": "210. Deputy Matt Carthy asked the Minister for Transport the policy rationale for restricting the newly approved transporters support scheme extension exclusively to operators who successfully completed applications during the original May–June 2026 window; if he will address the competitive and financial disadvantage this poses to small transport providers who missed the initial deadline but endure the exact same market pressures and if he will consider establishing a final, limited late-application portal or a localized case-by-case appeals path for otherwise valid operators to claim retrospective and extended relief. [86501/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/210/"
+      },
+      {
         "date": "2026-12-02",
         "deputy": "Matt Carthy",
         "department": "Climate",
@@ -958,14 +966,6 @@
         "heading": "School Transport",
         "question": "58. Deputy Niamh Smyth asked the Minister for Education and Youth the reason a child (details supplied) is unable to secure a place on school transport. [67366/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-23/58/"
-      },
-      {
-        "date": "2026-09-23",
-        "deputy": "Niamh Smyth",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "69. Deputy Niamh Smyth asked the Minister for Education and Youth if the closure of a school transport route will be urgently reviewed (details supplied). [67364/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-23/69/"
       }
     ]
   },
@@ -1943,6 +1943,54 @@
     "constituency": "Cork North-Central",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "225. Deputy Pádraig O'Sullivan asked the Minister for Transport the number of alcohol ignition interlock devices approved by the Medical Bureau of Road Safety; the date each was approved; and the number of vehicles in the State known to be fitted with an approved interlock, in tabular form. [86521/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/225/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "226. Deputy Pádraig O'Sullivan asked the Minister for Transport whether he will bring forward legislation to allow the courts to require a person convicted of a drink-driving offence to have an alcohol ignition interlock fitted as a condition of returning to driving; whether such provisions will be included in the next Road Traffic Bill; and the timeline for doing so. [86520/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/226/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "227. Deputy Pádraig O'Sullivan asked the Minister for Transport further to evidence by the Road Safety Authority to the Joint Committee on Transport on 8 July 2026 that it has shared a report on alcohol ignition interlocks with his Department, the date the report was received; its main recommendations; and whether it will be published. [86519/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/227/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "228. Deputy Pádraig O'Sullivan asked the Minister for Transport the progress made on Action 23 of the Road Safety Strategy 2021–2030 on an alcohol interlock programme, supported by a drink-drive rehabilitation course, for high-risk drink-drive offenders; whether the working group provided for has been established and has met; and the timeline for introducing the programme and course. [86518/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/228/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "229. Deputy Pádraig O'Sullivan asked the Minister for Transport the number of drivers disqualified for drink-driving offences, as recorded on the National Driver File, in each of the years 2021 to date in 2026, by length of disqualification; and the number currently serving a drink-driving disqualification, in tabular form. [86522/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/229/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Transport",
+        "heading": "Road Traffic Offences",
+        "question": "224. Deputy Pádraig O'Sullivan asked the Minister for Transport the number of road fatalities in which alcohol was detected in a driver or other road user, based on the most recent data available from the Medical Bureau of Road Safety, An Garda Síochána and the Road Safety Authority, in each of the years 2021 to date in 2026, in tabular form. [86523/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/224/"
+      },
+      {
         "date": "2026-12-02",
         "deputy": "Ken O'Flynn",
         "department": "Transport",
@@ -2373,54 +2421,6 @@
         "heading": "School Transport",
         "question": "104. Deputy Ken O'Flynn asked the Minister for Education and Youth the rationale for increasing post-primary school transport charges from €100 to €350 per pupil from September 2027; the analysis undertaken to determine the revised charge; and whether an assessment of the financial impact on families has been completed. [83771/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/104/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Ken O'Flynn",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "105. Deputy Ken O'Flynn asked the Minister for Education and Youth whether the special transport grant payable to families of children with additional needs who must provide private transport will be increased for the 2027-2028 school year; whether the existing kilometre rates will be reviewed; and when these rates were last assessed against the actual cost of providing transport. [83778/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/105/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Ken O'Flynn",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "106. Deputy Ken O'Flynn asked the Minister for Education and Youth whether consideration has been given to increasing the financial assistance available to families who have no option but to transport their children to school privately because no school bus service is available in their area; and whether her Department intends to review the existing grant arrangements to reflect increased fuel, insurance and vehicle maintenance costs. [83777/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/106/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Ken O'Flynn",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "108. Deputy Ken O'Flynn asked the Minister for Education and Youth whether the remote area grant payable to families who qualify for school transport but for whom Bus Éireann cannot provide a service will be increased in line with the revised school transport charges; and if not, the reason. [83776/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/108/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Pádraig O'Sullivan",
-        "department": "Transport",
-        "heading": "Public Service Obligation",
-        "question": "49. Deputy Pádraig O'Sullivan asked the Minister for Transport if the National Transport Authority can confirm whether the Public Service Obligation (PSO) funding required for the introduction of BusConnects Cork Route 39 (Parnell Place to Upper Glanmire) has now been allocated; if not, the timeline for a decision on the allocation of such funding; and the anticipated commencement date for the route. [84002/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/49/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Colm Burke",
-        "department": "Justice",
-        "heading": "Rail Network",
-        "question": "101. Deputy Colm Burke asked the Minister for Justice, Home Affairs and Migration if consideration will be given to the provision of a dedicated Irish transport police force to handle recurring and ongoing issues of anti-social behaviour and disturbances on regional and intercity train services. [83292/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/101/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Eoghan Kenny",
-        "department": "Transport",
-        "heading": "Rail Network",
-        "question": "271. Deputy Eoghan Kenny asked the Minister for Transport whether Iarnród Éireann has recently introduced or increased enforcement of restrictions on the carriage of bicycles on Cork commuter rail services before 10 a.m. and between 4 p.m. and 7 p.m. on weekdays; the reasons for any change in enforcement; the notice provided to passengers; and the measures planned to accommodate commuters who rely on combining cycling and rail travel to reach work or education. [83331/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/271/"
       }
     ]
   },
@@ -6044,6 +6044,22 @@
     "constituency": "Dublin Fingal West",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Grace Boland",
+        "department": "Transport",
+        "heading": "Driver Licences",
+        "question": "203. Deputy Grace Boland asked the Minister for Transport if he is aware of concerns raised by golf tourism operators regarding the licensing requirements applying to drivers of eight-seater private hire vehicles transporting tourists on cross-border itineraries between this State and Northern Ireland; and if his Department has examined the impact of differing SPSV and PSV licensing requirements on all-island tourism operators. [86462/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/203/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Robert O'Donoghue",
+        "department": "Finance",
+        "heading": "Active Travel",
+        "question": "237. Deputy Robert O'Donoghue asked the Tánaiste and Minister for Finance the reason unpaid family carers, including those receiving carer's allowance, are unable to access the cycle to work scheme where they are not in paid employment; if the planned 2027 review of the scheme will consider extending bicycle purchase supports to carers; and whether a similar grant or financial incentive could be introduced to ensure that people providing full time care are not excluded from these supports. [86422/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/237/"
+      },
+      {
         "date": "2026-12-01",
         "deputy": "Grace Boland",
         "department": "Transport",
@@ -6506,22 +6522,6 @@
         "heading": "National Transport Authority",
         "question": "191. Deputy Grace Boland asked the Minister for Transport the specific skills and capability gaps currently identified within the National Transport Authority, including in project management, engineering, procurement, information technology, digital systems, contract management and major infrastructure delivery; the number of additional personnel required in each identified area; and the measures and timelines in place to address these gaps. [64270/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/191/"
-      },
-      {
-        "date": "2026-09-16",
-        "deputy": "Grace Boland",
-        "department": "Transport",
-        "heading": "National Transport Authority",
-        "question": "192. Deputy Grace Boland asked the Minister for Transport the actions being taken by his Department and the National Transport Authority to address skills and capacity constraints affecting delivery of the transport capital programme; whether an implementation or workforce plan has been agreed; and the actions, targets, responsible bodies and timelines contained therein. [64274/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/192/"
-      },
-      {
-        "date": "2026-09-16",
-        "deputy": "Grace Boland",
-        "department": "Transport",
-        "heading": "National Transport Authority",
-        "question": "193. Deputy Grace Boland asked the Minister for Transport whether the National Transport Authority achieved its objective of an 80:20 ratio of directly employed staff to outsourced placements in business as usual roles by the end of 2024; the current ratio; and, if the objective was not achieved, the reasons for this and the revised timeline for achieving it. [64269/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/193/"
       }
     ]
   },
@@ -9924,6 +9924,38 @@
     "constituency": "Galway East",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Louis O'Hara",
+        "department": "Transport",
+        "heading": "Dublin Bus",
+        "question": "200. Deputy Louis O'Hara asked the Minister for Transport to outline the instances in which Dublin Bus will refund a bus fare. [86448/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/200/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Louis O'Hara",
+        "department": "Transport",
+        "heading": "Dublin Bus",
+        "question": "201. Deputy Louis O'Hara asked the Minister for Transport the total amount Dublin bus has collected as a result of ending its re-imbursement of 'refund due' receipts since 2018; and the breakdown of this figure for the years between 2018 and 2026 inclusive. [86447/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/201/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Louis O'Hara",
+        "department": "Transport",
+        "heading": "Public Transport",
+        "question": "199. Deputy Louis O'Hara asked the Minister for Transport the details of the review of the taxsaver commuter ticket scheme announced during the publication of Budget 2027; if the review has commenced; the timeline for its completion; and the specific aspects of the scheme being reviewed. [86441/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/199/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Louis O'Hara",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "251. Deputy Louis O'Hara asked the Minister for Education and Youth if a school bus ticket could be offered to a student (details supplied). [86429/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/251/"
+      },
+      {
         "date": "2026-12-01",
         "deputy": "Louis O'Hara",
         "department": "Transport",
@@ -10370,38 +10402,6 @@
         "heading": "Rail Network",
         "question": "258. Deputy Louis O'Hara asked the Minister for Transport whether his Department has a strategy for the purchase of additional train carriages over the next number of years; and if such a strategy exists to outline the number of carriages expected to be delivered by year, in tabular form. [68178/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/258/"
-      },
-      {
-        "date": "2026-09-29",
-        "deputy": "Louis O'Hara",
-        "department": "Transport",
-        "heading": "Road Safety",
-        "question": "259. Deputy Louis O'Hara asked the Minister for Transport whether additional funding has been allocated to the RSA to expand existing road safety education programmes; if yes, the amount of additional funding provided; whether any additional programmes will be delivered in 2026; and the number of additional educational programmes that will be delivered. [68329/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/259/"
-      },
-      {
-        "date": "2026-09-29",
-        "deputy": "Louis O'Hara",
-        "department": "Transport",
-        "heading": "Road Safety",
-        "question": "261. Deputy Louis O'Hara asked the Minister for Transport Whether any funding has been allocated to establishing the new \"Road Safety Ambassadors Programme\" as announced by his Department (Details Supplied); and when the programme is expected to be launched. [68332/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/261/"
-      },
-      {
-        "date": "2026-09-24",
-        "deputy": "Albert Dolan",
-        "department": "Transport",
-        "heading": "Rail Network",
-        "question": "195. Deputy Albert Dolan asked the Minister for Transport the immediate actions being taken to address severe overcrowding on Galway commuter rail services, particularly between Athenry, Oranmore and Galway city, where passengers are routinely forced to stand in overcrowded conditions, raising concerns regarding passenger comfort, accessibility and health and safety; and if he will outline a timeline for increasing capacity on the route. [67393/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-24/195/"
-      },
-      {
-        "date": "2026-09-24",
-        "deputy": "Louis O'Hara",
-        "department": "Social",
-        "heading": "Public Transport",
-        "question": "64. Deputy Louis O'Hara asked the Minister for Social Protection if he has engaged with public transport operators in relation to these operators charging free travel pass holders booking fees for free travel journeys. [66483/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-24/64/"
       }
     ]
   },
@@ -11864,6 +11864,14 @@
     "constituency": "Kildare South",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Shónagh Ní Raghallaigh",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "249. Deputy Shónagh Ní Raghallaigh asked the Minister for Education and Youth if she will reverse the proposed fare hikes in the school transport scheme. [86407/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/249/"
+      },
+      {
         "date": "2026-12-02",
         "deputy": "Shónagh Ní Raghallaigh",
         "department": "Education",
@@ -12334,14 +12342,6 @@
         "heading": "School Transport",
         "question": "1288. Deputy Seán Ó Fearghaíl asked the Minister for Education and Youth if she will address the concerns raised in correspondence (details supplied) regarding the operation of the school transport scheme (details supplied); the measures being considered to address the issues raised, particularly in relation to concessionary tickets, parental choice of school, school ethos, and access to education in rural areas; and if she will make a statement on the matter. [62349/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1288/"
-      },
-      {
-        "date": "2026-09-07",
-        "deputy": "Shónagh Ní Raghallaigh",
-        "department": "Transport",
-        "heading": "Driver Test",
-        "question": "412. Deputy Shónagh Ní Raghallaigh asked the Minister for Transport if his Department has given consideration to introducing in-car recording technology for driving test vehicles for auditing and quality assurance purposes, as has been introduced in Portugal, Lithuania and Bulgaria; and if he will make a statement on the matter. [61592/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/412/"
       }
     ]
   },
@@ -16298,6 +16298,150 @@
     "constituency": "Roscommon-Galway",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Claire Kerrane",
+        "department": "Transport",
+        "heading": "Parking Provision",
+        "question": "209. Deputy Claire Kerrane asked the Minister for Transport further to PQ 54644/25, which local authorities have not yet finalised their EV charging strategies (details supplied) including Roscommon County Council; and the pilot infrastructure funding allocated to County Roscommon. [86485/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/209/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Bus Services",
+        "question": "217. Deputy Martin Daly asked the Minister for Transport the number of bus stops in County Roscommon and the Ballinasloe area assessed as inaccessible to wheelchair users; and the number scheduled for accessibility upgrades in 2027. [86599/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/217/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Departmental Funding",
+        "question": "219. Deputy Martin Daly asked the Minister for Transport the amount of National Transport Authority Active Travel funding allocated to and spent by Roscommon County Council and Galway County Council in 2025 and to date in 2026, respectively. [86597/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/219/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Electric Vehicles",
+        "question": "212. Deputy Martin Daly asked the Minister for Transport the number of operational publicly accessible high-power electric-vehicle charging points within County Roscommon on or close to the N4, N5 and N60 corridors; and the locations identified for further State-supported provision in 2027. [86604/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/212/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Public Transport",
+        "question": "213. Deputy Martin Daly asked the Minister for Transport if the National Transport Authority plans to introduce additional integrated-ticketing or fare-capping options on TFI Local Link services connecting with scheduled Bus Éireann or rail services in County Roscommon during 2027. [86603/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/213/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Public Transport",
+        "question": "218. Deputy Martin Daly asked the Minister for Transport the number of TFI Local Link routes serving County Roscommon that operate a scheduled service after 7 p.m. on weekdays and on Sundays; and whether service-frequency targets have been set for 2027. [86598/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/218/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "214. Deputy Martin Daly asked the Minister for Transport whether Iarnród Éireann has assessed changes to connecting services at Athlone to reduce transfer times for passengers travelling from Roscommon and Ballinasloe to Galway and Dublin; and the outcome of that assessment. [86602/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/214/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "215. Deputy Martin Daly asked the Minister for Transport the number and percentage of scheduled passenger services stopping at Boyle, Castlerea, Roscommon and Ballinasloe stations that arrived more than ten minutes late in each quarter of 2026, broken down by station. [86601/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/215/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "216. Deputy Martin Daly asked the Minister for Transport if additional accessibility or passenger facilities works are proposed at Ballinasloe railway station in 2027; and the current status of any business case or design work in relation to same. [86600/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/216/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "220. Deputy Martin Daly asked the Minister for Transport the number of Safe Routes to School projects in County Roscommon and the Ballinasloe area that have received approval but have not yet started construction; and the anticipated start date for each. [86596/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/220/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "221. Deputy Martin Daly asked the Minister for Transport the number and location of road-safety schemes funded on the R446 in the Ballinasloe area during 2025 and 2026, with planned works for 2027. [86594/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/221/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "222. Deputy Martin Daly asked the Minister for Transport the road-safety schemes on the N60 between Roscommon town and Castlerea proposed or approved for delivery during 2027; and the current planning stage of each. [86592/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/222/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Transport",
+        "heading": "Road Safety",
+        "question": "223. Deputy Martin Daly asked the Minister for Transport the funding his Department has provided for the strategic improvement of the R357/R446 staggered junction at Creagh, Ballinasloe. [86591/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/223/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "270. Deputy Martin Daly asked the Minister for Education and Youth the number of school transport routes serving County Roscommon and eastern County Galway that commenced the 2026-2027 school year without a contracted operator in place; and the length of time before each route became operational. [86576/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/270/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "279. Deputy Martin Daly asked the Minister for Education and Youth if her Department intends to require that families whose school transport applications are received by the annual deadline be notified of an allocation or refusal a minimum of six weeks before the start of the 2027-2028 school year. [86566/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/279/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "280. Deputy Martin Daly asked the Minister for Education and Youth the date on which the next stage of the school transport scheme reform will take effect; and whether changes to distance and nearest-school eligibility rules will apply to rural families for the 2027-2028 school year. [86565/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/280/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "281. Deputy Martin Daly asked the Minister for Education and Youth the number of school transport appeals submitted by families in both counties Roscommon and Galway for the 2026-2027 school year; the number upheld; and the median time taken to issue an appeal decision. [86567/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/281/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
+        "department": "Education",
+        "heading": "School Transport",
+        "question": "282. Deputy Martin Daly asked the Minister for Education and Youth the number of school-transport routes serving County Roscommon and the Ballinasloe school-planning area, that operated at their authorised seating capacity in September and October 2026; and the number for which additional capacity was requested. [86564/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/282/"
+      },
+      {
         "date": "2026-12-01",
         "deputy": "Claire Kerrane",
         "department": "Health",
@@ -16632,150 +16776,6 @@
         "heading": "Haulage Industry",
         "question": "300. Deputy Claire Kerrane asked the Minister for Transport the amount of funding paid to date with regard to the road transporters support scheme; the number and percentage of applications which have been refused; and the grounds for refusal. [65380/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/300/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Departmental Schemes",
-        "question": "369. Deputy Claire Kerrane asked the Minister for Transport if the proposed new vehicle adaption scheme is replacing the existing disabled drivers and passengers scheme; and if he will make a statement on the matter. [55132/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/369/"
-      },
-      {
-        "date": "2026-07-14",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Departmental Schemes",
-        "question": "146. Deputy Claire Kerrane asked the Minister for Transport if any mechanism exists to allow a late application to the road transport support scheme to be considered in exceptional circumstances where the application deadline was missed; if an appeals process, administrative review or other discretionary process is available; if he will give consideration to the case of a person (details supplied); and if he will make a statement on the matter. [53067/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/146/"
-      },
-      {
-        "date": "2026-07-07",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Public Transport",
-        "question": "193. Deputy Claire Kerrane asked the Minister for Transport if he is aware that there is currently no local link or public transport service operating between Taughmaconnell, County Roscommon and Athlone, County Westmeath; if his Department is aware that funding was not made available in 2026 for such a service; if he will consider funding the service in 2027 given the lack of public transport options impacting residents, students and workers travelling between the two areas; and if he will make a statement on the matter. [51012/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/193/"
-      },
-      {
-        "date": "2026-07-07",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Transport Costs",
-        "question": "215. Deputy Claire Kerrane asked the Minister for Transport if he will acknowledge the significant financial difficulties faced by many pensioners who rely on older vehicles due to the lack of affordable public transport alternatives in rural areas; the challenges they face in meeting the increasing costs of vehicle maintenance, repairs, insurance and NCT requirements; and if he will consider introducing targeted supports or grants to assist older persons on fixed incomes to maintain roadworthy vehicles, given that existing incentives for the purchase of electric vehicles are beyond the financial reach of many pensioners; and if he will make a statement on the matter. [51588/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/215/"
-      },
-      {
-        "date": "2026-06-30",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Finance",
-        "heading": "Disability Services",
-        "question": "281. Deputy Michael Fitzmaurice asked the Tánaiste and Minister for Finance if he will clarify the changes that will be made from the current disabled drivers and passengers scheme to the proposed new vehicle adaption scheme; and if he will make a statement on the matter. [49701/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-30/281/"
-      },
-      {
-        "date": "2026-06-30",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Transport",
-        "heading": "Motor Industry",
-        "question": "244. Deputy Michael Fitzmaurice asked the Minister for Transport if the current disabled drivers and passengers scheme will be replaced with vehicle adaption scheme; if under this new scheme successful participants will be able to avail of the VRT and VAT relief on the purchase of a vehicle; and if he will make a statement on the matter. [49698/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-30/244/"
-      },
-      {
-        "date": "2026-06-10",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Transport",
-        "heading": "Rail Network",
-        "question": "36. Deputy Michael Fitzmaurice asked the Minister for Transport the nature of refurbishment works that were carried out at Roscommon train station in each of the years of 2024, 2025 and to date in 2026, in tabular form; and if he will make a statement on the matter. [44308/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-10/36/"
-      },
-      {
-        "date": "2026-05-28",
-        "deputy": "Claire Kerrane",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "177. Deputy Claire Kerrane asked the Minister for Education and Youth to outline her plans to expand capacity on school bus transport; and if she will make a statement on the matter. [39682/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/177/"
-      },
-      {
-        "date": "2026-05-28",
-        "deputy": "Martin Daly",
-        "department": "Public Expenditure",
-        "heading": "Flood Relief Schemes",
-        "question": "65. Deputy Martin Daly asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation for an update on the Ballinasloe flood relief scheme; the projected timelines for progression beyond stage 1 scheme development and design; and when residents in affected areas including Station Road and Sarsfield Road can expect flood mitigation works to commence. [40775/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/65/"
-      },
-      {
-        "date": "2026-05-19",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Transport",
-        "heading": "School Transport",
-        "question": "353. Deputy Michael Fitzmaurice asked the Minister for Transport further to Parliamentary Question No. 205 of 6 May 2026, to state plainly the circumstances where passenger service vehicles that do not fall under the scope of supports provided by the NTA or DEY may be eligible for support under the RTSS; and if he will make a statement on the matter. [37010/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/353/"
-      },
-      {
-        "date": "2026-05-06",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Transport",
-        "heading": "Fuel Prices",
-        "question": "206. Deputy Michael Fitzmaurice asked the Minister for Transport if all fuel costs of private passenger transport operators eligible for rebate; and if he will make a statement on the matter. [33440/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/206/"
-      },
-      {
-        "date": "2026-05-06",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Transport",
-        "heading": "School Transport",
-        "question": "205. Deputy Michael Fitzmaurice asked the Minister for Transport if the RTSS is open to private commercial passenger transport operators, whose work consists of privately contracted school runs (details supplied); where or to whom will such operators apply; and if he will make a statement on the matter. [33438/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/205/"
-      },
-      {
-        "date": "2026-04-30",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Bus Services",
-        "question": "123. Deputy Claire Kerrane asked the Minister for Transport if additional funding will be made available to Local Link to expand routes and additional services in County Roscommon and Galway; and if he will make a statement on the matter. [29893/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-30/123/"
-      },
-      {
-        "date": "2026-04-30",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Rail Network",
-        "question": "176. Deputy Claire Kerrane asked the Minister for Transport if funding will be made available to add on an earlier Boyle to Sligo train to support students and those attending Sligo University Hospital; and if he will make a statement on the matter. [29894/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-30/176/"
-      },
-      {
-        "date": "2026-04-23",
-        "deputy": "Claire Kerrane",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "107. Deputy Claire Kerrane asked the Minister for Education and Youth her plans to increase capacity on school transport to meet demand/need; and if she will make a statement on the matter. [27850/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-23/107/"
-      },
-      {
-        "date": "2026-04-14",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Road Network",
-        "question": "652. Deputy Claire Kerrane asked the Minister for Transport if funding announced for sound barriers along the N6/M6 Athlone Bypass will apply to residents in Bay Lough and the County Roscommon side who are affected by consistent traffic noise; and if he will make a statement on the matter. [24234/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/652/"
-      },
-      {
-        "date": "2026-04-14",
-        "deputy": "Michael Fitzmaurice",
-        "department": "Transport",
-        "heading": "Bus Services",
-        "question": "701. Deputy Michael Fitzmaurice asked the Minister for Transport if TFI Local Link will provide a door-to-door service for people with disabilities who are unable to travel to a local pick-up point in nearest village; and if he will make a statement on the matter. [25079/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/701/"
-      },
-      {
-        "date": "2026-03-24",
-        "deputy": "Claire Kerrane",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "546. Deputy Claire Kerrane asked the Minister for Education and Youth if additional capacity can be put in place for school transport for a school (details supplied) growing in numbers given they previously had more school transport capacity than they have now to meet needs in the school community. [22354/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/546/"
       }
     ]
   },
@@ -19453,6 +19453,38 @@
     "constituency": "Wicklow-Wexford",
     "questions": [
       {
+        "date": "2026-12-03",
+        "deputy": "Malcolm Byrne",
+        "department": "Transport",
+        "heading": "Public Transport",
+        "question": "206. Deputy Malcolm Byrne asked the Minister for Transport if he plans to make the National Transport Authority more accountable to members of the Oireachtas. [86464/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/206/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Malcolm Byrne",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "204. Deputy Malcolm Byrne asked the Minister for Transport the steps he is taking to prevent overcrowding on Dublin to Rosslare trains at weekends, where there are fewer services than weekdays and where there is already overcrowding. [86466/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/204/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Malcolm Byrne",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "205. Deputy Malcolm Byrne asked the Minister for Transport if he plans to make Iarnród Éireann more accountable to members of the Oireachtas. [86465/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/205/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Malcolm Byrne",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "211. Deputy Malcolm Byrne asked the Minister for Transport given his plans to double the number of rail lines from Dublin to Belfast from two to four, if he will also double the number of lines on the Dublin to Rosslare route from one to two. [86614/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/211/"
+      },
+      {
         "date": "2026-12-02",
         "deputy": "Malcolm Byrne",
         "department": "Transport",
@@ -19899,38 +19931,6 @@
         "heading": "Social Media",
         "question": "241. Deputy Malcolm Byrne asked the Minister for Transport the number of complaints made by his Department to social media or online marketing companies about specific online posts or accounts for each year from 2020 to 2025, and to date in 2026. [48621/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/241/"
-      },
-      {
-        "date": "2026-06-24",
-        "deputy": "Brian Brennan",
-        "department": "Transport",
-        "heading": "Public Transport",
-        "question": "147. Deputy Brian Brennan asked the Minister for Transport the level of oversight his Department has on delivery of subsidised bus services to ensure that the State is getting value-for-money and taxpayers are in receipt of a bus service that is fit-for-purpose, specifically in relation to the number 2 Expressway bus service from Wexford to Dublin; and if he will make a statement on the matter. [48079/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-24/147/"
-      },
-      {
-        "date": "2026-06-18",
-        "deputy": "Brian Brennan",
-        "department": "Transport",
-        "heading": "Public Transport",
-        "question": "133. Deputy Brian Brennan asked the Minister for Transport his views on the lack of investment, capacity and accessibility on main public transport routes between Wexford and Dublin, specifically relating to the Rosslare to Dublin Rail line; and if he will make a statement on the matter. [46336/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/133/"
-      },
-      {
-        "date": "2026-06-18",
-        "deputy": "Brian Brennan",
-        "department": "Transport",
-        "heading": "Road Network",
-        "question": "229. Deputy Brian Brennan asked the Minister for Transport for an update on the status of emergency roads funding for Wexford County Council following significant damage caused by storm Chandra; and if he will make a statement on the matter. [40677/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/229/"
-      },
-      {
-        "date": "2026-06-18",
-        "deputy": "Brian Brennan",
-        "department": "Transport",
-        "heading": "Road Network",
-        "question": "230. Deputy Brian Brennan asked the Minister for Transport for an update on the status of emergency roads funding for Wicklow County Council following significant damage caused by storm Chandra; and if he will make a statement on the matter. [40678/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/230/"
       }
     ]
   }
