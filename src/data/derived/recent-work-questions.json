@@ -386,6 +386,14 @@
       {
         "date": "2026-12-03",
         "deputy": "Matt Carthy",
+        "department": "Health",
+        "heading": "Care Services",
+        "question": "406. Deputy Matt Carthy asked the Minister for Health if she will consider introducing legislative amendments or transitional measures to reopen the section 91 registration pathway under the Health and Social Care Professionals Act 2005 for experienced social care workers who missed the 30 November 2025 deadline, or establish an exceptional late application process. [86483/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/406/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Matt Carthy",
         "department": "Public Expenditure",
         "heading": "School Staff",
         "question": "241. Deputy Matt Carthy asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if his Department has received proposals or a business case from the Department of Education and Youth regarding pension entitlements and employment conditions for school secretaries; and when financial sanction will be granted to allow a full resolution to be implemented. [86481/26]",
@@ -854,20 +862,20 @@
         "heading": "Agriculture Schemes",
         "question": "1493. Deputy Brendan Smith asked the Minister for Agriculture, Food and the Marine if he will ensure that adequate funding will be provided to enable all eligible applications under TAMS to obtain approval to proceed with work; and if he will make a statement on the matter. [42695/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/1493/"
-      },
-      {
-        "date": "2026-06-09",
-        "deputy": "Niamh Smyth",
-        "department": "Justice",
-        "heading": "Domestic Violence",
-        "question": "1377. Deputy Niamh Smyth asked the Minister for Justice, Home Affairs and Migration if his attention has been drawn to three commissioned houses (detail supplied) that are ready to go but no social workers have been appointed to make them functional; and if he will make a statement on the matter. [42752/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/1377/"
       }
     ]
   },
   {
     "constituency": "Clare",
     "questions": [
+      {
+        "date": "2026-12-03",
+        "deputy": "Cathal Crowe",
+        "department": "Foreign",
+        "heading": "Trade Relations",
+        "question": "155. Deputy Cathal Crowe asked the Minister for Foreign Affairs and Trade the steps her Department is taking to protect Ireland's trading relationship with the US, particularly in light of the uncertainty around tariffs and international trade; and if she will outline how her Department is working with IDA Ireland and Enterprise Ireland to protect employment and attract investment in Shannon, County Clare and the wider Mid-West region. [85788/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/155/"
+      },
       {
         "date": "2026-12-02",
         "deputy": "Cathal Crowe",
@@ -1339,14 +1347,6 @@
         "heading": "Tourism Industry",
         "question": "1004. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the total value of tourism capital funding allocated to attractions in County Clare during each of the past ten years. [56178/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1004/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Joe Cooney",
-        "department": "Agriculture",
-        "heading": "Veterinary Services",
-        "question": "2567. Deputy Joe Cooney asked the Minister for Agriculture, Food and the Marine the number of vacant WTE staff, by job title in each regional veterinary office, by location, in tabular form. [56580/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2567/"
       }
     ]
   },
@@ -1840,6 +1840,14 @@
     "questions": [
       {
         "date": "2026-12-03",
+        "deputy": "Colm Burke",
+        "department": "Health",
+        "heading": "Health Services Staff",
+        "question": "408. Deputy Colm Burke asked the Minister for Health the policy which has been adopted by her Department and the HSE to increase the number of public health nurses employed to provide the support and care to people in the community; and if the HSE can set out in detail their plan in respect of increasing the number of those working in this area for the year ended the 31 December 2027. [86500/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/408/"
+      },
+      {
+        "date": "2026-12-03",
         "deputy": "Pádraig O'Sullivan",
         "department": "Transport",
         "heading": "Road Safety",
@@ -2309,14 +2317,6 @@
         "heading": "Health Services Staff",
         "question": "746. Deputy Ken O'Flynn asked the Minister for Health whether the HSE has obtained legal advice on whether the Section 3b process in HR Memo 035/2026 for Grades V to VII, under which a confined competition is open to HSE employees before eligible agency workers may apply, is consistent with section 11 of the Protection of Employees (Temporary Agency Work) Act 2012; and the number of WRC complaints under section 11 received against the HSE since 1 January 2024. [80649/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/746/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Ken O'Flynn",
-        "department": "Health",
-        "heading": "Health Services Staff",
-        "question": "747. Deputy Ken O'Flynn asked the Minister for Health the number of Grade IV to Grade VII posts filled under HR Memo 035/2026 since 1 July 2026, by health region and by the stage at which each post was filled by, existing panel, confined regional competition, or wider HSE confined competition including agency workers; and the number of agency workers whose assignments ended as a result of their post being filled from a panel, in tabular form. [80648/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/747/"
       }
     ]
   },
@@ -5741,6 +5741,14 @@
     "questions": [
       {
         "date": "2026-12-03",
+        "deputy": "Grace Boland",
+        "department": "Foreign",
+        "heading": "Foreign Conflicts",
+        "question": "159. Deputy Grace Boland asked the Minister for Foreign Affairs and Trade the way in which Ireland is working to support humanitarian access in Sudan. [84085/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/159/"
+      },
+      {
+        "date": "2026-12-03",
         "deputy": "Robert O'Donoghue",
         "department": "Finance",
         "heading": "Film Industry",
@@ -6210,14 +6218,6 @@
         "heading": "Departmental Data",
         "question": "401. Deputy Louise O'Reilly asked the Minister for Social Protection to provide the most recent data on the number of recipient households of working family payment, one-parent family payment, jobseeker’s transitional payment, and the child support payment, by the number of qualified children in the household, in tabular form. [46770/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/401/"
-      },
-      {
-        "date": "2026-06-18",
-        "deputy": "Louise O'Reilly",
-        "department": "Social",
-        "heading": "Departmental Data",
-        "question": "402. Deputy Louise O'Reilly asked the Minister for Social Protection to provide the most recent data on the number of children in respect of whom child benefit is paid where the parent or guardian is also in receipt of working family payment, one-parent family payment, jobseeker’s transitional payment and the child support payment, in tabular form. [46771/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/402/"
       }
     ]
   },
@@ -15772,6 +15772,14 @@
       {
         "date": "2026-12-03",
         "deputy": "Martin Daly",
+        "department": "Health",
+        "heading": "Home Help Service",
+        "question": "421. Deputy Martin Daly asked the Minister for Health the number of unfilled home-support worker posts and the number of approved home-support recipients awaiting commencement of their package in the Roscommon and Ballinasloe service areas as of 1 November 2026. [86544/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/421/"
+      },
+      {
+        "date": "2026-12-03",
+        "deputy": "Martin Daly",
         "department": "Transport",
         "heading": "Rail Network",
         "question": "216. Deputy Martin Daly asked the Minister for Transport if additional accessibility or passenger facilities works are proposed at Ballinasloe railway station in 2027; and the current status of any business case or design work in relation to same. [86600/26]",
@@ -16240,14 +16248,6 @@
         "heading": "Social Welfare Benefits",
         "question": "51. Deputy Martin Daly asked the Minister for Social Protection if he will review the exclusion of self-employed workers from illness benefit, despite their payment of PRSI. [15646/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/51/"
-      },
-      {
-        "date": "2026-02-24",
-        "deputy": "Claire Kerrane",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "908. Deputy Claire Kerrane asked the Minister for Children, Disability and Equality the cost of increasing the estimated first-year, full-year and annual cost of increasing the current minimum rate of pay for early years educators by €0.50, €1, and €1.50; and the first-year, full-year and annual estimated cost to increase all other grades covered by the early years employment regulation order by the same amounts. [15056/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/908/"
       }
     ]
   },
