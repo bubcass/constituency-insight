@@ -1943,6 +1943,14 @@
     "constituency": "Cork North-Central",
     "questions": [
       {
+        "date": "2026-12-08",
+        "deputy": "Pádraig O'Sullivan",
+        "department": "Housing",
+        "heading": "Qualifications Recognition",
+        "question": "524. Deputy Pádraig O'Sullivan asked the Minister for Housing, Local Government and Heritage to provide, by local authority, the number of existing Graduate Engineers, Assistant Engineers, Executive Engineers and Senior Executive Engineers whose qualifications were accepted at the time of appointment but who may be affected by the revised engineering qualification requirements introduced in July 2025; and the number who are now ineligible to compete for promotion to the next engineering grade as a result of those revised requirements. [87442/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/524/"
+      },
+      {
         "date": "2026-12-03",
         "deputy": "Pádraig O'Sullivan",
         "department": "Climate",
@@ -2413,14 +2421,6 @@
         "heading": "Early Childhood Care and Education",
         "question": "1524. Deputy Eoghan Kenny asked the Minister for Children, Disability and Equality whether she intends to review the current ECCE capitation rate of €69 per child per week, which has remained unchanged since 2018, in light of increased staffing costs, inflation, insurance, rent and other operational expenses; whether her Department has assessed the adequacy of this funding for ECCE-only providers; and if she will make a statement on the matter. [75350/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1524/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Ken O'Flynn",
-        "department": "Housing",
-        "heading": "Citizenship Applications",
-        "question": "1023. Deputy Ken O'Flynn asked the Minister for Housing, Local Government and Heritage further to Parliamentary Question No. 71212/26, whether local authorities record the citizenship or immigration status of the main applicant at the point of allocation of a social housing dwelling; if so, whether the Department will collate and publish that information for each local authority; if not, whether the Department will require it to be recorded once the lawful residency provisions of the Housing and Residential Tenancies (Miscellaneous Provisions) Act 2026 are commenced. [75358/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1023/"
       }
     ]
   },
@@ -3572,14 +3572,6 @@
         "heading": "Banking Sector",
         "question": "285. Deputy Holly Cairns asked the Minister for Finance if his Department has examined the matter of mortgages and loans being refused to disabled people and those with chronic illnesses due to being classed as 'high risk' by financial institutions; and if he has examined measures which would provide these groups greater access to loans and mortgages. [32322/25]",
         "url": "https://www.oireachtas.ie/en/debates/question/2025-06-17/285/"
-      },
-      {
-        "date": "2025-06-11",
-        "deputy": "Holly Cairns",
-        "department": "Housing",
-        "heading": "Departmental Data",
-        "question": "162. Deputy Holly Cairns asked the Minister for Housing, Local Government and Heritage to provide an updated list of all email and phone lines for use of Oireachtas Members within his Department, including all subsidiary bodies, in tabular form. [30777/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-06-11/162/"
       }
     ]
   },
@@ -4073,6 +4065,14 @@
     "questions": [
       {
         "date": "2026-12-08",
+        "deputy": "Cian O'Callaghan",
+        "department": "Housing",
+        "heading": "Housing Schemes",
+        "question": "509. Deputy Cian O'Callaghan asked the Minister for Housing, Local Government and Heritage to examine the case of a person (details supplied) who has been refused access to the local authority home loan. [86757/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/509/"
+      },
+      {
+        "date": "2026-12-08",
         "deputy": "Naoise Ó Muirí",
         "department": "Health",
         "heading": "Home Help Service",
@@ -4542,14 +4542,6 @@
         "heading": "Defective Building Materials",
         "question": "436. Deputy Denise Mitchell asked the Minister for Housing, Local Government and Heritage if there are plans to expand the eligibility criteria for the defective concrete blocks grant scheme to include non-primary residences once remediation works have been completed for those currently availing of the scheme; if he plans to create some form of register whereby those whose non-primary residences are affected by defective blocks can notify his Department in order to obtain a true picture of the number of dwellings affected by this issue; and if he will make a statement on the matter. [53633/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/436/"
-      },
-      {
-        "date": "2026-07-07",
-        "deputy": "Barry Heneghan",
-        "department": "Housing",
-        "heading": "Planning Issues",
-        "question": "432. Deputy Barry Heneghan asked the Minister for Housing, Local Government and Heritage the measures being taken to support the delivery of additional housing in Gaeltacht areas; whether his Department has assessed how the proposed changes to planning policy may affect the availability of housing for people wishing to live in their local Gaeltacht communities; and if he will make a statement on the matter. [50900/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/432/"
       }
     ]
   },
@@ -5412,6 +5404,14 @@
     "constituency": "Dublin Fingal West",
     "questions": [
       {
+        "date": "2026-12-09",
+        "deputy": "Louise O'Reilly",
+        "department": "Social",
+        "heading": "Departmental Expenditure",
+        "question": "144. Deputy Louise O'Reilly asked the Minister for Social Protection to provide a full breakdown of the spend on housing in the social protection budget, including Supplementary and Revised Estimates. [87984/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/144/"
+      },
+      {
         "date": "2026-12-08",
         "deputy": "Robert O'Donoghue",
         "department": "Finance",
@@ -5882,20 +5882,20 @@
         "heading": "Emergency Accommodation",
         "question": "248. Deputy Robert O'Donoghue asked the Minister for Housing, Local Government and Heritage the procedures in place for residents of emergency accommodation to make complaints; the bodies responsible for handling such complaints; the number of complaints received in each of the past three years; the average time taken to resolve such complaints. [27838/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/248/"
-      },
-      {
-        "date": "2026-03-18",
-        "deputy": "Grace Boland",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "1545. Deputy Grace Boland asked the Minister for Children, Disability and Equality if she will commit to publishing aggregated childcare demand and capacity data, similar to the way information in education, housing and health planning is publicly shared, to support evidence-based planning and policy development; and if she will make a statement on the matter. [19295/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1545/"
       }
     ]
   },
   {
     "constituency": "Dublin Mid-West",
     "questions": [
+      {
+        "date": "2026-12-08",
+        "deputy": "Eoin Ó Broin",
+        "department": "Housing",
+        "heading": "Housing Schemes",
+        "question": "531. Deputy Eoin Ó Broin asked the Minister for Housing, Local Government and Heritage the incidents or policy considerations led to the issuance of a Circular (details supplied). [87725/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/531/"
+      },
       {
         "date": "2026-12-01",
         "deputy": "Eoin Ó Broin",
@@ -6367,20 +6367,20 @@
         "heading": "Housing Schemes",
         "question": "89. Deputy Mark Ward asked the Minister for Housing, Local Government and Heritage the housing supports available to a person who is over the income threshold to apply for local authority housing but is under the income threshold to avail of cost rental housing; and if he will make a statement on the matter. [69224/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-30/89/"
-      },
-      {
-        "date": "2026-09-22",
-        "deputy": "Eoin Ó Broin",
-        "department": "Housing",
-        "heading": "Housing Policy",
-        "question": "342. Deputy Eoin Ó Broin asked the Minister for Housing, Local Government and Heritage whether he is aware that local authorities are only providing tenant moves from the private rental sector, and signing first time social housing tenancy agreements two weeks to move into their council property and two weeks HAP from the date the social housing tenancy is signed for, despite the fact that the Residential tenancies Act requires private tenants to provide between 4 and 6 weeks notice on termination of a tenancy; and if he will review the matter to ensure that local authorities arrangements for tenanting and HAP payments are in line with the legal requirements of the RTA. [66392/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/342/"
       }
     ]
   },
   {
     "constituency": "Dublin North-West",
     "questions": [
+      {
+        "date": "2026-12-09",
+        "deputy": "Paul McAuliffe",
+        "department": "Justice",
+        "heading": "Departmental Functions",
+        "question": "152. Deputy Paul McAuliffe asked the Minister for Justice, Home Affairs and Migration to provide the latest update on the movement of responsibility of the Multi-Unit Developments Act 2011 to the Department of Housing, Local Government and Heritage. [87929/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/152/"
+      },
       {
         "date": "2026-12-01",
         "deputy": "Rory Hearne",
@@ -6852,14 +6852,6 @@
         "heading": "Approved Housing Bodies",
         "question": "109. Deputy Rory Hearne asked the Minister for Housing, Local Government and Heritage to detail the funding provided to approved housing bodies that provide housing for tenants with disabilities through CALF and P and A funding streams for the past five years, in tabular form; and if he will make a statement on the matter. [35567/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-13/109/"
-      },
-      {
-        "date": "2026-05-13",
-        "deputy": "Rory Hearne",
-        "department": "Housing",
-        "heading": "Housing Policy",
-        "question": "107. Deputy Rory Hearne asked the Minister for Housing, Local Government and Heritage his Department's plan to address the housing needs of people with an intellectual disability who are cared for at home by parents and family members aged 70 and over; the plans in place to address the housing needs of these individuals when their carers pass away or can no longer care for them; and if he will make a statement on the matter. [35565/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-13/107/"
       }
     ]
   },
@@ -7336,6 +7328,22 @@
     "constituency": "Dublin South-Central",
     "questions": [
       {
+        "date": "2026-12-08",
+        "deputy": "Aengus Ó Snodaigh",
+        "department": "Justice",
+        "heading": "Homeless Persons Supports",
+        "question": "619. Deputy Aengus Ó Snodaigh asked the Minister for Justice, Home Affairs and Migration the reason funding has been withdrawn from a homeless service (details supplied) in Dublin city centre that supports homeless migrants, including international protection applicants; the amount withdrawn and the date it takes effect; whether an assessment was made of the impact on service users and on public safety in the city centre; the alternative provision that will be in place for the people affected; and if he will make a statement on the matter. [87687/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/619/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Aengus Ó Snodaigh",
+        "department": "Culture",
+        "heading": "State Bodies",
+        "question": "505. Deputy Aengus Ó Snodaigh asked the Minister for Culture, Communications and Sport to provide details of the proposed relocation of the headquarters of the Arts Council and Screen Ireland; and whether they are intended to be housed in State-owned properties or will require the State to pay commercial rents for privately owned space. [87688/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/505/"
+      },
+      {
         "date": "2026-11-19",
         "deputy": "Aengus Ó Snodaigh",
         "department": "Housing",
@@ -7798,28 +7806,20 @@
         "heading": "Housing Provision",
         "question": "66. Deputy Jen Cummins asked the Minister for Housing, Local Government and Heritage his plan to support single persons through Delivering Homes, Building Communities 2025-2030. [65790/25]",
         "url": "https://www.oireachtas.ie/en/debates/question/2025-11-25/66/"
-      },
-      {
-        "date": "2025-11-04",
-        "deputy": "Aengus Ó Snodaigh",
-        "department": "Housing",
-        "heading": "Estimates Publication",
-        "question": "1115. Deputy Aengus Ó Snodaigh asked the Minister for Housing, Local Government and Heritage to provide the Abridged Estimates Volume for Budget 2026 for Vote 34 including the provisional subhead and programme level allocations. [59536/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-11-04/1115/"
-      },
-      {
-        "date": "2025-11-04",
-        "deputy": "Jen Cummins",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "1123. Deputy Jen Cummins asked the Minister for Housing, Local Government and Heritage to outline the pathways to housing for people in recovery from addiction; and if he will make a statement on the matter. [59746/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-11-04/1123/"
       }
     ]
   },
   {
     "constituency": "Dublin South-West",
     "questions": [
+      {
+        "date": "2026-12-08",
+        "deputy": "Paul Murphy",
+        "department": "Housing",
+        "heading": "Local Authorities",
+        "question": "530. Deputy Paul Murphy asked the Minister for Housing, Local Government and Heritage the councils across the country that have schemes like the 'Local Priorities Fund' in South Dublin County Council, whereby councillors can allocate funds to projects themselves. [87705/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/530/"
+      },
       {
         "date": "2026-12-02",
         "deputy": "John Lahart",
@@ -8291,20 +8291,20 @@
         "heading": "Rental Sector",
         "question": "217. Deputy Paul Murphy asked the Tánaiste and Minister for Finance if he will make the rent tax credit available to HAP tenants; and if he will make a statement on the matter. [9558/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-10/217/"
-      },
-      {
-        "date": "2026-02-10",
-        "deputy": "Seán Crowe",
-        "department": "Education",
-        "heading": "School Accommodation",
-        "question": "622. Deputy Seán Crowe asked the Minister for Education and Youth if a review has taken place regarding the ongoing reliance on prefabricated buildings at a school (details supplied); if her attention has been drawn to privacy and light pollution concerns raised by residents of adjoining residential properties; and if there are plans to replace the prefabricated buildings with more suitable permanent structures. [10143/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-10/622/"
       }
     ]
   },
   {
     "constituency": "Dublin West",
     "questions": [
+      {
+        "date": "2026-12-09",
+        "deputy": "Roderic O'Gorman",
+        "department": "Housing",
+        "heading": "Legislative Programme",
+        "question": "134. Deputy Roderic O'Gorman asked the Minister for Housing, Local Government and Heritage when the Apartment and Duplex Defects Remediation Bill 2024 will be published; and when he expects to have the scheme operational. [88089/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/134/"
+      },
       {
         "date": "2026-12-01",
         "deputy": "Roderic O'Gorman",
@@ -8776,20 +8776,36 @@
         "heading": "Renewable Energy Generation",
         "question": "134. Deputy Roderic O'Gorman asked the Minister for Climate, Energy and the Environment if his Department has ever engaged with the Department of Housing, Local Government and Heritage regarding potential changes to planning laws to make the provision of solar canopies mandatory when planning permission is being granted for large outdoor carparks; and if he will make a statement on the matter. [47160/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/134/"
-      },
-      {
-        "date": "2026-06-09",
-        "deputy": "Roderic O'Gorman",
-        "department": "Finance",
-        "heading": "Housing Policy",
-        "question": "615. Deputy Roderic O'Gorman asked the Tánaiste and Minister for Finance if consideration is being given to revising VAT rates on new residential buildings; the measures that are in place to ensure developers reduce prices in line with any VAT changes; and if he will make a statement on the matter. [44188/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/615/"
       }
     ]
   },
   {
     "constituency": "Dún Laoghaire",
     "questions": [
+      {
+        "date": "2026-12-09",
+        "deputy": "Barry Ward",
+        "department": "Housing",
+        "heading": "Housing Provision",
+        "question": "131. Deputy Barry Ward asked the Minister for Housing, Local Government and Heritage the position regarding any assessment carried out by his Department of the provision of affordable and social housing for people with a disability. [88065/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/131/"
+      },
+      {
+        "date": "2026-12-09",
+        "deputy": "Cormac Devlin",
+        "department": "Housing",
+        "heading": "National Monuments",
+        "question": "138. Deputy Cormac Devlin asked the Minister for Housing, Local Government and Heritage the number of projects at Famine burial grounds or former workhouse sites funded under the Community Monuments Fund and the Historic Structures Fund in each of the years 2020 to 2026; and the amount allocated, by county, in tabular form. [88149/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/138/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Barry Ward",
+        "department": "Culture",
+        "heading": "Postal Services",
+        "question": "500. Deputy Barry Ward asked the Minister for Culture, Communications and Sport if his attention has been drawn to significant delays in the provision of a dedicated Eircode for a newly built residential property (details supplied); and the actions he will take to ensure that this is progressed. [87614/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/500/"
+      },
       {
         "date": "2026-11-26",
         "deputy": "Cormac Devlin",
@@ -9245,36 +9261,20 @@
         "heading": "Housing Policy",
         "question": "749. Deputy Richard Boyd Barrett asked the Minister for Housing, Local Government and Heritage his Department's best estimation as to the contribution of site value to the cost of delivering housing in Ireland, by county; and whether any reports drafted by his Department, or agencies under its remit, consider the contribution of zoning changes to site values and therefore housing delivery costs. [65841/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/749/"
-      },
-      {
-        "date": "2026-09-16",
-        "deputy": "Richard Boyd Barrett",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "746. Deputy Richard Boyd Barrett asked the Minister for Housing, Local Government and Heritage the estimated the size and value of the residential-zoned land bank. [65845/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/746/"
-      },
-      {
-        "date": "2026-09-16",
-        "deputy": "Richard Boyd Barrett",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "750. Deputy Richard Boyd Barrett asked the Minister for Housing, Local Government and Heritage the estimated total area of vacant or underutilised residential zoned land in the State, broken down by county; and the estimated cost of purchasing this land at market rates; and the contribution made by residential zoning to the valuation of the land. [65839/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/750/"
-      },
-      {
-        "date": "2026-09-07",
-        "deputy": "Barry Ward",
-        "department": "Housing",
-        "heading": "Housing Policy",
-        "question": "1706. Deputy Barry Ward asked the Minister for Housing, Local Government and Heritage the mechanisms in place within the Planning and Development (Exempted Development Act (Act of 2000)) (No. 3) Regulations 2026 for modular homes that existed prior to the enacting of the legislation or separate dwellings within a primary residence (details supplied); whether owners will be required to register tenancies with the RTB; and if he will make a statement on the matter. [59927/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1706/"
       }
     ]
   },
   {
     "constituency": "Galway East",
     "questions": [
+      {
+        "date": "2026-12-08",
+        "deputy": "Albert Dolan",
+        "department": "Housing",
+        "heading": "Housing Policy",
+        "question": "527. Deputy Albert Dolan asked the Minister for Housing, Local Government and Heritage if he is aware that victims and survivors of domestic, sexual and gender-based violence seeking to transfer their social housing waiting-list time between local authorities are being refused due to differing income eligibility thresholds; if he considers this consistent with the objectives of the transfer protocol; if he will amend the protocol to prevent applicants being disadvantaged by such differences (details supplied); and if he will make a statement on the matter. [87553/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/527/"
+      },
       {
         "date": "2026-11-24",
         "deputy": "Albert Dolan",
@@ -9746,20 +9746,20 @@
         "heading": "Health Service Executive",
         "question": "380. Deputy Albert Dolan asked the Minister for Health if the HSE is continuing to incur rental costs for portacabins located at Galway Airport that were put in place during the Covid-19 pandemic; if so, to provide a breakdown of all expenditure associated with these units, including rent, maintenance and any related costs, for each of the past six years, in tabular form; and if she will make a statement on the matter. [38663/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-21/380/"
-      },
-      {
-        "date": "2026-05-19",
-        "deputy": "Albert Dolan",
-        "department": "Housing",
-        "heading": "Departmental Data",
-        "question": "586. Deputy Albert Dolan asked the Minister for Housing, Local Government and Heritage further to Parliamentary Question No.698 of 28 April 2026, if his Department plans to make the Local Authority Regional Homelessness Financial Reports, published on his Department's website, available in future in machine-readable formats (details supplied), in line with open data standards; and if he will make a statement on the matter. [36618/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/586/"
       }
     ]
   },
   {
     "constituency": "Galway West",
     "questions": [
+      {
+        "date": "2026-12-08",
+        "deputy": "John Connolly",
+        "department": "Housing",
+        "heading": "National Parks and Wildlife Service",
+        "question": "511. Deputy John Connolly asked the Minister for Housing, Local Government and Heritage the details of the capital projects currently proposed by the National Parks and Wildlife Services at the Connemara National Park in Letterfrack; the status of the projects; and the timeline for their completion. [86889/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/511/"
+      },
       {
         "date": "2026-12-03",
         "deputy": "Mairéad Farrell",
@@ -10231,20 +10231,28 @@
         "heading": "Renewable Energy Generation",
         "question": "166. Deputy Mairéad Farrell asked the Minister for Housing, Local Government and Heritage further to Parliamentary Question No. 689 of 12 May 2026, if he will clarify what is meant by \"under the microgeneration support scheme led by the Department of Climate, Energy and the Environment, 'solar PV is available for all domestic premises'; the way in which this is the case if local authority tenants are not eligible to apply for any solar PV grant and parameters for local authorities to install solar PV on their domestic premises is very narrow; and if he will make a statement on the matter. [37979/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-20/166/"
-      },
-      {
-        "date": "2026-05-19",
-        "deputy": "John Connolly",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "206. Deputy John Connolly asked the Minister for Housing, Local Government and Heritage the number of first-time buyers in Galway that have benefitted from the first home scheme; and if he will make a statement on the matter. [37340/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/206/"
       }
     ]
   },
   {
     "constituency": "Kerry",
     "questions": [
+      {
+        "date": "2026-12-09",
+        "deputy": "Michael Healy-Rae",
+        "department": "Justice",
+        "heading": "International Protection",
+        "question": "167. Deputy Michael Healy-Rae asked the Minister for Justice, Home Affairs and Migration whether any funding provided under the International Protection Integration Fund, the Communities Integration Fund, the Integration Fund or any other migrant integration funding stream can be used, either directly or indirectly, to assist international protection applicants, refugees or beneficiaries of temporary protection in establishing privately operated commercial businesses; and whether such funding can be used towards premises, equipment, rent or other business start-up costs. [88345/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/167/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Pa Daly",
+        "department": "Housing",
+        "heading": "Official Engagements",
+        "question": "528. Deputy Pa Daly asked the Minister for Housing, Local Government and Heritage the details of all official engagements and meetings attended by him, and-or the Ministers of State within his Department, during the period since taking up office. [87591/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/528/"
+      },
       {
         "date": "2026-12-03",
         "deputy": "Michael Cahill",
@@ -10708,28 +10716,20 @@
         "heading": "Housing Schemes",
         "question": "1711. Deputy Pa Daly asked the Minister for Housing, Local Government and Heritage the number of applications received, approved and refused under the croí cónaithe vacant property refurbishment grant in County Kerry in each of the quarters since the grant's inception and to date in 2026, in tabular form; and if he will make a statement on the matter. [56825/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1711/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Pa Daly",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "1717. Deputy Pa Daly asked the Minister for Housing, Local Government and Heritage the number of applications received, approved, rejected and paid under the vacant property refurbishment grant scheme in County Kerry in each of the years since the scheme's inception. [56866/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1717/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Pa Daly",
-        "department": "Public Expenditure",
-        "heading": "Office of Public Works",
-        "question": "884. Deputy Pa Daly asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the funding allocated to maintaining vacant properties owned by the OPW, broken down by property since they were originally vacated; the breakdown of the average cost to bring a vacant property owned by the OPW into use for social housing; the breakdown of the overall cost to bring vacant properties owned by the OPW back into use for social housing; the breakdown of the overall cost to maintain former Garda stations owned by the OPW that are now vacant; and the breakdown of the overall cost to maintain decentralisation sites owned by the OPW that are now vacant in each of the years 2020 and to date in 2026, in tabular form. [56140/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/884/"
       }
     ]
   },
   {
     "constituency": "Kildare North",
     "questions": [
+      {
+        "date": "2026-12-09",
+        "deputy": "Réada Cronin",
+        "department": "Justice",
+        "heading": "Domestic, Sexual and Gender-based Violence",
+        "question": "157. Deputy Réada Cronin asked the Minister for Justice, Home Affairs and Migration the steps being taken by Cuan, local authorities, the housing agency and the Department of Housing, Local Government and Heritage, to accelerate the expansion of refuge and safe home provision, particularly in North Kildare. [88267/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/157/"
+      },
       {
         "date": "2026-12-03",
         "deputy": "Aidan Farrelly",
@@ -11201,20 +11201,36 @@
         "heading": "Departmental Programmes",
         "question": "1735. Deputy Aidan Farrelly asked the Minister for Housing, Local Government and Heritage his plans to provide local authorities with resources to provide full-time fire services and those that he has identified to date [25484/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/1735/"
-      },
-      {
-        "date": "2026-04-14",
-        "deputy": "Aidan Farrelly",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "1654. Deputy Aidan Farrelly asked the Minister for Housing, Local Government and Heritage if he has received a business case or a request for funding in respect of infrastructure related to the delivery of housing in Wicklow. [24006/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/1654/"
       }
     ]
   },
   {
     "constituency": "Kildare South",
     "questions": [
+      {
+        "date": "2026-12-08",
+        "deputy": "Seán Ó Fearghaíl",
+        "department": "Housing",
+        "heading": "Homeless Persons Supports",
+        "question": "520. Deputy Seán Ó Fearghaíl asked the Minister for Housing, Local Government and Heritage the guidance, instructions or directions issued by his Department to local authorities and agencies providing homeless services, regarding the provision of emergency accommodation to Ukrainian nationals residing in the State under temporary protection; and whether any directions have been issued restricting access to accommodation for such persons. [87244/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/520/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Seán Ó Fearghaíl",
+        "department": "Housing",
+        "heading": "Housing Policy",
+        "question": "521. Deputy Seán Ó Fearghaíl asked the Minister for Housing, Local Government and Heritage the measures being taken to support single-income earners who do not qualify for social housing but are unable to afford home ownership or private rental accommodation; whether consideration is being given to reviewing the eligibility and affordability criteria for cost-rental and affordable housing schemes in respect of single-person households and those who previously owned a home but have since lost that security following relationship breakdown or other significant changes in circumstances. [87247/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/521/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Seán Ó Fearghaíl",
+        "department": "Justice",
+        "heading": "International Protection",
+        "question": "598. Deputy Seán Ó Fearghaíl asked the Minister for Justice, Home Affairs and Migration the arrangements in place where a vulnerable Ukrainian national residing in the State under Temporary Protection becomes homeless and requires emergency accommodation at short notice; the agency responsible for providing such accommodation; and the out-of-hours supports available. [87245/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/598/"
+      },
       {
         "date": "2026-12-03",
         "deputy": "Seán Ó Fearghaíl",
@@ -11670,30 +11686,6 @@
         "heading": "Housing Schemes",
         "question": "432. Deputy Mark Wall asked the Minister for Housing, Local Government and Heritage his plans to provide additional funding to the housing aid grants for local authorities who have now closed these grants, quoting lack of funding; and if he will make a statement on the matter. [47125/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/432/"
-      },
-      {
-        "date": "2026-06-16",
-        "deputy": "Mark Wall",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "709. Deputy Mark Wall asked the Minister for Justice, Home Affairs and Migration if he has assessed the potential impact of income thresholds and housing requirements for Ukrainians transitioning from temporary protection to another immigration status; whether flexibility or exemptions will be provided for those who may struggle to meet such criteria despite being employed and integrated; if specific provisions are being considered for vulnerable groups including single parents, large families, pensioners, students and carers; if special consideration will be given to individuals from occupied or frontline regions who cannot safely return; and if he will make a statement on the matter. [45771/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/709/"
-      },
-      {
-        "date": "2026-06-10",
-        "deputy": "Shónagh Ní Raghallaigh",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "133. Deputy Shónagh Ní Raghallaigh asked the Minister for Housing, Local Government and Heritage his plans to raise the rate paid out in housing adaptation grants scheme in the context of rising building costs; and if he will make a statement on the matter. [44301/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-10/133/"
-      },
-      {
-        "date": "2026-06-10",
-        "deputy": "Shónagh Ní Raghallaigh",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "134. Deputy Shónagh Ní Raghallaigh asked the Minister for Housing, Local Government and Heritage the number of vacant and derelict property grants approved, refused and paid out in each county since the introduction of the scheme; the total funding drawn down; and if he will make a statement on the matter. [44347/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-10/134/"
       }
     ]
   },
@@ -13257,6 +13249,14 @@
     "constituency": "Louth",
     "questions": [
       {
+        "date": "2026-12-08",
+        "deputy": "Paula Butterly",
+        "department": "Housing",
+        "heading": "Wind Energy Guidelines",
+        "question": "508. Deputy Paula Butterly asked the Minister for Housing, Local Government and Heritage the position regarding the Wind Turbine Regulation Bill 2025; the actions taken since the decision to defer the Bill for twelve months; the progress made in finalising the National Planning Statement on Wind Energy; and the timeline for the publication, consultation and implementation of updated measures relating to wind turbine noise, setback distances and shadow flicker. [86754/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/508/"
+      },
+      {
         "date": "2026-12-01",
         "deputy": "Ged Nash",
         "department": "Education",
@@ -13727,14 +13727,6 @@
         "heading": "Renewable Energy Generation",
         "question": "492. Deputy Paula Butterly asked the Minister for Housing, Local Government and Heritage if he will consider amending Part L of the Building Regulations to introduce a mandatory requirement that all new-build residential properties be equipped with an on-site renewable energy system such as solar panels or other appropriate technologies together with integrated battery storage solutions (details supplied). [31944/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/492/"
-      },
-      {
-        "date": "2026-04-29",
-        "deputy": "Paula Butterly",
-        "department": "Housing",
-        "heading": "Departmental Funding",
-        "question": "157. Deputy Paula Butterly asked the Minister for Housing, Local Government and Heritage if he is aware that Louth County Council has been required to pause the general acceptance of Housing Adaptation Grants, Mobility Aid Grants and Housing for Older Persons Grants in 2026 due to the level of demand and funding already committed; whether additional funding will be made available to local authorities later this year to address unmet demand; and if he will make a statement on the matter. [31180/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-29/157/"
       }
     ]
   },
@@ -14227,6 +14219,30 @@
     "constituency": "Meath East",
     "questions": [
       {
+        "date": "2026-12-08",
+        "deputy": "Darren O'Rourke",
+        "department": "Housing",
+        "heading": "Emergency Planning",
+        "question": "510. Deputy Darren O'Rourke asked the Minister for Housing, Local Government and Heritage to outline the chain of responsibility for the preparation and implementation of a major emergency plan. [86896/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/510/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Darren O'Rourke",
+        "department": "Housing",
+        "heading": "Housing Policy",
+        "question": "532. Deputy Darren O'Rourke asked the Minister for Housing, Local Government and Heritage for an update on the Draft National Planning Statement to Transform Approach to Rural Housing; if it has been assessed under the relevant EU Environmental Directives; if environmental impact assessment or public consultation is needed; and the indicative next steps and timeline for the statement to be adopted. [87806/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/532/"
+      },
+      {
+        "date": "2026-12-08",
+        "deputy": "Gillian Toole",
+        "department": "Housing",
+        "heading": "Land Issues",
+        "question": "514. Deputy Gillian Toole asked the Minister for Housing, Local Government and Heritage the procedure in place when there are discrepancies between the maps on the OSI System/Old Grid and those which have been transferred to the new ITM Grid. [86822/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/514/"
+      },
+      {
         "date": "2026-12-01",
         "deputy": "Darren O'Rourke",
         "department": "Social",
@@ -14681,30 +14697,6 @@
         "heading": "Cabinet Committees",
         "question": "20. Deputy Darren O'Rourke asked the Taoiseach when the Cabinet committee on housing will next meet. [33553/25]",
         "url": "https://www.oireachtas.ie/en/debates/question/2025-07-15/20/"
-      },
-      {
-        "date": "2025-07-08",
-        "deputy": "Darren O'Rourke",
-        "department": "Housing",
-        "heading": "Local Authorities",
-        "question": "543. Deputy Darren O'Rourke asked the Minister for Housing, Local Government and Heritage further to Parliamentary Question No. 495 of 1 April 2025, the number of graduate planner posts and staff officer posts in the first tranche of supports. [37842/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-07-08/543/"
-      },
-      {
-        "date": "2025-07-08",
-        "deputy": "Darren O'Rourke",
-        "department": "Housing",
-        "heading": "Local Authorities",
-        "question": "544. Deputy Darren O'Rourke asked the Minister for Housing, Local Government and Heritage further to Parliamentary Question No. 495 of 1 April 2025, the job titles that the graduate planners from the first tranche of supports took in Meath County Council planning department. [37843/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-07-08/544/"
-      },
-      {
-        "date": "2025-07-01",
-        "deputy": "Darren O'Rourke",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "26. Deputy Darren O'Rourke asked the Minister for Housing, Local Government and Heritage the steps he is taking to ensure affordable housing is delivered in County Meath; and if he will make a statement on the matter. [35256/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-07-01/26/"
       }
     ]
   },
@@ -16515,6 +16507,14 @@
   {
     "constituency": "Tipperary North",
     "questions": [
+      {
+        "date": "2026-12-08",
+        "deputy": "Ryan O'Meara",
+        "department": "Housing",
+        "heading": "Departmental Policies",
+        "question": "533. Deputy Ryan O'Meara asked the Minister for Housing, Local Government and Heritage the key policy achievements and notable developments under his remit in 2026. [87776/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/533/"
+      },
       {
         "date": "2026-12-03",
         "deputy": "Ryan O'Meara",
@@ -18477,6 +18477,14 @@
     "constituency": "Wicklow-Wexford",
     "questions": [
       {
+        "date": "2026-12-08",
+        "deputy": "Malcolm Byrne",
+        "department": "Housing",
+        "heading": "Departmental Programmes",
+        "question": "515. Deputy Malcolm Byrne asked the Minister for Housing, Local Government and Heritage to provide an update on the implementation of the Nature Restoration Law; and the compensation measures that may be available to farmers and landowners where they give over their lands to nature. [86730/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/515/"
+      },
+      {
         "date": "2026-12-03",
         "deputy": "Malcolm Byrne",
         "department": "Housing",
@@ -18947,14 +18955,6 @@
         "heading": "Housing Schemes",
         "question": "662. Deputy Malcolm Byrne asked the Minister for Housing, Local Government and Heritage the number of first-time buyers in County Wicklow that have benefitted from the first home scheme; and if he will make a statement on the matter. [38797/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/662/"
-      },
-      {
-        "date": "2026-05-19",
-        "deputy": "Malcolm Byrne",
-        "department": "Housing",
-        "heading": "Departmental Staff",
-        "question": "612. Deputy Malcolm Byrne asked the Minister for Housing, Local Government and Heritage the number of additional staff employed or that will be employed by his Department directly or under contract for the purposes of Ireland’s presidency of the Council of the European Union in 2026 [37456/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/612/"
       }
     ]
   }
