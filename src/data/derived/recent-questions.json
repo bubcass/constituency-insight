@@ -991,6 +991,14 @@
       {
         "date": "2026-12-10",
         "deputy": "Donna McGettigan",
+        "department": "Defence",
+        "heading": "Airport Security",
+        "question": "192. Deputy Donna McGettigan asked the Minister for Defence the annual cost of providing army personnel as security in Shannon Airport; and the way in which this figure compares to other airports in the Country. [86974/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/192/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Donna McGettigan",
         "department": "Education",
         "heading": "Special Educational Needs",
         "question": "32. Deputy Donna McGettigan asked the Minister for Education and Youth when a decision will be made on a potential second ASD classroom in Scariff National School, County Clare. [86976/26]",
@@ -1443,14 +1451,6 @@
         "heading": "Flood Risk Management",
         "question": "11. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to provide an update on plans to install flood mitigating measures in Shannon town and Shannon Airport. [86978/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/11/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Donna McGettigan",
-        "department": "Climate",
-        "heading": "Litter Pollution",
-        "question": "118. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether litter or plastic pollution monitoring was discussed at any EU Council meeting or working party chaired by Ireland during its 2026 EU Presidency, and to identify the meeting, date and document reference for any national litter pollution monitoring system results presented. [86861/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/118/"
       }
     ]
   },
@@ -1472,6 +1472,22 @@
         "heading": "Special Educational Needs",
         "question": "96. Deputy James O'Connor asked the Minister for Education and Youth the number of special class places that were sanctioned for 2027/2028 in east Cork. [88319/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/96/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Noel McCarthy",
+        "department": "Foreign",
+        "heading": "Passport Services",
+        "question": "198. Deputy Noel McCarthy asked the Minister for Foreign Affairs and Trade to provide an update on a passport application for a person (details supplied), where the applicant is seeking a name change and has provided substantial supporting documentation proving use of this name over the past two years but is still being requested for further proof. [88402/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/198/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Noel McCarthy",
+        "department": "Foreign",
+        "heading": "Passport Services",
+        "question": "202. Deputy Noel McCarthy asked the Minister for Foreign Affairs and Trade to outline the amount of documentation required to prove the use of a particular name over a two year period as part of a name change request on a passport application; and if after submission of this documentation, the procedure if no further supporting documents can be provided by the applicant in this regard. [88398/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/202/"
       },
       {
         "date": "2026-12-08",
@@ -1920,22 +1936,6 @@
         "heading": "Departmental Programmes",
         "question": "77. Deputy Pat Buckley asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation in relation to the desktop study to identify interim flood mitigation measures for Mogeely and Castlemartyr, if both the 2025 and 2026 funding allocations relate to the comprehensive flood investigation and survey work for Mogeely; and the reason the 2026 allocation on Floodinfo.ie is described as a \"desktop study\"; and if the plan is to undertake a much more extensive investigation. [83672/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/77/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Pat Buckley",
-        "department": "Public Expenditure",
-        "heading": "Departmental Programmes",
-        "question": "78. Deputy Pat Buckley asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if the combined funding of €715,313 for the study to identify interim flood mitigation measures for Mogeely and Castlemartyr recovers the full investigation, design and assessment of appropriate flood mitigation measures; if not, if further funding will be required; the anticipated timescale for commencing and completing the investigation; and when residents can expect to be informed of its findings. [83670/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/78/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Pat Buckley",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "165. Deputy Pat Buckley asked the Minister for Housing, Local Government and Heritage to extend the first home scheme to include second-hand homes for eligible first-time buyers. [83999/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/165/"
       }
     ]
   },
@@ -2013,6 +2013,14 @@
         "heading": "Special Educational Needs",
         "question": "84. Deputy Eoghan Kenny asked the Minister for Education and Youth to outline her plans for the future of the Special Needs Assistant Workforce Development Plan following its rejection by union members; and if she will make a statement on the matter. [88299/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/84/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Thomas Gould",
+        "department": "Defence",
+        "heading": "Defence Forces",
+        "question": "197. Deputy Thomas Gould asked the Minister for Defence the number of Irish troops she intends to send abroad in 2027. [87853/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/197/"
       },
       {
         "date": "2026-12-10",
@@ -2413,14 +2421,6 @@
         "heading": "Driver Licences",
         "question": "237. Deputy Ken O'Flynn asked the Minister for Transport further to Parliamentary Question No. 83073 of 2026, if he will publish the technical assessment of Georgia's driver licensing and testing system carried out before the Road Traffic (Recognition of Foreign Driving Licences) (Georgia) Order 2024 (S.I. No. 317 of 2024) was made; the date of that assessment; whether it examined the Georgian training and practical test requirements for categories D, D1, DE and D1E; and if he will make a statement on the matter. [87651/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/237/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Ken O'Flynn",
-        "department": "Transport",
-        "heading": "Driver Licences",
-        "question": "242. Deputy Ken O'Flynn asked the Minister for Transport the current status of the driving licence exchange agreements the Road Safety Authority was asked in 2021 to prioritise with countries that may supply professional bus and truck drivers, including Moldova, North Macedonia, Argentina and Georgia; and whether the arrangement with Georgia has been reviewed since it took effect in June 2024. [87654/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/242/"
       }
     ]
   },
@@ -2916,6 +2916,14 @@
         "date": "2026-12-10",
         "deputy": "Donnchadh Ó Laoghaire",
         "department": "Defence",
+        "heading": "Air Corps",
+        "question": "191. Deputy Donnchadh Ó Laoghaire asked the Minister for Defence the number of PC 12 Air Corps aircraft currently available for operations; the number that are currently grounded as unserviceable due to there being no technicians available to do corrosion checks; and if she will make a statement on the matter. [88352/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/191/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Donnchadh Ó Laoghaire",
+        "department": "Defence",
         "heading": "Defence Forces",
         "question": "125. Deputy Donnchadh Ó Laoghaire asked the Minister for Defence if and when she will provide for permission for NCOs to participate in the first line Reserve of the Defence Forces, given the benefit they can provide in terms of their skill and expertise. [88348/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/125/"
@@ -3383,14 +3391,6 @@
         "heading": "Hospital Staff",
         "question": "285. Deputy Séamus McGrath asked the Minister for Health to comment on the issue of newly qualified nurses in CUH in Cork being paid student rates (details supplied); and if she will make a statement on the matter. [83879/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/285/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Donnchadh Ó Laoghaire",
-        "department": "Defence",
-        "heading": "European Union",
-        "question": "221. Deputy Donnchadh Ó Laoghaire asked the Minister for Defence if she has been informed whether the Director General of the European Union Military Staff will meet with Israeli officials ahead of the launch of the Common Security and Defence Policy Mission to Lebanon; and if so the matters that will be discussed. [83629/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/221/"
       }
     ]
   },
@@ -7281,6 +7281,14 @@
         "date": "2026-12-10",
         "deputy": "Paul McAuliffe",
         "department": "Defence",
+        "heading": "Capital Expenditure Programme",
+        "question": "196. Deputy Paul McAuliffe asked the Minister for Defence the projected capital outturn for her Department in 2026 against the allocation of €300 million; the amount she expects to carry over into 2027; and the steps being taken to ensure her Department and the Defence Forces have the procurement capacity to deliver the €1.7 billion capital allocation under the National Development Plan 2026–2030. [87951/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/196/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Paul McAuliffe",
+        "department": "Defence",
         "heading": "EU Presidency",
         "question": "147. Deputy Paul McAuliffe asked the Minister for Defence the counter-drone capability that will remain in place after Ireland's EU Presidency ends; her plans to extend it to more locations and to the Naval Service; and the lessons learned from Operation Fianna. [87950/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/147/"
@@ -7748,14 +7756,6 @@
         "heading": "Arts Policy",
         "question": "507. Deputy Paul McAuliffe asked the Minister for Culture, Communications and Sport the way in which the Department have assessed applications for the basic income for the arts scheme. [79041/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/507/"
-      },
-      {
-        "date": "2026-11-10",
-        "deputy": "Paul McAuliffe",
-        "department": "Culture",
-        "heading": "Arts Policy",
-        "question": "508. Deputy Paul McAuliffe asked the Minister for Culture, Communications and Sport the way in which his Department has ensured maximum fairness for applicants of the basic income for the arts scheme. [79037/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/508/"
       }
     ]
   },
@@ -7793,6 +7793,14 @@
         "heading": "Special Educational Needs",
         "question": "112. Deputy Maeve O'Connell asked the Minister for Education and Youth for an update on the delivery of a sanctioned special class (details supplied). [88279/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/112/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Shay Brennan",
+        "department": "Defence",
+        "heading": "Defence Forces",
+        "question": "181. Deputy Shay Brennan asked the Minister for Defence the progress made in 2026 with regard to the Implementation Plan for the Report of the Commission on the Defence Forces. [87871/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/181/"
       },
       {
         "date": "2026-12-10",
@@ -8233,14 +8241,6 @@
         "heading": "Student Visas",
         "question": "185. Deputy Sinéad Gibney asked the Minister for Foreign Affairs and Trade the consular and other assistance being provided through its embassy in Tel Aviv to secure the necessary travel documents for Palestinian students who have visas to study in Ireland. [86361/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/185/"
-      },
-      {
-        "date": "2026-12-03",
-        "deputy": "Sinéad Gibney",
-        "department": "Foreign",
-        "heading": "Trade Agreements",
-        "question": "137. Deputy Sinéad Gibney asked the Minister for Foreign Affairs and Trade for an update on her Department's engagements in relation to the EU Morocco trade deal during the Irish Presidency of the EU; the Government's position on this trade deal; and the steps she is taking to ensure the protection of human rights and the right to self-determination in relation to the trade deal. [86336/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/137/"
       }
     ]
   },
@@ -8768,6 +8768,14 @@
         "date": "2026-12-10",
         "deputy": "Seán Crowe",
         "department": "Defence",
+        "heading": "Military Aircraft",
+        "question": "183. Deputy Seán Crowe asked the Minister for Defence to report on the status of all PC-12 aircraft; the recent ground towing incident involving a PC-12; the actions being taken to prevent future reoccurrence; and the recent halt on all operations involving the PC-12 fleet due to maintenance staff shortages. [87975/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/183/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Seán Crowe",
+        "department": "Defence",
         "heading": "Naval Service",
         "question": "135. Deputy Seán Crowe asked the Minister for Defence to report on the process of selecting additional bases for the Irish Naval Service as part of the Naval Service Regeneration Plan. [87979/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/135/"
@@ -9203,14 +9211,6 @@
         "heading": "Cabinet Committees",
         "question": "31. Deputy Paul Murphy asked the Taoiseach when the new Cabinet committee on AI will next meet. [82945/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/31/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Paul Murphy",
-        "department": "Further and Higher Education",
-        "heading": "Childcare Services",
-        "question": "1216. Deputy Paul Murphy asked the Minister for Further and Higher Education, Research, Innovation and Science for an update in relation to the creche at TUD, given the reporting that; the facility, which was built using a grant specifically for childcare, will need to be kept in use as an early learning facility until at least 2029, when the contract expires' (details supplied). [85040/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1216/"
       }
     ]
   },
@@ -9737,6 +9737,14 @@
       {
         "date": "2026-12-10",
         "deputy": "Richard Boyd Barrett",
+        "department": "Defence",
+        "heading": "Military Neutrality",
+        "question": "182. Deputy Richard Boyd Barrett asked the Minister for Defence given her plan to remove the Triple Lock from 'conflict prevention' military missions in order that Irish Defence personnel can take part in missions without a UN Mandate, such as Operation Irini, the assurances she can provide to ensure that those missions will not expand beyond their initial remit and enable Irish Defence Forces personnel to become embroiled in wider military conflicts, such as spillover confrontations involving Russia, Ukraine, and NATO. [88051/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/182/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Richard Boyd Barrett",
         "department": "Education",
         "heading": "Schools Building Projects",
         "question": "101. Deputy Richard Boyd Barrett asked the Minister for Education and Youth whether she will respond to issues at a school (details supplied). [88346/26]",
@@ -10173,14 +10181,6 @@
         "heading": "Local Authorities",
         "question": "86. Deputy Cormac Devlin asked the Minister for Enterprise, Tourism and Employment if Fáilte Ireland will engage with the Dún Laoghaire-Rathdown County Council on a reduced scale or cost-shared New Year's Eve display at Dún Laoghaire Harbour for 2026 or 2027; and if Fáilte Ireland will give local authorities and businesses a minimum notice period before withdrawing funding from established annual events, to allow them to plan. [88173/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/86/"
-      },
-      {
-        "date": "2026-12-09",
-        "deputy": "Cormac Devlin",
-        "department": "Enterprise",
-        "heading": "Local Authorities",
-        "question": "87. Deputy Cormac Devlin asked the Minister for Enterprise, Tourism and Employment the activities to which Fáilte Ireland has re-allocated funding previously provided for the New Year's Eve fireworks displays at Dún Laoghaire Harbour and Howth Harbour; the amount allocated to each; and the alternative attractions being developed with Dún Laoghaire-Rathdown County Council for the New Year period, and for January and February 2027, in tabular form. [88172/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/87/"
       }
     ]
   },
@@ -10699,6 +10699,22 @@
       {
         "date": "2026-12-10",
         "deputy": "Seán Kyne",
+        "department": "Defence",
+        "heading": "Defence Forces",
+        "question": "186. Deputy Seán Kyne asked the Minister for Defence the current timeline for the completion and publication of the National Veterans Policy, as committed to in the Programme for Government; and the key supports it will provide to veterans and their families. [88329/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/186/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Seán Kyne",
+        "department": "Defence",
+        "heading": "Defence Forces",
+        "question": "194. Deputy Seán Kyne asked the Minister for Defence the number and location of Reserve Defence Force training centres currently in operation nationwide; and the measures being taken to improve access to training centres for reserves in rural areas and the West of Ireland. [88304/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/194/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Seán Kyne",
         "department": "Education",
         "heading": "Schools Building Projects",
         "question": "39. Deputy Seán Kyne asked the Minister for Education and Youth the position regarding her plans for the development of a new permanent school building for a school (details supplied). [88087/26]",
@@ -11135,22 +11151,6 @@
         "heading": "Planning Issues",
         "question": "613. Deputy John Connolly asked the Minister for Housing, Local Government and Heritage further to PQ79625/26, to clarify whether a dwelling granted planning permission, including retention permission, for short-term letting remains a residential property, becomes a commercial property or has another planning-use classification; the implications for ownership, residential mortgage eligibility and future sale; whether it may revert to full residential use without further planning permission; and if he will make a statement on the matter. [85630/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/613/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "John Connolly",
-        "department": "Finance",
-        "heading": "Tax Reliefs",
-        "question": "355. Deputy John Connolly asked the Tánaiste and Minister for Finance the rationale for the differential carbon tax treatment of heating LPG compared with kerosene and natural gas under Budget 2027 measures; whether consideration has been given to the impact of the scheduled increases in carbon tax on businesses that are heavily dependent on LPG and have limited practical fuel alternatives (details supplied); whether he intends to take measures to address this disparity; and if he will make a statement on the matter. [85641/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/355/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Mairéad Farrell",
-        "department": "Health",
-        "heading": "Health Service Executive",
-        "question": "1021. Deputy Mairéad Farrell asked the Minister for Health if legal considerations have been given to the new HSE policy regarding access to MRIs for persons over 60 years-of-age; if this decision was clinically based and the evidence for this; and her views on whether this decision will put more pressure on the public health system and increase waiting times as outlined by the IMO. [84863/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1021/"
       }
     ]
   },
@@ -11653,6 +11653,14 @@
       {
         "date": "2026-12-10",
         "deputy": "Joe Neville",
+        "department": "Defence",
+        "heading": "Defence Forces",
+        "question": "187. Deputy Joe Neville asked the Minister for Defence to outline the measures implemented by Government to improve the pay, working conditions and welfare of Defence Forces personnel in recent years; and the impact of these measures on recruitment and retention. [88277/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/187/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Joe Neville",
         "department": "Education",
         "heading": "School Admissions",
         "question": "18. Deputy Joe Neville asked the Minister for Education and Youth the feedback received by her Department from principals who were part of the apply to school pilot for the previous school year. [88333/26]",
@@ -12113,14 +12121,6 @@
         "heading": "Departmental Reports",
         "question": "235. Deputy Aidan Farrelly asked the Tánaiste and Minister for Finance if he, and or his officials, have developed an economic impact assessment and or report in respect of a united Ireland. [86662/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/235/"
-      },
-      {
-        "date": "2026-12-03",
-        "deputy": "Aidan Farrelly",
-        "department": "Health",
-        "heading": "Health Service Executive",
-        "question": "436. Deputy Aidan Farrelly asked the Minister for Health the amount paid in legal costs to each of the top ten legal firms representing plaintiffs in medical negligence cases for the first three quarters of 2026; and the number of cases payments relate to, in tabular form. [86642/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/436/"
       }
     ]
   },
@@ -12637,6 +12637,14 @@
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/126/"
       },
       {
+        "date": "2026-12-10",
+        "deputy": "Sean Fleming",
+        "department": "Defence",
+        "heading": "Defence Forces",
+        "question": "193. Deputy Sean Fleming asked the Minister for Defence for an update on the support she is providing for Defence Forces veterans’ organisations. [87868/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/193/"
+      },
+      {
         "date": "2026-12-09",
         "deputy": "William Aird",
         "department": "Justice",
@@ -13083,14 +13091,6 @@
         "heading": "Housing Schemes",
         "question": "494. Deputy Sean Fleming asked the Minister for Housing, Local Government and Heritage to urgently increase the income limits for people on social housing. [82877/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/494/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Sean Fleming",
-        "department": "Justice",
-        "heading": "International Protection",
-        "question": "594. Deputy Sean Fleming asked the Minister for Justice, Home Affairs and Migration to outline the position regarding his Department entering into contracts for IPAS where accommodate is for small groups of people such as 20, 50 or under 100 people; and if it is the policy of his Department to have a number of small such facilities spread around the country or to have a lesser number of larger facilities in key areas. [82874/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/594/"
       }
     ]
   },
@@ -14563,6 +14563,14 @@
       {
         "date": "2026-12-10",
         "deputy": "Erin McGreehan",
+        "department": "Defence",
+        "heading": "Naval Service",
+        "question": "190. Deputy Erin McGreehan asked the Minister for Defence if she has examined the potential for a naval base in Louth. [87866/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/190/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Erin McGreehan",
         "department": "Education",
         "heading": "School Enrolments",
         "question": "14. Deputy Erin McGreehan asked the Minister for Education and Youth if her Department is engaging with a school (details supplied) in relation to their infrastructural challenges due to rising enrolment numbers. [87798/26]",
@@ -15023,14 +15031,6 @@
         "heading": "Healthcare Policy",
         "question": "901. Deputy Paula Butterly asked the Minister for Health if she will provide details of the clinical evidence, referral data, advice and guidelines considered in the review that resulted in the removal of MRI scans of the hip and knee for patients aged 60 years and over from the GP access to community diagnostics scheme. [84415/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/901/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Paula Butterly",
-        "department": "Rural",
-        "heading": "Rural Schemes",
-        "question": "102. Deputy Paula Butterly asked the Minister for Rural and Community Development and the Gaeltacht in light of the increase in LEADER funding from €32 million to €43 million in budget 2027, the way in which this additional funding will be allocated; the way in which County Louth is expected to benefit from the increased allocation; and if he will make a statement on the matter. [84794/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/102/"
       }
     ]
   },
@@ -15044,6 +15044,14 @@
         "heading": "Child Poverty",
         "question": "104. Deputy Keira Keogh asked the Minister for Education and Youth the steps her Department is taking to reduce educational disadvantage among children from low-income households and to break the cycle of intergenerational poverty; and if she will make a statement on the matter. [78241/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/104/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Keira Keogh",
+        "department": "Defence",
+        "heading": "Emergency Planning",
+        "question": "185. Deputy Keira Keogh asked the Minister for Defence the role the Defence Forces currently play in supporting emergency response efforts during severe weather events in County Mayo; and whether additional resources are being considered to enhance regional resilience; and if she will make a statement on the matter. [88199/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/185/"
       },
       {
         "date": "2026-12-10",
@@ -15508,14 +15516,6 @@
         "heading": "Land Issues",
         "question": "786. Deputy Paul Lawless asked the Minister for Agriculture, Food and the Marine if he will provide details from the Irish Land Commission records of the vesting of the Keel lands of the Achill Mission Estate, Achill Island, including the date the Keel Sandybanks commonage was vested in the tenants, the schedule of shareholders and shares, and any later Land Commission dealings with that commonage; whether those records are held in his Department's Land Commission archive; the way in which shareholders and their successors may access them; and if he will make a statement on the matter. [84987/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/786/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Paul Lawless",
-        "department": "Agriculture",
-        "heading": "Land Issues",
-        "question": "817. Deputy Paul Lawless asked the Minister for Agriculture, Food and the Marine the number of herd numbers that have declared the Keel Sandybanks commonage parcels, Achill, under the basic income support for sustainability and ACRES schemes in each of the years 2020 to 2026; whether his Department's records show Mayo County Council as an owner or claimant of those parcels; the effect on those payments if the land is vested in the council; and if he will make a statement on the matter. [84985/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/817/"
       }
     ]
   },
@@ -16503,6 +16503,14 @@
       {
         "date": "2026-12-10",
         "deputy": "John Clendennen",
+        "department": "Defence",
+        "heading": "Communications Surveillance",
+        "question": "188. Deputy John Clendennen asked the Minister for Defence the measures being taken or progressed by her Department to strengthen the protection and resilience of critical national infrastructure including strategically important communications infrastructure. [87815/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/188/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "John Clendennen",
         "department": "Education",
         "heading": "School Staff",
         "question": "28. Deputy John Clendennen asked the Minister for Education and Youth for an update on the implementation of the Workplace Relations Commission proposals concerning the pay and conditions of school secretaries and caretakers; the position regarding the Labour Court recommendation on comparable pension entitlements; and the timeline for reaching a resolution on this outstanding issue. [87813/26]",
@@ -16963,14 +16971,6 @@
         "heading": "International Protection",
         "question": "699. Deputy Carol Nolan asked the Minister for Justice, Home Affairs and Migration whether his Department has entered into any bilateral or EU-level discussions regarding the transfer of rejected international protection applicants to third-country return hubs; and if legal advice has been sought from the Attorney General on the compatibility of such arrangements with Irish and EU law. [84925/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/699/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Carol Nolan",
-        "department": "Justice",
-        "heading": "Legislative Measures",
-        "question": "730. Deputy Carol Nolan asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 83164/26, the reasons for which each person had their citizenship revoked. [85603/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/730/"
       }
     ]
   },
@@ -20383,6 +20383,14 @@
       {
         "date": "2026-12-10",
         "deputy": "Brian Brennan",
+        "department": "Defence",
+        "heading": "Military Neutrality",
+        "question": "195. Deputy Brian Brennan asked the Minister for Defence to provide a clear statement to confirm that our neutrality will not be affected by the reform of the Triple Lock in the Defence (Amendment) Bill 2026. [88315/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/195/"
+      },
+      {
+        "date": "2026-12-10",
+        "deputy": "Brian Brennan",
         "department": "Education",
         "heading": "School Transport",
         "question": "44. Deputy Brian Brennan asked the Minister for Education and Youth for an update on progress with School Transport 2030; and whether her Department will prioritise expansion of routes and areas where there are significant numbers of students being deemed ineligible due to distance criteria, such as the applicants from Annacurra/Aughrim travelling to a school (details supplied) or from Ferns, County Wexford travelling to secondary schools in Bunclody, County Wexford. [88308/26]",
@@ -20843,14 +20851,6 @@
         "heading": "Rail Network",
         "question": "204. Deputy Malcolm Byrne asked the Minister for Transport the steps he is taking to prevent overcrowding on Dublin to Rosslare trains at weekends, where there are fewer services than weekdays and where there is already overcrowding. [86466/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/204/"
-      },
-      {
-        "date": "2026-12-03",
-        "deputy": "Malcolm Byrne",
-        "department": "Transport",
-        "heading": "Rail Network",
-        "question": "205. Deputy Malcolm Byrne asked the Minister for Transport if he plans to make Iarnród Éireann more accountable to members of the Oireachtas. [86465/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/205/"
       }
     ]
   }
