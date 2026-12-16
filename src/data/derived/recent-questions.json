@@ -1943,6 +1943,14 @@
     "constituency": "Cork North-Central",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Thomas Gould",
+        "department": "Climate",
+        "heading": "Energy Conservation",
+        "question": "10. Deputy Thomas Gould asked the Minister for Climate, Energy and the Environment if climate policy prohibits older people from accessing grants for replacing boilers. [89506/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/10/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Colm Burke",
         "department": "Defence",
@@ -2413,14 +2421,6 @@
         "heading": "Artificial Intelligence",
         "question": "342. Deputy Ken O'Flynn asked the Minister for Enterprise, Tourism and Employment the engagement the AI Office of Ireland has had since its establishment with providers of general purpose AI models with systemic risk whose EU establishment is in the State; the arrangements in place with the European Commission AI Office for sharing information on serious incidents involving such models; and if he will make a statement on the matter. [87501/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/342/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Ken O'Flynn",
-        "department": "Enterprise",
-        "heading": "Artificial Intelligence",
-        "question": "343. Deputy Ken O'Flynn asked the Minister for Enterprise, Tourism and Employment which body or office holder in the State has the legal power to order that an artificial intelligence system or general purpose AI model available in Ireland be withdrawn, restricted or switched off where it presents a serious risk to public safety; the statutory basis for that power; how quickly such an order could be made and given effect; and if he will make a statement on the matter. [87500/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/343/"
       }
     ]
   },
@@ -4368,6 +4368,22 @@
     "constituency": "Dublin Bay North",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Naoise Ó Muirí",
+        "department": "Climate",
+        "heading": "Energy Infrastructure",
+        "question": "13. Deputy Naoise Ó Muirí asked the Minister for Climate, Energy and the Environment whether the State remains on track to meet its 2030 renewable electricity targets following the achievement of more than 9 GW of renewable electricity capacity; and the role offshore wind will play in meeting those targets. [89518/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/13/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Naoise Ó Muirí",
+        "department": "Climate",
+        "heading": "Legislative Process",
+        "question": "5. Deputy Naoise Ó Muirí asked the Minister for Climate, Energy and the Environment following the completion of pre-legislative scrutiny of the renewable heat obligation Bill, the timeline for its implementation. [89630/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/5/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Barry Heneghan",
         "department": "Education",
@@ -4830,22 +4846,6 @@
         "heading": "Departmental Funding",
         "question": "132. Deputy Naoise Ó Muirí asked the Minister for Climate, Energy and the Environment the number of sports clubs and organisations in each county that have received support under the initiative for sports organisations announced in November 2025, in tabular form; and when the next round will open. [87534/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/132/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Naoise Ó Muirí",
-        "department": "Climate",
-        "heading": "Departmental Funding",
-        "question": "138. Deputy Naoise Ó Muirí asked the Minister for Climate, Energy and the Environment the funding allocated to each local authority under the Community Climate Action Programme in each of the years 2024 to 2026; the number of community projects funded in each, in tabular form; and when the next funding call will open. [87528/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/138/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Naoise Ó Muirí",
-        "department": "Justice",
-        "heading": "Departmental Reports",
-        "question": "644. Deputy Naoise Ó Muirí asked the Minister for Justice, Home Affairs and Migration the reason reports (details supplied) have ceased to be published since June 2026; and if these statistics will be made available. [87765/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/644/"
       }
     ]
   },
@@ -10188,6 +10188,14 @@
     "constituency": "Galway East",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Louis O'Hara",
+        "department": "Climate",
+        "heading": "Energy Prices",
+        "question": "26. Deputy Louis O'Hara asked the Minister for Climate, Energy and the Environment to outline his Department’s efforts to improve energy affordability. [88841/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/26/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Albert Dolan",
         "department": "Housing",
@@ -10658,14 +10666,6 @@
         "heading": "Regeneration Projects",
         "question": "135. Deputy Louis O'Hara asked the Minister for Rural and Community Development and the Gaeltacht if his Department has engaged with Galway County Council recently in relation to the regeneration of Athenry town centre. [84943/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/135/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Louis O'Hara",
-        "department": "Transport",
-        "heading": "Road Safety Authority",
-        "question": "285. Deputy Louis O'Hara asked the Minister for Transport whether his Department or the Road Safety Authority is working on a report focused on the topic of international best practice in learning to drive; and if such work is being carried out, whether there is a timeline for the completion of this report. [85063/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/285/"
       }
     ]
   },
@@ -11158,6 +11158,30 @@
     "constituency": "Kerry",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Pa Daly",
+        "department": "Climate",
+        "heading": "Climate Change Policy",
+        "question": "1. Deputy Pa Daly asked the Minister for Climate, Energy and the Environment his views on the outcome of COP31, particularly the failure to secure a clear international commitment to transition away from fossil fuels; does he accept that this represents a setback for global climate action; and, in light of Ireland’s continued dependence on imported fossil fuels and delays in renewable energy deployment, the specific measures he will take to ensure that Ireland’s domestic energy policy is consistent with the commitments he has advocated internationally. [89329/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Pa Daly",
+        "department": "Climate",
+        "heading": "Climate Change Policy",
+        "question": "4. Deputy Pa Daly asked the Minister for Climate, Energy and the Environment to set out in detail his plans to tackle the rising level of climate disinformation appearing online that is designed to undermine Ireland and Europe’s energy transition. [89538/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/4/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Pa Daly",
+        "department": "Climate",
+        "heading": "Data Centres",
+        "question": "3. Deputy Pa Daly asked the Minister for Climate, Energy and the Environment whether he accepts that the continued expansion of energy-intensive data centres is placing unsustainable pressure on Ireland’s electricity grid; the assessment the Government has done to assess the impact of data centres on household electricity prices, housing delivery and the connection of essential public infrastructure now and into the future; whether he will introduce a framework prioritising new grid connections for housing, public services and strategically important infrastructure over additional data centre developments; and whether he will commit to restructuring network charges so that data centres pay their fair share. [89328/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/3/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Michael Cahill",
         "department": "Defence",
@@ -11612,30 +11636,6 @@
         "heading": "Mother and Baby Homes",
         "question": "210. Deputy Pa Daly asked the Minister for Children, Disability and Equality the number of applicants who have appealed decisions made under the mother and baby institutions payment scheme; the number of successful appeals; and the most common grounds for appeal. [88000/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/210/"
-      },
-      {
-        "date": "2026-12-09",
-        "deputy": "Pa Daly",
-        "department": "Culture",
-        "heading": "National Cultural Institutions",
-        "question": "118. Deputy Pa Daly asked the Minister for Culture, Communications and Sport if his Department is providing funding to the National Gallery of Ireland to fund its development programme. [87989/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-09/118/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Danny Healy-Rae",
-        "department": "Climate",
-        "heading": "Mining Industry",
-        "question": "151. Deputy Danny Healy-Rae asked the Minister for Climate, Energy and the Environment for an update on mineral prospecting licences in the Kerry area (details supplied). [87761/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/151/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Danny Healy-Rae",
-        "department": "Climate",
-        "heading": "Recycling Policy",
-        "question": "139. Deputy Danny Healy-Rae asked the Minister for Climate, Energy and the Environment the position regarding an increase in the cost of levies for recycling silage wrap (details supplied). [86703/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/139/"
       }
     ]
   },
@@ -12613,6 +12613,14 @@
     "constituency": "Laois",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Brian Stanley",
+        "department": "Climate",
+        "heading": "Data Centres",
+        "question": "2. Deputy Brian Stanley asked the Minister for Climate, Energy and the Environment the measures the Government and his Department are taking to deal with the increasing demand for electricity by data centres; the impact on prices for households and businesses; and the measures being taken to reduce the escalating discharge of greenhouse gas emissions. [89195/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/2/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Brian Stanley",
         "department": "Education",
@@ -13083,14 +13091,6 @@
         "heading": "Prison Service",
         "question": "76. Deputy Brian Stanley asked the Minister for Justice, Home Affairs and Migration if his Department and the Irish Prison Service, IPS, will consider providing a more comprehensive medical primary care service at Portlaoise and Midlands Prison to reduce the number of prisoner transfers to Portlaoise hospital for medical treatment. [83334/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/76/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Sean Fleming",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "494. Deputy Sean Fleming asked the Minister for Housing, Local Government and Heritage to urgently increase the income limits for people on social housing. [82877/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/494/"
       }
     ]
   },
@@ -14553,6 +14553,30 @@
     "constituency": "Louth",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Paula Butterly",
+        "department": "Climate",
+        "heading": "Medical Aids and Appliances",
+        "question": "9. Deputy Paula Butterly asked the Minister for Climate, Energy and the Environment the measures currently in place to protect people who are dependent on electrically powered medical equipment in their homes during electricity outages; whether he will consider the introduction of a grant scheme to assist such households with the cost of backup power supplies; and if he will make a statement on the matter. [89137/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/9/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Ruairí Ó Murchú",
+        "department": "Climate",
+        "heading": "Energy Conservation",
+        "question": "7. Deputy Ruairí Ó Murchú asked the Minister for Climate, Energy and the Environment the number of applications received to date under the new solar PV grant scheme and the increased grant limits under the warmer homes scheme. [89338/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/7/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Ruairí Ó Murchú",
+        "department": "Climate",
+        "heading": "Energy Conservation",
+        "question": "17. Deputy Ruairí Ó Murchú asked the Minister for Climate, Energy and the Environment if he will introduce an emergency support mechanism for households whose oil or gas boilers have irretrievably broken down in circumstances (details supplied); and the interim heating solutions that will be provided to ensure these households are not left without proper heating. [89335/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/17/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Erin McGreehan",
         "department": "Defence",
@@ -15007,30 +15031,6 @@
         "heading": "Trade Sanctions",
         "question": "112. Deputy Ruairí Ó Murchú asked the Minister for Foreign Affairs and Trade the humanitarian assistance and diplomatic action Ireland is undertaking to address the worsening humanitarian crisis in Cuba; the way in which she is using Ireland’s Presidency of the Council of the European Union to secure increased aid and access to food, medicines and essential energy supplies, and to press for the lifting of the United States embargo. [85255/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/112/"
-      },
-      {
-        "date": "2026-12-02",
-        "deputy": "Ged Nash",
-        "department": "Agriculture",
-        "heading": "Coillte Teoranta",
-        "question": "215. Deputy Ged Nash asked the Minister for Agriculture, Food and the Marine the steps his Department is taking to ensure Foyle's Way forest walk (details supplied) remains open and accessible to the public. [86116/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/215/"
-      },
-      {
-        "date": "2026-12-02",
-        "deputy": "Ged Nash",
-        "department": "Housing",
-        "heading": "Departmental Data",
-        "question": "151. Deputy Ged Nash asked the Minister for Housing, Local Government and Heritage if his Department can provide figures for the presence of seals in the Boyne River, for each of the last three years and report on whose responsibility it is to gather and maintain those figures. [85838/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/151/"
-      },
-      {
-        "date": "2026-12-02",
-        "deputy": "Ged Nash",
-        "department": "Health",
-        "heading": "Health Services Waiting Lists",
-        "question": "256. Deputy Ged Nash asked the Minister for Health if the HSE can provide an update on the commencement of treatment for an individual (details supplied). [85823/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/256/"
       }
     ]
   },
@@ -15523,6 +15523,22 @@
     "constituency": "Meath East",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Darren O'Rourke",
+        "department": "Climate",
+        "heading": "Energy Conservation",
+        "question": "12. Deputy Darren O'Rourke asked the Minister for Climate, Energy and the Environment for an update on heat pump installations compared with targets; and the measures he is taking to increase uptake. [88583/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/12/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Darren O'Rourke",
+        "department": "Climate",
+        "heading": "Energy Prices",
+        "question": "28. Deputy Darren O'Rourke asked the Minister for Climate, Energy and the Environment for an update on the work of the national energy affordability task force. [88582/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/28/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Darren O'Rourke",
         "department": "Defence",
@@ -15985,22 +16001,6 @@
         "heading": "Charitable and Voluntary Organisations",
         "question": "393. Deputy Gillian Toole asked the Minister for Enterprise, Tourism and Employment if the Corporate Enforcement Authority tracks statutory non-compliance by charity trustees acting as company directors under section 228 of the Companies Act 2014 where trustees fail to report indictable statutory vetting subversions, off-system salary disbursals, and safeguarding resignations to statutory auditors. [84812/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/393/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Gillian Toole",
-        "department": "Housing",
-        "heading": "Planning Issues",
-        "question": "618. Deputy Gillian Toole asked the Minister for Housing, Local Government and Heritage the reason Dublin Airport Authority can intervene, via submission, in Meath County Council’s variations to its County Development Plan, concerning housing development in Dunboyne but ignore the impact of flights over current house building in Ashbourne and Ratoath, being directly overflown by flights departing from the North Runway at Dublin Airport. [85041/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/618/"
-      },
-      {
-        "date": "2026-12-01",
-        "deputy": "Gillian Toole",
-        "department": "Education",
-        "heading": "School Textbooks",
-        "question": "449. Deputy Gillian Toole asked the Minister for Education and Youth given the value and availability of stationery supplies in local communities and reported waste of the same resources in feedback on the schoolbooks scheme, if she will consider and evaluate the savings that could be made in ceasing this component of the books scheme and reallocate the funding to the school transport scheme, thereby reducing or eliminating the 2028 fare increases. [84817/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/449/"
       }
     ]
   },
