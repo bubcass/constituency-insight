@@ -1458,6 +1458,14 @@
     "constituency": "Cork East",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "James O'Connor",
+        "department": "Climate",
+        "heading": "Renewable Energy Generation",
+        "question": "36. Deputy James O'Connor asked the Minister for Climate, Energy and the Environment if he will outline the discussions his Department have had with the Department for Housing, Local Government and Heritage in relation to a National Planning Statement for renewable energies being proposed on agricultural lands; and the timelines for those same National Planning Statements to be published. [89533/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/36/"
+      },
+      {
         "date": "2026-11-25",
         "deputy": "Pat Buckley",
         "department": "Housing",
@@ -1928,20 +1936,52 @@
         "heading": "Housing Provision",
         "question": "726. Deputy Pat Buckley asked the Minister for Justice, Home Affairs and Migration the way in which barring and exclusion orders are communicated to housing authorities, and whether protocols exist to ensure victims are not further disadvantaged in accessing or retaining housing. [52034/25]",
         "url": "https://www.oireachtas.ie/en/debates/question/2025-09-30/726/"
-      },
-      {
-        "date": "2025-09-30",
-        "deputy": "Pat Buckley",
-        "department": "Justice",
-        "heading": "Housing Provision",
-        "question": "727. Deputy Pat Buckley asked the Minister for Justice, Home Affairs and Migration if the Courts Service has a duty to notify local authorities when a barring order is issued in respect of a joint tenancy. [52035/25]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2025-09-30/727/"
       }
     ]
   },
   {
     "constituency": "Cork North-Central",
     "questions": [
+      {
+        "date": "2026-12-15",
+        "deputy": "Thomas Gould",
+        "department": "Transport",
+        "heading": "Bus Éireann",
+        "question": "170. Deputy Thomas Gould asked the Minister for Transport the amount spent to date on renting private buses by Bus Éireann in Cork this year. [88896/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/170/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Thomas Gould",
+        "department": "Transport",
+        "heading": "Departmental Data",
+        "question": "175. Deputy Thomas Gould asked the Minister for Transport the amount paid by the NTA, Irish Rail and Bus Eireann for office rental to date. [88891/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/175/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Thomas Gould",
+        "department": "Transport",
+        "heading": "National Transport Authority",
+        "question": "169. Deputy Thomas Gould asked the Minister for Transport the amount spent in 2026 on renting office space by the NTA, by county, in tabular form. [88897/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/169/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Thomas Gould",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "168. Deputy Thomas Gould asked the Minister for Transport the amount spent in 2026 on renting office space by Irish Rail in Cork. [88898/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/168/"
+      },
+      {
+        "date": "2026-12-15",
+        "deputy": "Thomas Gould",
+        "department": "Transport",
+        "heading": "Rail Network",
+        "question": "171. Deputy Thomas Gould asked the Minister for Transport the amount spent to date on renting private buses by Irish Rail for train lines departing from or concluding in Cork Kent Station this year. [88895/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/171/"
+      },
       {
         "date": "2026-12-08",
         "deputy": "Pádraig O'Sullivan",
@@ -2381,46 +2421,6 @@
         "heading": "Legislative Programme",
         "question": "527. Deputy Ken O'Flynn asked the Minister for Housing, Local Government and Heritage the information on the previous tenancy history of a household, including history of anti-social behaviour, that a housing authority is required to share with an approved housing body before that body accepts a nomination; whether an approved housing body may decline a nomination on anti-social behaviour grounds; and the role of the approved housing bodies regulatory authority in overseeing these procedures. [78767/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/527/"
-      },
-      {
-        "date": "2026-11-10",
-        "deputy": "Ken O'Flynn",
-        "department": "Housing",
-        "heading": "Legislative Programme",
-        "question": "528. Deputy Ken O'Flynn asked the Minister for Housing, Local Government and Heritage the measures in place to prevent a household refused an allocation, or removed from a tenancy, on grounds of anti-social behaviour by one housing authority from being allocated a dwelling by another housing authority or an approved housing body; whether his Department will examine a national protocol for sharing such information between housing authorities; and whether a review of the current framework is planned. [78768/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/528/"
-      },
-      {
-        "date": "2026-11-05",
-        "deputy": "Thomas Gould",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "333. Deputy Thomas Gould asked the Minister for Housing, Local Government and Heritage the statutory methodology that approved housing bodies (AHBs) must use when assessing variable income for cost rental applicants; if AHBs must average all payslips provided within the assessment period of three months; if periods of payroll processing lag (details supplied) should be legally recognised as periods of active employment and included in the averaging division. [78400/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/333/"
-      },
-      {
-        "date": "2026-11-05",
-        "deputy": "Thomas Gould",
-        "department": "Housing",
-        "heading": "Housing Provision",
-        "question": "348. Deputy Thomas Gould asked the Minister for Housing, Local Government and Heritage the number of units built on brownfield sites in 2026 to date; the average number per site; and the actions he has taken to increase brownfield development. [78584/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/348/"
-      },
-      {
-        "date": "2026-11-04",
-        "deputy": "Ken O'Flynn",
-        "department": "Defence",
-        "heading": "Climate Action Plan",
-        "question": "13. Deputy Ken O'Flynn asked the Minister for Defence further to Parliamentary Question No. 72855/26, whether the energy costs for Áras an tSáile, Renmore, Galway, set out in the reply relate to the entire building; and the way in which energy costs are apportioned or recharged to the National Shared Services Office and the Department of Agriculture, Food and the Marine as tenants of the building; and if she will make a statement on the matter. [77992/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-04/13/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Eoghan Kenny",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "1524. Deputy Eoghan Kenny asked the Minister for Children, Disability and Equality whether she intends to review the current ECCE capitation rate of €69 per child per week, which has remained unchanged since 2018, in light of increased staffing costs, inflation, insurance, rent and other operational expenses; whether her Department has assessed the adequacy of this funding for ECCE-only providers; and if she will make a statement on the matter. [75350/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1524/"
       }
     ]
   },
@@ -9244,6 +9244,14 @@
     "constituency": "Galway East",
     "questions": [
       {
+        "date": "2026-12-15",
+        "deputy": "Louis O'Hara",
+        "department": "Climate",
+        "heading": "Wind Energy Guidelines",
+        "question": "62. Deputy Louis O'Hara asked the Minister for Climate, Energy and the Environment the input his Department has had into the development of wind and solar energy development guidelines as initiated by the Department for Housing; Local Government and Heritage. [88839/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/62/"
+      },
+      {
         "date": "2026-12-10",
         "deputy": "Albert Dolan",
         "department": "Housing",
@@ -9714,14 +9722,6 @@
         "heading": "Cabinet Committees",
         "question": "6. Deputy Louis O'Hara asked the Taoiseach when the Cabinet committee on housing will next meet. [32048/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/6/"
-      },
-      {
-        "date": "2026-06-09",
-        "deputy": "Louis O'Hara",
-        "department": "Housing",
-        "heading": "Housing Schemes",
-        "question": "1111. Deputy Louis O'Hara asked the Minister for Housing, Local Government and Heritage his future plans for the First Home scheme; and if he will make a statement on the matter. [43008/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/1111/"
       }
     ]
   },
@@ -13225,6 +13225,14 @@
     "constituency": "Louth",
     "questions": [
       {
+        "date": "2026-12-17",
+        "deputy": "Ruairí Ó Murchú",
+        "department": "Children",
+        "heading": "Disability Services",
+        "question": "3. Deputy Ruairí Ó Murchú asked the Minister for Children, Disability and Equality the action her Department is taking, alongside the HSE, to determine the actual need for residential placements, housing and supports for those with disabilities, including intellectual disabilities; the plans to meet this need through planned and emergency placements, taking into account Tusla placements, decongregation moves, under-65 nursing home transitions or enhancements to existing packages. [91349/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/3/"
+      },
+      {
         "date": "2026-12-08",
         "deputy": "Paula Butterly",
         "department": "Housing",
@@ -13695,14 +13703,6 @@
         "heading": "Housing Schemes",
         "question": "487. Deputy Paula Butterly asked the Minister for Housing, Local Government and Heritage the amount allocated to each local authority in 2024 and 2025 under the housing adaptation grant for older people and people with a disability (HAG), the mobility aids grant (MAG), and the housing aid for older people (HOP) schemes; the amount drawn down by each local authority in those years; the level of underspend, recorded by each local authority; and if unutilised funding from local authorities that do not draw down their full allocation can be reallocated to local authorities that have exhausted their allocation or demonstrated additional demand, in order to reduce waiting lists and ensure full use of the national budget for these schemes. [31871/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/487/"
-      },
-      {
-        "date": "2026-05-06",
-        "deputy": "Paula Butterly",
-        "department": "Housing",
-        "heading": "Renewable Energy Generation",
-        "question": "492. Deputy Paula Butterly asked the Minister for Housing, Local Government and Heritage if he will consider amending Part L of the Building Regulations to introduce a mandatory requirement that all new-build residential properties be equipped with an on-site renewable energy system such as solar panels or other appropriate technologies together with integrated battery storage solutions (details supplied). [31944/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/492/"
       }
     ]
   },
