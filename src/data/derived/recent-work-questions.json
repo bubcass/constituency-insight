@@ -417,6 +417,14 @@
       },
       {
         "date": "2026-12-17",
+        "deputy": "Brendan Smith",
+        "department": "Housing",
+        "heading": "Water Pollution",
+        "question": "420. Deputy Brendan Smith asked the Minister for Housing, Local Government and Heritage if work has commenced on the project to restore Lough Neagh partially funded by his Department as a Shared Island initiative; the work to be undertaken under this project; and the timeline for same. [91322/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/420/"
+      },
+      {
+        "date": "2026-12-17",
         "deputy": "Cathy Bennett",
         "department": "Enterprise",
         "heading": "Tourism Policy",
@@ -862,14 +870,6 @@
         "heading": "Tourism Policy",
         "question": "39. Deputy Cathy Bennett asked the Minister for Enterprise, Tourism and Employment his proposals to cultivate cross-border tourism. [66909/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/39/"
-      },
-      {
-        "date": "2026-09-22",
-        "deputy": "Cathy Bennett",
-        "department": "Enterprise",
-        "heading": "Work Permits",
-        "question": "211. Deputy Cathy Bennett asked the Minister for Enterprise, Tourism and Employment the dates on which the critical skills occupation list has been updated since 2023; the changes made in each instance; and the timeframe for the next review of the list. [66303/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/211/"
       }
     ]
   },
@@ -1905,6 +1905,14 @@
       {
         "date": "2026-12-16",
         "deputy": "Ken O'Flynn",
+        "department": "Defence",
+        "heading": "Departmental Reviews",
+        "question": "30. Deputy Ken O'Flynn asked the Minister for Defence to provide the recommendations made by the Operational Review Working Group established following the death of a person (details supplied); the dates on which each recommendation was implemented; and the officer or office responsible for implementation. [90204/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/30/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Ken O'Flynn",
         "department": "Health",
         "heading": "Health Services Staff",
         "question": "485. Deputy Ken O'Flynn asked the Minister for Health further to PQ 83150/26, the number of suppliers on the HSE national agency panel for medical/dental workers; the total paid to those suppliers in each of the years 2023 to 2025 and to date in 2026; and the amount of that paid in respect of placements in HSE South West. [90313/26]",
@@ -2317,14 +2325,6 @@
         "heading": "Departmental Data",
         "question": "866. Deputy Ken O'Flynn asked the Minister for Health further to Parliamentary Question No. 1786 on 3 November, (details supplied), the date on which the review began and the date it was completed; whether it examined compliance with pre-employment checks, including Garda vetting, overseas police clearance and professional registration; whether it involved testing of individual recruitment files or relied on self-assessment by the regions; and the findings for each health region, with HSE South West given separately. [83016/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/866/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Ken O'Flynn",
-        "department": "Foreign",
-        "heading": "Diaspora Issues",
-        "question": "178. Deputy Ken O'Flynn asked the Minister for Foreign Affairs and Trade the most recent estimate available to her Department of the total number of people born on the island of Ireland who currently reside outside Ireland, irrespective of their present citizenship; the most recent available breakdown of this population, by county, including the date and source of each estimate; and whether she will consider working with the Central Statistics Office to establish a regularly updated estimate of the global Irish-born population. [83532/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/178/"
       }
     ]
   },
@@ -4615,6 +4615,14 @@
       {
         "date": "2026-12-17",
         "deputy": "James Geoghegan",
+        "department": "Further and Higher Education",
+        "heading": "Artificial Intelligence",
+        "question": "731. Deputy James Geoghegan asked the Minister for Further and Higher Education, Research, Innovation and Science the engagement his Department has undertaken with SOLAS, education and training boards and Skillnet Ireland regarding the development of artificial intelligence-related retraining and upskilling programmes for workers; and the initiatives currently being developed or delivered. [91334/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/731/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "James Geoghegan",
         "department": "Housing",
         "heading": "Citizens' Assembly",
         "question": "437. Deputy James Geoghegan asked the Minister for Housing, Local Government and Heritage whether work has commenced on proposals for a directly elected mayor for Dublin; the number of meetings held by his Department on the matter since January 2025; whether a legislative timetable has been prepared; and the earliest date on which a plebiscite could be held. [91363/26]",
@@ -4627,6 +4635,22 @@
         "heading": "Compulsory Purchase Orders",
         "question": "434. Deputy James Geoghegan asked the Minister for Housing, Local Government and Heritage whether his Department intends to introduce legislation to consolidate or reform compulsory purchase order procedures; the date on which drafting commenced; the current stage of that work; and the target date for publication of legislation. [91374/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/434/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "James Geoghegan",
+        "department": "Children",
+        "heading": "Departmental Bodies",
+        "question": "575. Deputy James Geoghegan asked the Minister for Children, Disability and Equality the number of public bodies that failed to achieve the statutory disability employment target in the most recent reporting year; the number that have failed to reach the relevant target for two or more consecutive years; and the measurable compliance mechanism that applies to such bodies. [91409/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/575/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "James Geoghegan",
+        "department": "Children",
+        "heading": "Disability Issues",
+        "question": "578. Deputy James Geoghegan asked the Minister for Children, Disability and Equality whether her Department is developing updated national guidance for employers on reasonable accommodation for autistic and other disabled employees; when this work commenced; the number of stakeholder organisations consulted; and the target publication date. [91412/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/578/"
       },
       {
         "date": "2026-12-17",
@@ -5019,36 +5043,28 @@
         "heading": "Pension Provisions",
         "question": "15. Deputy Eoin Hayes asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation whether his Department will consider extending the occupational supplementary pension to employees who entered employment post-2013 and are mandated to retire early due to operational demands before reaching the age of the State pension. [2752/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/15/"
-      },
-      {
-        "date": "2026-02-05",
-        "deputy": "Eoin Hayes",
-        "department": "Social",
-        "heading": "Social Welfare Eligibility",
-        "question": "290. Deputy Eoin Hayes asked the Minister for Social Protection if his Department has considered abolishing the means test for disability allowance, or excluding income generated from work from the means testing formula, in recognition of the fact that disabled people who are able to work still endure the same higher cost pressures; and if he will make a statement on the matter. [8868/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/290/"
-      },
-      {
-        "date": "2026-01-28",
-        "deputy": "Ivana Bacik",
-        "department": "Social",
-        "heading": "Pension Provisions",
-        "question": "115. Deputy Ivana Bacik asked the Minister for Social Protection whether a person who has had to leave the paid workforce with fewer than 520 paid contributions to become a carer would be refused the State pension (contributory) despite having up to 19 years and 51 weeks’ worth of care-related credited contributions awarded in return for providing a minimum of 35 hours a week of care work. [6753/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-28/115/"
-      },
-      {
-        "date": "2026-01-27",
-        "deputy": "Ivana Bacik",
-        "department": "Children",
-        "heading": "Departmental Consultations",
-        "question": "860. Deputy Ivana Bacik asked the Minister for Children, Disability and Equality her plans for broad consultation with civil society in advance of submitting a report to the Universal Periodic Review working group at the UN Human Rights Council in July 2026. [5902/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/860/"
       }
     ]
   },
   {
     "constituency": "Dublin Central",
     "questions": [
+      {
+        "date": "2026-12-17",
+        "deputy": "Daniel Ennis",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "50. Deputy Daniel Ennis asked the Minister for Children, Disability and Equality the work she and her Department are undertaking to expand the public provision of childcare. [90433/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/50/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Gary Gannon",
+        "department": "Justice",
+        "heading": "International Protection",
+        "question": "468. Deputy Gary Gannon asked the Minister for Justice, Home Affairs and Migration if an international protection applicant who possesses a valid residence permission in Ireland which includes the right to work, can continue to enjoy their employment rights while their international protection application is considered. [90837/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/468/"
+      },
       {
         "date": "2026-12-16",
         "deputy": "Marie Sherlock",
@@ -5512,22 +5528,6 @@
         "heading": "Work Permits",
         "question": "430. Deputy Marie Sherlock asked the Minister for Enterprise, Tourism and Employment the number of general employment permits issued for home care assistants working in nursing homes each year form 2019-2025 inclusive, in tabular form. [6049/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/430/"
-      },
-      {
-        "date": "2026-01-27",
-        "deputy": "Marie Sherlock",
-        "department": "Enterprise",
-        "heading": "Work Permits",
-        "question": "431. Deputy Marie Sherlock asked the Minister for Enterprise, Tourism and Employment the current number of workers in nursing homes employed under a general employment permit. [6050/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/431/"
-      },
-      {
-        "date": "2026-01-27",
-        "deputy": "Marie Sherlock",
-        "department": "Enterprise",
-        "heading": "Work Permits",
-        "question": "432. Deputy Marie Sherlock asked the Minister for Enterprise, Tourism and Employment the number of general employment permits issued for home care assistants working in home care each year form 2019-2025 inclusive, in tabular form. [6051/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/432/"
       }
     ]
   },
@@ -5750,6 +5750,14 @@
       {
         "date": "2026-12-17",
         "deputy": "Grace Boland",
+        "department": "Children",
+        "heading": "Disability Services",
+        "question": "566. Deputy Grace Boland asked the Minister for Children, Disability and Equality the average duration of employment contracts offered to clinical psychologists recruited to Children's Disability Network Teams; the proportion of these contracts that are permanent, fixed-term or temporary; and the number of fixed-term contracts that are for periods of nine to twelve months or less. [91005/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/566/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Grace Boland",
         "department": "Enterprise",
         "heading": "Enterprise Support Services",
         "question": "106. Deputy Grace Boland asked the Minister for Enterprise, Tourism and Employment the progress that has been made in implementing the programme for Government commitment to increase supports for female entrepreneurs; and the measures being taken to improve access to finance for women-led businesses. [90432/26]",
@@ -5762,6 +5770,14 @@
         "heading": "Job Losses",
         "question": "298. Deputy Robert O'Donoghue asked the Minister for Enterprise, Tourism and Employment the reason he has declined repeated requests from a union to meet regarding a company's proposals for compulsory redundancies (details supplied); the engagement he has had with the company on this matter; the steps he is taking to ensure that all statutory consultation and employment law obligations are fully complied with before redundancies proceed; whether he has sought assurances that alternatives to compulsory redundancies have been fully explored; and whether he will now meet with the union urgently to discuss these concerns, protect aviation workers and avoid compulsory redundancies, particularly given the risk of industrial action over Christmas. [90948/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/298/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Robert O'Donoghue",
+        "department": "Agriculture",
+        "heading": "Live Exports",
+        "question": "528. Deputy Robert O'Donoghue asked the Minister for Agriculture, Food and the Marine given that the French assembly centre featured in a recent programme (details supplied) was investigated on two previous occasions, 2020 and 2023, once resulting in a suspension in 2023, if his Department will be calling on the French authorities to revoke the center’s licence for unweaned calves; and if not, the reason, given that every worker in the facility was seen to be repeatedly abusing calves in the footage aired over a period of two months. [90851/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/528/"
       },
       {
         "date": "2026-12-16",
@@ -6210,22 +6226,6 @@
         "heading": "Departmental Data",
         "question": "372. Deputy Louise O'Reilly asked the Minister for Social Protection the estimated first-year and full-year cost of paying an additional child benefit supplement of €50 per month per child to all children currently covered by working family payment, one-parent family payment, jobseeker’s transitional payment or the child support payment. [46661/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/372/"
-      },
-      {
-        "date": "2026-06-18",
-        "deputy": "Louise O'Reilly",
-        "department": "Social",
-        "heading": "Departmental Data",
-        "question": "373. Deputy Louise O'Reilly asked the Minister for Social Protection the estimated first-year and full-year cost of paying an additional child benefit supplement of €75 per month per child to all children currently covered by working family payment, one-parent family payment, jobseeker’s transitional payment or the child support payment. [46662/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/373/"
-      },
-      {
-        "date": "2026-06-18",
-        "deputy": "Louise O'Reilly",
-        "department": "Social",
-        "heading": "Departmental Data",
-        "question": "374. Deputy Louise O'Reilly asked the Minister for Social Protection the estimated first-year and full-year cost of paying an additional child benefit supplement of €100 per month per child to all children currently covered by working family payment, one-parent family payment, jobseeker’s transitional payment or the child support payment. [46663/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/374/"
       }
     ]
   },
@@ -11353,6 +11353,14 @@
     "questions": [
       {
         "date": "2026-12-17",
+        "deputy": "Mark Wall",
+        "department": "Children",
+        "heading": "Joint Labour Committees",
+        "question": "51. Deputy Mark Wall asked the Minister for Children, Disability and Equality if she will discuss with the Minister for Enterprise, Tourism and Employment to allow for more employer representatives from the community early years education sector join the Early Years Joint Labour Committee. [90807/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/51/"
+      },
+      {
+        "date": "2026-12-17",
         "deputy": "Seán Ó Fearghaíl",
         "department": "Enterprise",
         "heading": "Economic Policy",
@@ -11822,14 +11830,6 @@
         "heading": "Special Educational Needs",
         "question": "171. Deputy Shónagh Ní Raghallaigh asked the Minister for Education and Youth if she is aware that teachers and SNAs working the summer programme will be sent home without pay if attendance targets are not met on the first day, despite staff committing part of their summer holidays to support children and their families; if she will act to provide security for these workers; and if she will make a statement on the matter. [48021/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-24/171/"
-      },
-      {
-        "date": "2026-06-23",
-        "deputy": "Mark Wall",
-        "department": "Children",
-        "heading": "Childcare Services",
-        "question": "592. Deputy Mark Wall asked the Minister for Children, Disability and Equality the amount by which childcare fees will be reduced for a typical working family on the average wage with two children under five years under the national childcare scheme changes recently announced by her Department. [47222/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/592/"
       }
     ]
   },
@@ -11851,6 +11851,14 @@
         "heading": "Departmental Policies",
         "question": "449. Deputy William Aird asked the Minister for Social Protection when the benefit of work estimator will include carer's allowance and carer's benefit, to ensure that family carers access the same decision making tool. [91167/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/449/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "William Aird",
+        "department": "Enterprise",
+        "heading": "Job Creation",
+        "question": "140. Deputy William Aird asked the Minister for Enterprise, Tourism and Employment for an update on the engagement between his Department, IDA Ireland and Enterprise Ireland regarding efforts being made to secure a replacement enterprise at a facility (details supplied) at the J17 National Enterprise Park, Portlaoise. [90647/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/140/"
       },
       {
         "date": "2026-12-16",
@@ -12307,14 +12315,6 @@
         "heading": "Community Employment Schemes",
         "question": "80. Deputy Sean Fleming asked the Minister for Social Protection his plans to provide increased flexibility to local community employment, TÚS, and rural social schemes; and if he will make a statement on the matter. [15019/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/80/"
-      },
-      {
-        "date": "2026-02-17",
-        "deputy": "William Aird",
-        "department": "Children",
-        "heading": "Flexible Work Practices",
-        "question": "1015. Deputy William Aird asked the Minister for Children, Disability and Equality if her Department has examined the role of remote working in supporting parents with childcare responsibilities; whether this will inform future childcare policy or workforce participation strategies; and if she will make a statement on the matter. [12040/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/1015/"
       }
     ]
   },
@@ -13355,6 +13355,14 @@
       {
         "date": "2026-12-17",
         "deputy": "Erin McGreehan",
+        "department": "Agriculture",
+        "heading": "Departmental Bodies",
+        "question": "536. Deputy Erin McGreehan asked the Minister for Agriculture, Food and the Marine for an update on the work of a council (details supplied); and to outline the council's major achievements to date. [91013/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/536/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Erin McGreehan",
         "department": "Enterprise",
         "heading": "EU Regulations",
         "question": "306. Deputy Erin McGreehan asked the Minister for Enterprise, Tourism and Employment the position regarding the process to grant the European Union's Protected Geographical Indication (PGI) to Donegal tweed; and to provide a timeline for the same. [91018/26]",
@@ -13823,14 +13831,6 @@
         "heading": "Legislative Measures",
         "question": "2377. Deputy Joanna Byrne asked the Minister for Justice, Home Affairs and Migration the engagement that has taken place with an organisation (details supplied) regarding their publicly stated concerns and calls for specialist pursuit training, a comprehensive pursuit framework and a dedicated professional driving licence for Gardaí carrying out this work. [61834/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2377/"
-      },
-      {
-        "date": "2026-09-07",
-        "deputy": "Paula Butterly",
-        "department": "Social",
-        "heading": "Budget 2027",
-        "question": "1985. Deputy Paula Butterly asked the Minister for Social Protection if he will consider, as part of Budget 2027, extending eligibility for illness benefit to self-employed workers who are unable to work due to illness; and if he will make a statement on the matter. [59979/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1985/"
       }
     ]
   },
@@ -15336,6 +15336,14 @@
         "date": "2026-12-16",
         "deputy": "Carol Nolan",
         "department": "Enterprise",
+        "heading": "Departmental Policies",
+        "question": "137. Deputy Carol Nolan asked the Minister for Enterprise, Tourism and Employment the number of occasions in the past three years on which his Department official formally recorded disagreement with a policy proposal, implementation plan or ministerial decision through a written submission, minute or other official record. [90416/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/137/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Carol Nolan",
+        "department": "Enterprise",
         "heading": "Protected Disclosures",
         "question": "135. Deputy Carol Nolan asked the Minister for Enterprise, Tourism and Employment the number of protected disclosures received by his Department and associated bodies under its aegis in each of the past five years; and the number that were found, following assessment or investigation, to be substantiated in full, substantiated in part, unsubstantiated, or otherwise unresolved. [90376/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/135/"
@@ -15763,14 +15771,6 @@
         "heading": "Community Employment Schemes",
         "question": "75. Deputy Tony McCormack asked the Minister for Social Protection his plans to increase the top-up payment for participants on community employment schemes, TÚS, and rural social schemes; and if he will make a statement on the matter. [46246/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/75/"
-      },
-      {
-        "date": "2026-06-17",
-        "deputy": "John Clendennen",
-        "department": "Health",
-        "heading": "Health Service Executive",
-        "question": "234. Deputy John Clendennen asked the Minister for Health whether she has engaged with the Minister for Justice; Home Affairs and Migration regarding the implementation of a portable Garda vetting system specifically tailored for healthcare workers moving between roles or locations within the HSE or funded agencies to reduce administrative burdens and prevent delays in staff commencing work; and if she will make a statement on the matter. [46403/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/234/"
       }
     ]
   },
@@ -15784,6 +15784,14 @@
         "heading": "Industrial Development",
         "question": "108. Deputy Claire Kerrane asked the Minister for Enterprise, Tourism and Employment to provide an update on an IDA site in Ballinasloe; and the efforts that are being made to develop this and create jobs. [89005/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/108/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Claire Kerrane",
+        "department": "Children",
+        "heading": "Wage-setting Mechanisms",
+        "question": "45. Deputy Claire Kerrane asked the Minister for Children, Disability and Equality if she will undertake a review of the Employment Regulation Order and JLC process for setting wages in the early years sector. [90477/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/45/"
       },
       {
         "date": "2026-12-08",
@@ -16248,14 +16256,6 @@
         "heading": "Departmental Schemes",
         "question": "1279. Deputy Claire Kerrane asked the Minister for Further and Higher Education, Research, Innovation and Science if he has considered excluding students' own income from summer employment/weekend work as part of the means test for SUSI grants; if he will examine the cost of removing it to better support families who have to pay fees in full, without support, due to the part-time work of the applicant; and if he will make a statement on the matter. [34930/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-12/1279/"
-      },
-      {
-        "date": "2026-05-06",
-        "deputy": "Claire Kerrane",
-        "department": "Transport",
-        "heading": "Driver Licences",
-        "question": "138. Deputy Claire Kerrane asked the Minister for Transport if his attention has been drawn to the work of a committee (details supplied); if he will examine the issues raised, especially on the difficulty being experienced for US driver licence holders, who are Irish citizens and are returning home, where in some cases they had full Irish driver licences; if he will consider an exchange arrangement; if he will examine the system in place for Ireland and the US; and if he will make a statement on the matter. [32033/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/138/"
       }
     ]
   },
@@ -16474,6 +16474,14 @@
         "heading": "Online Safety",
         "question": "206. Deputy Ryan O'Meara asked the Minister for Culture, Communications and Sport for an update on work to introduce a secure online age verification tool and the relevant engagement with stakeholders; the stakeholders that have been engaged with to date; and the other stakeholders he plans to engage with. [90128/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/206/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Ryan O'Meara",
+        "department": "Climate",
+        "heading": "Recycling Policy",
+        "question": "19. Deputy Ryan O'Meara asked the Minister for Climate, Energy and the Environment to outline the work to support small businesses and community based organisations specialising in circular textiles. [90085/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/19/"
       },
       {
         "date": "2026-12-16",
@@ -16922,14 +16930,6 @@
         "heading": "Departmental Strategies",
         "question": "989. Deputy Alan Kelly asked the Minister for Rural and Community Development and the Gaeltacht his Department's strategy to expand connected hubs and remote working infrastructure including the potential for new hubs in north Tipperary. [16504/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/989/"
-      },
-      {
-        "date": "2026-02-19",
-        "deputy": "Michael Lowry",
-        "department": "Transport",
-        "heading": "Dublin Airport Authority",
-        "question": "251. Deputy Michael Lowry asked the Minister for Transport how the current level of staffing within AirNav compares to the level required to provide the service under expected traffic levels; the amount of overtime that was required in 2025 to keep the ATC open; if he recognises that we are now in a situation where normal ATC operations require controllers to regularly work unscheduled overtime (details supplied); his views on whether this is an acceptable way to run critical infrastructure; and if he has received any communication from the Irish Aviation Authority or other regulators expressing concern about whether the current staffing situation creates risks around controller fatigue or operational safety. [13948/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-19/251/"
       }
     ]
   },

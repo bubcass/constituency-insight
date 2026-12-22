@@ -490,10 +490,26 @@
       {
         "date": "2026-12-17",
         "deputy": "Brendan Smith",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "36. Deputy Brendan Smith asked the Minister for Children, Disability and Equality the measures that will be implemented to increase childcare capacity in areas such as Cavan and Monaghan. [90746/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/36/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Brendan Smith",
         "department": "Education",
         "heading": "Education Policy",
         "question": "362. Deputy Brendan Smith asked the Minister for Education and Youth if she plans to bring forward early in 2027 the timeline for approvals in respect of primary schools. [91318/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/362/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Brendan Smith",
+        "department": "Further and Higher Education",
+        "heading": "Further and Higher Education",
+        "question": "724. Deputy Brendan Smith asked the Minister for Further and Higher Education, Research, Innovation and Science his plans to upgrade existing accommodation in the further education sector; and his plans to provide new accommodation for this sector in 2027, in view of increasing enrolments. [91270/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/724/"
       },
       {
         "date": "2026-12-17",
@@ -518,6 +534,14 @@
         "heading": "Special Educational Needs",
         "question": "353. Deputy Brendan Smith asked the Minister for Education and Youth if she will reduce the enrolment threshold for the establishment of special classes in primary schools for the next school year, taking into account the long journeys that many children have to undertake at present to attend special classes. [91256/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/353/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Cathy Bennett",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "53. Deputy Cathy Bennett asked the Minister for Children, Disability and Equality the timeframe in which she intends to meet the programme for Government commitment to deliver childcare at a cost of €200 per month. [90791/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/53/"
       },
       {
         "date": "2026-12-15",
@@ -942,36 +966,28 @@
         "heading": "Teaching Qualifications",
         "question": "376. Deputy Niamh Smyth asked the Minister for Education and Youth if she will review correspondence (details supplied) regarding barriers faced by teachers qualified abroad seeking registration with an organisation (details supplied), including the assessment of equivalent qualifications and supporting documentation requirements; and the alternative registration pathways available to experienced teachers seeking to return to Ireland. [82510/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/376/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Matt Carthy",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "377. Deputy Matt Carthy asked the Minister for Education and Youth if she will engage with Bus Éireann and the NTA regarding the urgent need for school transport provision for pupils attending a primary school in County Cavan, to access their after-school childcare service in Dowra, approximately seven kilometres away; and if her Department will examine flexible or concessionary arrangements to support working families in this isolated rural area to help safeguard the long-term sustainability of the school. [82150/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/377/"
-      },
-      {
-        "date": "2026-11-19",
-        "deputy": "Niamh Smyth",
-        "department": "Education",
-        "heading": "School Facilities",
-        "question": "383. Deputy Niamh Smyth asked the Minister for Education and Youth the status of an emergency works application (details supplied) for a classroom floor. [82480/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/383/"
-      },
-      {
-        "date": "2026-11-18",
-        "deputy": "Matt Carthy",
-        "department": "Education",
-        "heading": "School Staff",
-        "question": "107. Deputy Matt Carthy asked the Minister for Education and Youth if her Department will review a systemic calculation error by an organisation (details supplied) regarding the assessment of primary substitute teaching service in County Down; if she is aware that a non-contracted substitute teacher with 841 days of full-time service at a school has had their service incorrectly divided by a 365-day permanent contract divisor rather than the standard 183/185-day substitute pro-rata divisor; and the reason this specific service is being treated differently from other substitute blocks which were correctly calculated. [81988/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-18/107/"
       }
     ]
   },
   {
     "constituency": "Clare",
     "questions": [
+      {
+        "date": "2026-12-17",
+        "deputy": "Donna McGettigan",
+        "department": "Health",
+        "heading": "Food Industry",
+        "question": "676. Deputy Donna McGettigan asked the Minister for Health whether her Department has assessed using geolocated records of food and drink packaging, litter to supplement existing data on the food environment, around schools and inform childhood obesity prevention; and to cite the assessment or confirm that none was made. [91438/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/676/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Donna McGettigan",
+        "department": "Health",
+        "heading": "Litter Pollution",
+        "question": "678. Deputy Donna McGettigan asked the Minister for Health the data her Department holds or uses on cigarette butts and discarded vaping products around school and hospital grounds, by setting and item type; and the locations and survey dates, or state which figures are unavailable. [91406/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/678/"
+      },
       {
         "date": "2026-12-15",
         "deputy": "Cathal Crowe",
@@ -1435,22 +1451,6 @@
         "heading": "Foreign Policy",
         "question": "163. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade whether her Department has considered, when it submitted names on 11 November 2026 for the assisted departure of 23 November, the commitment given to the High Court on 9 November that visa appeals of students in Gaza would be decided by 18 November to enable them to travel on that departure; if so, the reason names of students with pending appeals were not submitted; and if she will make a statement on the matter. [83212/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/163/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Donna McGettigan",
-        "department": "Foreign",
-        "heading": "Foreign Policy",
-        "question": "181. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade the Minister that holds lead responsibility for coordinating visa decisions and assisted departures from Gaza for students with places at Irish higher education institutions; whether she will ensure that her Department and the Department of Justice, Home Affairs and Migration agree a single timetable in order that students granted visas on appeal can leave Gaza at the earliest possible date; and if she will make a statement on the matter. [83215/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/181/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Donna McGettigan",
-        "department": "Children",
-        "heading": "Industrial Relations",
-        "question": "727. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if the Government will formally examine a trade unions (details supplied) proposal for direct State payment of early years educators, including a pathway towards pay parity for level 8 graduates where qualifications and responsibilities are comparable, and examine the recognition of level 8 early learning and care qualifications, including pathways to registration by the Teaching Council; and if her Department has assessed whether the current differences in pay and professional status are objectively justified, particularly in a predominantly female workforce. [83469/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/727/"
       }
     ]
   },
@@ -1952,6 +1952,46 @@
       },
       {
         "date": "2026-12-17",
+        "deputy": "Colm Burke",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "572. Deputy Colm Burke asked the Minister for Children, Disability and Equality the measures her Department has taken to improve pay and conditions for childcare staff. [91321/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/572/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Colm Burke",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "573. Deputy Colm Burke asked the Minister for Children, Disability and Equality the measures that have been taken to institute public childcare facilities across communities. [91323/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/573/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Colm Burke",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "576. Deputy Colm Burke asked the Minister for Children, Disability and Equality the estimated cost of making childcare costs no more than €200 per month as per the Programme for Government. [91436/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/576/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Colm Burke",
+        "department": "Further and Higher Education",
+        "heading": "Third Level Costs",
+        "question": "728. Deputy Colm Burke asked the Minister for Further and Higher Education, Research, Innovation and Science to confirm the estimated cost of abolishing tuition fees in third level institutions. [91435/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/728/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Colm Burke",
+        "department": "Further and Higher Education",
+        "heading": "Third Level Costs",
+        "question": "729. Deputy Colm Burke asked the Minister for Further and Higher Education, Research, Innovation and Science whether consideration will be given to making stipends available for part-time PhD students to cover the cost of their study. [91344/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/729/"
+      },
+      {
+        "date": "2026-12-17",
         "deputy": "Eoghan Kenny",
         "department": "Education",
         "heading": "School Staff",
@@ -2133,6 +2173,22 @@
         "heading": "Student Accommodation",
         "question": "628. Deputy Pádraig O'Sullivan asked the Minister for Further and Higher Education, Research, Innovation and Science the number of purpose-built student accommodation beds completed in Cork since September 2025; the number under construction; and the number with planning permission not yet commenced, by institution, in tabular form. [90613/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/628/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Thomas Gould",
+        "department": "Foreign",
+        "heading": "Humanitarian Access",
+        "question": "10. Deputy Thomas Gould asked the Minister for Foreign Affairs and Trade to guarantee that all students who hold valid study visas as of 4 December 2026 will be included in the 21 December evacuation; that all students granted university extensions and valid study visas after 4 December 2026 will be evacuated on the next evacuation; that the State will push for frequent and earlier evacuations for subsequent applicants in order to ensure that not one Gazan student is left behind and to commit to following through on the proper procedures until every single student's case is concluded; and that every single student who has been forced to wait until the very end of this process will not receive less support and consideration than those whose cases were concluded earlier. [90736/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/10/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Thomas Gould",
+        "department": "Foreign",
+        "heading": "Humanitarian Access",
+        "question": "11. Deputy Thomas Gould asked the Minister for Foreign Affairs and Trade to guarantee that all students who hold valid study visas as of 4 December 2026 will be included in the 21 December evacuation; that all students granted university extensions and valid study visas after 4 December 2026 will be evacuated on the next evacuation; that the State will push for frequent and earlier evacuations for subsequent applicants in order to ensure that not one Gazan student is left behind and to commit to following through on the proper procedures until every single student's case is concluded; and that every single student who has been forced to wait until the very end of this process will not receive less support and consideration than those whose cases were concluded earlier. [90767/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/11/"
       },
       {
         "date": "2026-12-16",
@@ -2365,62 +2421,6 @@
         "heading": "Student Visas",
         "question": "356. Deputy Colm Burke asked the Minister for Justice, Home Affairs and Migration the status of an application for a person (details supplied) in view of the fact that it is almost 12 months since it was first submitted. [88467/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/356/"
-      },
-      {
-        "date": "2026-12-10",
-        "deputy": "Eoghan Kenny",
-        "department": "Education",
-        "heading": "School Admissions",
-        "question": "83. Deputy Eoghan Kenny asked the Minister for Education and Youth if she will consider introducing a centralised school admissions system at post-primary level; and if she will make a statement on the matter. [88300/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/83/"
-      },
-      {
-        "date": "2026-12-10",
-        "deputy": "Eoghan Kenny",
-        "department": "Education",
-        "heading": "School Staff",
-        "question": "2. Deputy Eoghan Kenny asked the Minister for Education and Youth to outline the timeline for the full implementation of the agreements reached with school secretaries and caretakers, including pension entitlements and employment conditions; and if she will make a statement on the matter. [88278/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/2/"
-      },
-      {
-        "date": "2026-12-10",
-        "deputy": "Eoghan Kenny",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "62. Deputy Eoghan Kenny asked the Minister for Education and Youth if she will reverse the decision to increase post-primary school transport fees from €100 to €350 per student for the 2027/2028 school year; and if she will make a statement on the matter. [88280/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/62/"
-      },
-      {
-        "date": "2026-12-10",
-        "deputy": "Ken O'Flynn",
-        "department": "Health",
-        "heading": "Health Services Staff",
-        "question": "435. Deputy Ken O'Flynn asked the Minister for Health the options offered to staff at the South Infirmary Victoria University Hospital, Cork to cover the two week pay gap arising from its move to the HSE pay date in 2027; the reason staff are being offered a repayable advance of their own wages rather than having the transition arranged so no pay is held back; and the number of other voluntary hospitals that have changed or will change their pay dates in 2026 and 2027, in tabular form. [88412/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/435/"
-      },
-      {
-        "date": "2026-12-10",
-        "deputy": "Thomas Gould",
-        "department": "Education",
-        "heading": "School Attendance",
-        "question": "85. Deputy Thomas Gould asked the Minister for Education and Youth whether the school attendance campaign has increased school attendance; and the cost of the campaign to date. [87859/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/85/"
-      },
-      {
-        "date": "2026-12-10",
-        "deputy": "Thomas Gould",
-        "department": "Education",
-        "heading": "Schools Building Projects",
-        "question": "87. Deputy Thomas Gould asked the Minister for Education and Youth for an update on school building in Cork North-Central and particularly schools at phases 2A and 2B. [87861/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-10/87/"
-      },
-      {
-        "date": "2026-12-08",
-        "deputy": "Colm Burke",
-        "department": "Education",
-        "heading": "School Transport",
-        "question": "348. Deputy Colm Burke asked the Minister for Education and Youth the status of a special school transport application for a child (details supplied); and the timeframe for a decision to be reached. [86711/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/348/"
       }
     ]
   },
@@ -2913,6 +2913,30 @@
     "constituency": "Cork South-Central",
     "questions": [
       {
+        "date": "2026-12-17",
+        "deputy": "Pádraig Rice",
+        "department": "Health",
+        "heading": "Departmental Data",
+        "question": "667. Deputy Pádraig Rice asked the Minister for Health the salary paid to student public health nurses; and the rates paid to student nurses in comparable postgraduate courses. [91217/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/667/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Pádraig Rice",
+        "department": "Further and Higher Education",
+        "heading": "Health Services Staff",
+        "question": "722. Deputy Pádraig Rice asked the Minister for Further and Higher Education, Research, Innovation and Science if he plans to increase the number of postgraduate college places in public health nursing. [91235/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/722/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Pádraig Rice",
+        "department": "Further and Higher Education",
+        "heading": "Health Services Staff",
+        "question": "723. Deputy Pádraig Rice asked the Minister for Further and Higher Education, Research, Innovation and Science the number of places in each postgraduate public health nursing course, in each of the years from 2020 to 2025 and to date in 2026, in tabular form; the number of applicants; the number of admissions; and the number of graduates. [91233/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/723/"
+      },
+      {
         "date": "2026-12-16",
         "deputy": "Donnchadh Ó Laoghaire",
         "department": "Health",
@@ -2927,6 +2951,14 @@
         "heading": "Health Services Staff",
         "question": "600. Deputy Donnchadh Ó Laoghaire asked the Minister for Health whether each successful applicant for the chief respiratory physiologist posts at Mercy University Hospital and University Hospital Kerry supplied documentary evidence, before appointment, that they held either a qualification listed in the nationally agreed HSE eligibility criteria for the post, effective from 2014, or an equivalent qualification recognised by the Irish Institute of Clinical Measurement Physiology, IICMP; and if she will identify the specific qualification provision relied upon for each hospital and confirm that the recruiting authority verified the evidence before making the appointment. [90808/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/600/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Donnchadh Ó Laoghaire",
+        "department": "Foreign",
+        "heading": "Humanitarian Access",
+        "question": "12. Deputy Donnchadh Ó Laoghaire asked the Minister for Foreign Affairs and Trade if she is aware that a student (details supplied) who has successfully secured a scholarship to study at Trinity College Dublin and obtained the necessary visa to travel to Ireland, is experiencing significant difficulties in securing safe evacuation from Palestine; and, in light of the ongoing humanitarian crisis and volatile security situation in Gaza, if she will engage with the relevant authorities and direct her officials to take all possible steps to facilitate the student's safe evacuation to Ireland. [90824/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/12/"
       },
       {
         "date": "2026-12-16",
@@ -3359,38 +3391,6 @@
         "heading": "Special Educational Needs",
         "question": "1244. Deputy Pádraig Rice asked the Minister for Education and Youth the number of letters of eligibility for special school placement issued by the NCSE in Cork for the 2026-27 school year, broken down by primary and post-primary age groups. [61612/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1244/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Donnchadh Ó Laoghaire",
-        "department": "Further and Higher Education",
-        "heading": "Apprenticeship Programmes",
-        "question": "4213. Deputy Donnchadh Ó Laoghaire asked the Minister for Further and Higher Education, Research, Innovation and Science the number of non-craft apprentices awaiting off-the-job training with SOLAS, broken down by county; and the number waiting longer than three, six and nine months or over a year. [58522/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/4213/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Donnchadh Ó Laoghaire",
-        "department": "Further and Higher Education",
-        "heading": "Apprenticeship Programmes",
-        "question": "4214. Deputy Donnchadh Ó Laoghaire asked the Minister for Further and Higher Education, Research, Innovation and Science the number of craft apprentices awaiting off-the-job training with SOLAS, broken down by county; and the number waiting longer than three, six and nine months or over a year. [58523/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/4214/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Donnchadh Ó Laoghaire",
-        "department": "Children",
-        "heading": "Childcare Services",
-        "question": "2735. Deputy Donnchadh Ó Laoghaire asked the Minister for Children, Disability and Equality the number of childcare services are currently open in Cork City and/or Cork County; and the number of services that were open in each of the past three years. [58553/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2735/"
-      },
-      {
-        "date": "2026-07-28",
-        "deputy": "Donnchadh Ó Laoghaire",
-        "department": "Children",
-        "heading": "Childcare Services",
-        "question": "2736. Deputy Donnchadh Ó Laoghaire asked the Minister for Children, Disability and Equality the number of childcare places are currently provided in Cork City and/or Cork County; and the number of services that were provided in each of the past three years. [58554/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2736/"
       }
     ]
   },
@@ -4370,6 +4370,22 @@
       {
         "date": "2026-12-17",
         "deputy": "Barry Heneghan",
+        "department": "Children",
+        "heading": "An Garda Síochána",
+        "question": "556. Deputy Barry Heneghan asked the Minister for Children, Disability and Equality if she will examine the financial and operational impact of repeated Garda vetting applications and processing delays on childcare providers; and if she will consider establishing a nationally recognised pool of appropriately vetted relief staff to assist services in maintaining staffing ratios during unexpected staff absences. [90900/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/556/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Barry Heneghan",
+        "department": "Children",
+        "heading": "An Garda Síochána",
+        "question": "558. Deputy Barry Heneghan asked the Minister for Children, Disability and Equality if she will engage with Tusla, Early Childhood Ireland and the Garda National Vetting Bureau to examine the feasibility of a centralised and portable Garda vetting system across registered Early Learning and Care and School-Age Childcare services, while maintaining existing safeguarding standards. [90897/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/558/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Barry Heneghan",
         "department": "Education",
         "heading": "School Accommodation",
         "question": "343. Deputy Barry Heneghan asked the Minister for Education and Youth the current status of the additional school accommodation project at a school (details supplied), which has been ongoing since 2018; the reasons for the delays and lack of engagement with the school since October 2024; if her Department will facilitate a meeting with the school, Fingal County Council and the Land Development Agency to resolve the outstanding parking and drop-off issues; and the expected timeline for progressing the project beyond Stage 1. [90978/26]",
@@ -4390,6 +4406,14 @@
         "heading": "School Accommodation",
         "question": "340. Deputy Denise Mitchell asked the Minister for Education and Youth to provide an update on the status of an additional school accommodation for a school (details supplied); if she will outline the next steps required and a timeline for the project; if she accepts that the enormous growth in population in the area surrounding the school necessitates an urgent increase in the school size and capacity; and if she will make a statement on the matter. [90958/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/340/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Naoise Ó Muirí",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "49. Deputy Naoise Ó Muirí asked the Minister for Children, Disability and Equality to provide an update on the steps being taken to expand childcare capacity and develop new childcare facilities in north Dublin. [90685/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/49/"
       },
       {
         "date": "2026-12-17",
@@ -4822,30 +4846,6 @@
         "heading": "School Patronage",
         "question": "386. Deputy Cian O'Callaghan asked the Minister for Education and Youth further to Parliamentary Question No. 71969/26, the response rate required to issue a school specific report; the reason this style of survey was selected as opposed to school management information systems (details supplied). [80754/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/386/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Denise Mitchell",
-        "department": "Education",
-        "heading": "Departmental Data",
-        "question": "467. Deputy Denise Mitchell asked the Minister for Education and Youth if she will provide a list of all the schools in Dublin which made an application to transfer from single-sex to co-educational in 2026, in tabular form. [81447/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/467/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Denise Mitchell",
-        "department": "Education",
-        "heading": "School Patronage",
-        "question": "466. Deputy Denise Mitchell asked the Minister for Education and Youth if she will provide a list of all the schools in Dublin which made an application to change their patronage in 2026, in tabular form. [81448/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/466/"
-      },
-      {
-        "date": "2026-11-17",
-        "deputy": "Denise Mitchell",
-        "department": "Foreign",
-        "heading": "Visa Applications",
-        "question": "165. Deputy Denise Mitchell asked the Minister for Foreign Affairs and Trade the latest date by which names must be submitted to the relevant authorities for inclusion in the assisted departure (evacuation) from Gaza on 23 November 2026; if the names of students in Gaza with pending visa appeals in Ireland have been submitted; and if she will make a statement on the matter. [80908/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/165/"
       }
     ]
   },
@@ -4855,10 +4855,34 @@
       {
         "date": "2026-12-17",
         "deputy": "James Geoghegan",
+        "department": "Further and Higher Education",
+        "heading": "Adult Education Provision",
+        "question": "730. Deputy James Geoghegan asked the Minister for Further and Higher Education, Research, Innovation and Science to provide an update on the implementation of the Adult Literacy for Life Strategy; the progress made against its objectives; and the funding allocated to its implementation in 2026. [91337/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/730/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "James Geoghegan",
         "department": "Education",
         "heading": "Artificial Intelligence",
         "question": "373. Deputy James Geoghegan asked the Minister for Education and Youth the role Oide is playing in supporting teachers and school leaders in the responsible use of artificial intelligence in teaching and learning; the professional development programmes that are available; and the way in which many teachers have participated in such programmes to date. [91340/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/373/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "James Geoghegan",
+        "department": "Further and Higher Education",
+        "heading": "Artificial Intelligence",
+        "question": "731. Deputy James Geoghegan asked the Minister for Further and Higher Education, Research, Innovation and Science the engagement his Department has undertaken with SOLAS, education and training boards and Skillnet Ireland regarding the development of artificial intelligence-related retraining and upskilling programmes for workers; and the initiatives currently being developed or delivered. [91334/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/731/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "James Geoghegan",
+        "department": "Further and Higher Education",
+        "heading": "Further and Higher Education",
+        "question": "726. Deputy James Geoghegan asked the Minister for Further and Higher Education, Research, Innovation and Science the engagement his Department has had with an organisation (details supplied) to encourage greater participation by women and girls in science, technology, engineering and mathematics, particularly in artificial intelligence; and the funding or other supports that have been provided to the organisation. [91320/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/726/"
       },
       {
         "date": "2026-12-16",
@@ -5307,36 +5331,20 @@
         "heading": "Residential Institutions",
         "question": "529. Deputy Ivana Bacik asked the Minister for Education and Youth her plans to review the application process for supports for survivors of residential institutional abuse; and the way in which such a review will gather the direct input of persons who have experience of using the system as an applicant. [45964/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/529/"
-      },
-      {
-        "date": "2026-06-16",
-        "deputy": "Ivana Bacik",
-        "department": "Education",
-        "heading": "Residential Institutions",
-        "question": "531. Deputy Ivana Bacik asked the Minister for Education and Youth the reason her Department provides retrospective funeral grant funding as part of the support package for survivors of residential institutional abuse, instead of replicating the pre-paid model used by Caranua. [45966/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/531/"
-      },
-      {
-        "date": "2026-06-16",
-        "deputy": "Ivana Bacik",
-        "department": "Education",
-        "heading": "Residential Institutions",
-        "question": "532. Deputy Ivana Bacik asked the Minister for Education and Youth the internal policy regarding the education support grant for survivors of residential institutional abuse; if it is the case that officials are encouraged to grant the minimum payment of €500 to applicants; that there is a higher threshold for disbursing the informal €600 grant; if it is the position that applicants should borrow money to self-fund their education and training before drawing down the grant; her views on the adequacy of the support package; and if she will make a statement on the matter. [45967/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/532/"
-      },
-      {
-        "date": "2026-06-16",
-        "deputy": "James Geoghegan",
-        "department": "Taoiseach",
-        "heading": "Cabinet Committees",
-        "question": "109. Deputy James Geoghegan asked the Taoiseach when the Cabinet Committee on Children and Education will next meet. [43419/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/109/"
       }
     ]
   },
   {
     "constituency": "Dublin Central",
     "questions": [
+      {
+        "date": "2026-12-17",
+        "deputy": "Daniel Ennis",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "50. Deputy Daniel Ennis asked the Minister for Children, Disability and Equality the work she and her Department are undertaking to expand the public provision of childcare. [90433/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/50/"
+      },
       {
         "date": "2026-12-16",
         "deputy": "Marie Sherlock",
@@ -5808,14 +5816,6 @@
         "heading": "Childcare Services",
         "question": "645. Deputy Marie Sherlock asked the Minister for Children, Disability and Equality her plans to review the NCS to facilitate greater flexibility of hours of attendance with no subsequent penalisation of NCS entitlement or provider funding. [47820/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/645/"
-      },
-      {
-        "date": "2026-05-13",
-        "deputy": "Marie Sherlock",
-        "department": "Social",
-        "heading": "Citizens Information Services",
-        "question": "124. Deputy Marie Sherlock asked the Minister for Social Protection if consideration was given to providing information about leaving school from Citizens Information services (details supplied) through ISL videos; and if he will make a statement on the matter. [35768/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-13/124/"
       }
     ]
   },
@@ -6308,6 +6308,14 @@
     "constituency": "Dublin Fingal West",
     "questions": [
       {
+        "date": "2026-12-17",
+        "deputy": "Grace Boland",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "62. Deputy Grace Boland asked the Minister for Children, Disability and Equality the progress that has been made in delivering community childcare facilities in areas experiencing population growth such as north Fingal; and the way in which areas with unmet demand are being identified and prioritised. [90444/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/62/"
+      },
+      {
         "date": "2026-12-16",
         "deputy": "Grace Boland",
         "department": "Education",
@@ -6778,14 +6786,6 @@
         "heading": "School Staff",
         "question": "837. Deputy Robert O'Donoghue asked the Minister for Education and Youth the number of primary schools that have lost a mainstream classroom teacher following the reassessment of pupil enrolments on 30 September 2026; the number that have had their teacher allocations reduced as a result of this reassessment; the average pupil-to-teacher ratio in these classrooms following the loss of a teacher; the number of classrooms now that have 30 or more pupils, 35 or more pupils, and the maximum number of pupils in any one classroom; and whether she is satisfied that these class sizes allow teachers to adequately support pupils, particularly those with needs. [77350/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/837/"
-      },
-      {
-        "date": "2026-10-22",
-        "deputy": "Grace Boland",
-        "department": "Health",
-        "heading": "Mental Health Services",
-        "question": "458. Deputy Grace Boland asked the Minister for Health the measures being taken by her Department and the HSE to ensure mental health supports for young people are accessible at an early stage and do not rely solely on young people seeking help themselves and whether there are plans to expand school-based, community-based and HSE in-reach services for those aged 12 to 19 years. [75110/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/458/"
       }
     ]
   },
@@ -8734,6 +8734,14 @@
     "questions": [
       {
         "date": "2026-12-17",
+        "deputy": "John Lahart",
+        "department": "Further and Higher Education",
+        "heading": "Third Level Costs",
+        "question": "725. Deputy John Lahart asked the Minister for Further and Higher Education, Research, Innovation and Science if he has considered extending eligibility for the Free Fees Initiative, EU fee status and SUSI grants to stamp 4 holders under the temporary protection transition scheme for the 2027-2028 academic year; and if he is aware of concerns among Ukrainian families that transitioning from section 60 temporary protection may affect their eligibility for third-level education supports. [91305/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/725/"
+      },
+      {
+        "date": "2026-12-17",
         "deputy": "Paul Murphy",
         "department": "Enterprise",
         "heading": "Apprenticeship Programmes",
@@ -9203,14 +9211,6 @@
         "heading": "Childcare Services",
         "question": "694. Deputy Paul Murphy asked the Minister for Children, Disability and Equality the assistance that will be provided to affected families affected by the proposed closure of the creche in TUD in Tallaght (details supplied). [72509/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/694/"
-      },
-      {
-        "date": "2026-10-15",
-        "deputy": "Paul Murphy",
-        "department": "Children",
-        "heading": "Childcare Services",
-        "question": "695. Deputy Paul Murphy asked the Minister for Children, Disability and Equality her views on whether the \"cap\" of €550 announced on crèche fees for providers within core funding is not a cap, and parents of children who are on 50-hour contracts will continue to pay significantly more than €550; the number of children are on this top band of hours; and the percentage of all children in crèches in core funding that represents. [72487/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/695/"
       }
     ]
   },
@@ -9703,6 +9703,54 @@
     "constituency": "Dún Laoghaire",
     "questions": [
       {
+        "date": "2026-12-17",
+        "deputy": "Barry Ward",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "75. Deputy Barry Ward asked the Minister for Children, Disability and Equality the position regarding any targeted intervention in areas that are experiencing significant withdrawals from the core funding scheme. [88615/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/75/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Barry Ward",
+        "department": "Children",
+        "heading": "Departmental Schemes",
+        "question": "34. Deputy Barry Ward asked the Minister for Children, Disability and Equality the mechanisms in place to support families that have children in childcare centres that have withdrawn from the core funding scheme; and the related knock on increase in costs. [88617/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/34/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Barry Ward",
+        "department": "Further and Higher Education",
+        "heading": "Third Level Costs",
+        "question": "718. Deputy Barry Ward asked the Minister for Further and Higher Education, Research, Innovation and Science if he will consider amending section 8(3)(b)(ii) of the Student Support Act 2011 in order that part-time postgraduate courses can be approved; and if a timeline can be provided for when the 2027 review of the Act will begin and conclude. [91027/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/718/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Barry Ward",
+        "department": "Further and Higher Education",
+        "heading": "Third Level Costs",
+        "question": "719. Deputy Barry Ward asked the Minister for Further and Higher Education, Research, Innovation and Science if a costing for extending fee support to part-time postgraduate research students who are lone parents or carers will be included in the 2027 cost of education options paper; and the estimated cost for same. [91029/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/719/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Barry Ward",
+        "department": "Further and Higher Education",
+        "heading": "Third Level Costs",
+        "question": "720. Deputy Barry Ward asked the Minister for Further and Higher Education, Research, Innovation and Science the position regarding the review of the Student Support Act 2011; the stakeholders that will be engaged with as part of this process; and if it will allow for submissions or engagement with lone parents, carers and survivors of domestic violence. [91030/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/720/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Cormac Devlin",
+        "department": "Children",
+        "heading": "Early Childhood Care and Education",
+        "question": "553. Deputy Cormac Devlin asked the Minister for Children, Disability and Equality to provide an update on the expected opening date of a facility (details supplied). [90826/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/553/"
+      },
+      {
         "date": "2026-12-16",
         "deputy": "Barry Ward",
         "department": "Education",
@@ -10133,54 +10181,6 @@
         "heading": "Third Level Education",
         "question": "80. Deputy Richard Boyd Barrett asked the Minister for Further and Higher Education, Research, Innovation and Science whether he will take measures to ensure that core funding for the third level sector will be restored to the per-student levels that prevailed in 2008, both sector-wide and for individual institutions, and adjusted for inflation. [84392/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-26/80/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Barry Ward",
-        "department": "Children",
-        "heading": "Childcare Services",
-        "question": "215. Deputy Barry Ward asked the Minister for Children, Disability and Equality if her attention has been drawn to a scheme in the United Kingdom, where childcare fees can be paid pre income tax, that results in an overall reduction in the price parents pay; and if consideration has been given to a similar scheme in Ireland. [83834/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/215/"
-      },
-      {
-        "date": "2026-11-25",
-        "deputy": "Barry Ward",
-        "department": "Finance",
-        "heading": "Departmental Schemes",
-        "question": "66. Deputy Barry Ward asked the Tánaiste and Minister for Finance if his attention has been drawn to a scheme in the United Kingdom, where childcare fees can be paid pre income tax, that results in an overall reduction in the price parents pay; and if consideration has been given to a similar scheme in Ireland. [83833/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/66/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Barry Ward",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "703. Deputy Barry Ward asked the Minister for Children, Disability and Equality if her attention has been drawn to the concern of small childcare providers in relation to the challenges they are facing due to ERO increases; and if any assessment has been carried out as to the viability of these cost increases, particularly for smaller operators. [82713/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/703/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Barry Ward",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "704. Deputy Barry Ward asked the Minister for Children, Disability and Equality if consideration has been given to the impact of ERO increases on childcare providers outside the core funding scheme who are struggling with these costs. [82718/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/704/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Barry Ward",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "705. Deputy Barry Ward asked the Minister for Children, Disability and Equality if consideration has been given in relation to the ECCE rates paid to childcare centres in the context of significant increases in operating costs. [82719/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/705/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Barry Ward",
-        "department": "Children",
-        "heading": "Early Childhood Care and Education",
-        "question": "706. Deputy Barry Ward asked the Minister for Children, Disability and Equality the position regarding measures in place to protect smaller childcare providers, specifically related to cost increases that they cannot absorb in the same way as larger providers. [82720/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/706/"
       }
     ]
   },
@@ -10674,6 +10674,22 @@
     "questions": [
       {
         "date": "2026-12-17",
+        "deputy": "Mairéad Farrell",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "61. Deputy Mairéad Farrell asked the Minister for Children, Disability and Equality to outline the plans she has in place to expand childcare delivery across Galway. [90747/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/61/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Mairéad Farrell",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "70. Deputy Mairéad Farrell asked the Minister for Children, Disability and Equality the supports in place to assist people setting up childcare facilities in Galway. [90750/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/70/"
+      },
+      {
+        "date": "2026-12-17",
         "deputy": "Seán Kyne",
         "department": "Education",
         "heading": "Schools Building Projects",
@@ -11135,22 +11151,6 @@
         "heading": "Schools Building Projects",
         "question": "116. Deputy John Connolly asked the Minister for Education and Youth when she expects to announce the next tranche of school building projects under the National Development Plan, following the first tranche of 105 projects identified for progression to tender and/or construction in 2026 and 2027; whether a date has been set for the release of the next tranche; and if she will make a statement on the matter. [80022/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-11/116/"
-      },
-      {
-        "date": "2026-11-10",
-        "deputy": "John Connolly",
-        "department": "Education",
-        "heading": "State Examinations",
-        "question": "445. Deputy John Connolly asked the Minister for Education and Youth whether her Department has reviewed the implementation and timing of Additional Assessment Components (AACs) within the Leaving Certificate (details supplied); whether an evaluation has been undertaken of the workload and wellbeing impacts on sixth-year students arising from AAC completion alongside oral examinations, practical assessments, coursework and CAO preparations; and if she will make a statement on the matter. [79145/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/445/"
-      },
-      {
-        "date": "2026-11-10",
-        "deputy": "John Connolly",
-        "department": "Education",
-        "heading": "State Examinations",
-        "question": "447. Deputy John Connolly asked the Minister for Education and Youth whether the State Examinations Commission has received representations regarding the timing of Leaving Certificate examinations (details supplied) and additional assessment components from students, parents or representative organisations; the number of such representations received in each of the past three years; and if she will make a statement on the matter. [79147/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/447/"
       }
     ]
   },
@@ -12129,6 +12129,30 @@
     "questions": [
       {
         "date": "2026-12-17",
+        "deputy": "Mark Wall",
+        "department": "Children",
+        "heading": "Early Childhood Care and Education",
+        "question": "29. Deputy Mark Wall asked the Minister for Children, Disability and Equality her views on whether it is acceptable that an organisation (details supplied) does not disclose its membership numbers, despite many similar organisations involved in the early years sector having to do so when engaging with her Department. [90819/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/29/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Mark Wall",
+        "department": "Children",
+        "heading": "Early Childhood Care and Education",
+        "question": "44. Deputy Mark Wall asked the Minister for Children, Disability and Equality to provide an update on her Department’s research and spending to date on the development of a national agency on early years education; and the timeline for the implementation of such agency. [90823/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/44/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Mark Wall",
+        "department": "Children",
+        "heading": "Joint Labour Committees",
+        "question": "51. Deputy Mark Wall asked the Minister for Children, Disability and Equality if she will discuss with the Minister for Enterprise, Tourism and Employment to allow for more employer representatives from the community early years education sector join the Early Years Joint Labour Committee. [90807/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/51/"
+      },
+      {
+        "date": "2026-12-17",
         "deputy": "Seán Ó Fearghaíl",
         "department": "Education",
         "heading": "School Transport",
@@ -12582,30 +12606,6 @@
         "heading": "Special Educational Needs",
         "question": "818. Deputy Seán Ó Fearghaíl asked the Minister for Education and Youth the position regarding the provision of a special class at a school (details supplied); whether this school has sought approval to establish a special class; whether her Department or the NCSE has had any engagement with the school in relation to the establishment of such a class and, if so, the outcome of that engagement; and whether the Department considers it necessary that provision be made for children requiring the support of a special class in this catchment area. [77305/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/818/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Seán Ó Fearghaíl",
-        "department": "Education",
-        "heading": "Special Educational Needs",
-        "question": "819. Deputy Seán Ó Fearghaíl asked the Minister for Education and Youth if a school (details supplied), having regard to its existing enrolment numbers, has the space and capacity to accommodate a special class; whether, in the Department's view, any additional accommodation or an extension to the school building would be required to facilitate the establishment of such a class. [77307/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/819/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Seán Ó Fearghaíl",
-        "department": "Further and Higher Education",
-        "heading": "Third Level Costs",
-        "question": "2366. Deputy Seán Ó Fearghaíl asked the Minister for Further and Higher Education, Research, Innovation and Science If he will review the SUSI grant eligibility criteria in the case of a person (details supplied). [77547/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/2366/"
-      },
-      {
-        "date": "2026-11-03",
-        "deputy": "Shónagh Ní Raghallaigh",
-        "department": "Education",
-        "heading": "Departmental Schemes",
-        "question": "687. Deputy Shónagh Ní Raghallaigh asked the Minister for Education and Youth the date by which she forecasts all schools will have access to individual therapy to support children experiencing emotional difficulties. [75569/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/687/"
       }
     ]
   },
@@ -14060,6 +14060,14 @@
     "constituency": "Longford-Westmeath",
     "questions": [
       {
+        "date": "2026-12-16",
+        "deputy": "Sorca Clarke",
+        "department": "Defence",
+        "heading": "Departmental Data",
+        "question": "61. Deputy Sorca Clarke asked the Minister for Defence the number of females by rank that are currently fully qualified musician conductors within Defence Forces School of Music. [90733/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/61/"
+      },
+      {
         "date": "2026-12-15",
         "deputy": "Micheál Carrigy",
         "department": "Education",
@@ -14530,14 +14538,6 @@
         "heading": "School Staff",
         "question": "1533. Deputy Robert Troy asked the Minister for Education and Youth whether her Department plans to lift the restriction on job-sharing teachers substituting during their non-working days for 2026/2027;• whether a decision has already been made, or is currently being discussed with a union (details supplied);• when teachers can expect a formal announcement;• if her Department is considering refusing the extension; and the justification for preventing qualified and experienced teachers from filling substitute vacancies at a time when schools need them. [63758/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1533/"
-      },
-      {
-        "date": "2026-09-07",
-        "deputy": "Robert Troy",
-        "department": "Education",
-        "heading": "Schools Building Projects",
-        "question": "1156. Deputy Robert Troy asked the Minister for Education and Youth if an emergency works application recently submitted by a school (details supplied) can be prioritised and urgently approved. [59883/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1156/"
       }
     ]
   },
@@ -14559,6 +14559,14 @@
         "heading": "Childcare Services",
         "question": "374. Deputy Erin McGreehan asked the Minister for Children, Disability and Equality the key measures taken to improve employment conditions in the childcare and early learning services during 2026; and her priorities for same in 2027. [90038/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/374/"
+      },
+      {
+        "date": "2026-12-16",
+        "deputy": "Erin McGreehan",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "397. Deputy Erin McGreehan asked the Minister for Children, Disability and Equality for an update on the progress of the pilot phase of introducing staffed local childminding networks; and whether she will make a statement on the matter. [90524/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/397/"
       },
       {
         "date": "2026-12-16",
@@ -15015,20 +15023,20 @@
         "heading": "Research and Development",
         "question": "979. Deputy Erin McGreehan asked the Minister for Further and Higher Education, Research, Innovation and Science to provide an update on recruitment of the five additional talent and innovation attachés announced in May 2026; and the anticipated timetable for their appointment and deployment. [82515/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/979/"
-      },
-      {
-        "date": "2026-11-24",
-        "deputy": "Erin McGreehan",
-        "department": "Further and Higher Education",
-        "heading": "Research and Development",
-        "question": "980. Deputy Erin McGreehan asked the Minister for Further and Higher Education, Research, Innovation and Science the arrangements for coordination between the attaché network, Research Ireland, the Higher Education Authority and Enterprise Ireland to maximise its benefit for Irish institutions and researchers. [82519/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/980/"
       }
     ]
   },
   {
     "constituency": "Mayo",
     "questions": [
+      {
+        "date": "2026-12-17",
+        "deputy": "Keira Keogh",
+        "department": "Children",
+        "heading": "Early Childhood Care and Education",
+        "question": "30. Deputy Keira Keogh asked the Minister for Children, Disability and Equality the actions being taken to increase the affordability and availability of early learning and childcare places in County Mayo; and if she will make a statement on the matter. [90618/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/30/"
+      },
       {
         "date": "2026-12-15",
         "deputy": "Paul Lawless",
@@ -15500,14 +15508,6 @@
         "heading": "Pharmacy Services",
         "question": "744. Deputy Paul Lawless asked the Minister for Health the number of whole-time equivalent pharmacists assigned to paediatric services at Mayo University Hospital; and the number assigned to paediatric services in each Model 3 and Model 4 hospital that provides inpatient paediatric care, in tabular form. [73125/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/744/"
-      },
-      {
-        "date": "2026-10-15",
-        "deputy": "Paul Lawless",
-        "department": "Health",
-        "heading": "Pharmacy Services",
-        "question": "745. Deputy Paul Lawless asked the Minister for Health whether dedicated pharmacy services are provided to surgical wards at Mayo University Hospital; the way in which this compares with other Model 3 and Model 4 hospitals; whether the HSE considers this level of provision adequate; and if she will make a statement on the matter. [73124/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/745/"
       }
     ]
   },
@@ -16488,6 +16488,14 @@
         "date": "2026-12-17",
         "deputy": "John Clendennen",
         "department": "Children",
+        "heading": "Childcare Services",
+        "question": "37. Deputy John Clendennen asked the Minister for Children, Disability and Equality the measures she is taking to address gaps in the availability of early years and school-age childcare places in rural communities; and the way in which the planned expansion of State-supported childcare provision will ensure that smaller towns and villages, including those in County Offaly, are adequately served. [90583/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/37/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "John Clendennen",
+        "department": "Children",
         "heading": "Early Childhood Care and Education",
         "question": "12. Deputy John Clendennen asked the Minister for Children, Disability and Equality her views on whether direct State funding of wages for early years educators, through an agreed professional salary structure, would deliver long-term benefits for the sustainability of the sector, the professional development and retention of educators, and the quality and continuity of care provided to children. [90582/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/12/"
@@ -16955,14 +16963,6 @@
         "heading": "Schools Building Projects",
         "question": "147. Deputy Tony McCormack asked the Minister for Education and Youth the reforms she is introducing to accelerate the delivery of school building projects, particularly where schools have been waiting several years to progress through planning, design and construction. [74728/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/147/"
-      },
-      {
-        "date": "2026-10-21",
-        "deputy": "Carol Nolan",
-        "department": "Education",
-        "heading": "Schools Building Projects",
-        "question": "49. Deputy Carol Nolan asked the Minister for Education and Youth if she will provide an update on the proposed special educational needs extension project at a school in County Offaly (details supplied); whether the project remains approved in principle following the completion of planning permission and Stage 2B submissions; the reason it is now subject to a National Development Plan prioritisation review; and when a decision will be made regarding progression to tender and construction. [74628/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-21/49/"
       }
     ]
   },
@@ -18910,6 +18910,14 @@
     "constituency": "Waterford",
     "questions": [
       {
+        "date": "2026-12-17",
+        "deputy": "Conor D. McGuinness",
+        "department": "Children",
+        "heading": "Childcare Services",
+        "question": "72. Deputy Conor D. McGuinness asked the Minister for Children, Disability and Equality the steps she is taking to encourage childcare provision operators in Waterford to remain in the sector and to increase capacity. [89885/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/72/"
+      },
+      {
         "date": "2026-12-15",
         "deputy": "Conor D. McGuinness",
         "department": "Education",
@@ -19380,14 +19388,6 @@
         "heading": "Hospital Procedures",
         "question": "934. Deputy Conor D. McGuinness asked the Minister for Health the reason appropriate aftercare, such as physiotherapy, was not provided to a patient (details supplied) following surgery for endometriosis at University Hospital Waterford. [74367/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/934/"
-      },
-      {
-        "date": "2026-10-20",
-        "deputy": "Conor D. McGuinness",
-        "department": "Foreign",
-        "heading": "Middle East",
-        "question": "202. Deputy Conor D. McGuinness asked the Minister for Foreign Affairs and Trade to confirm that the evacuation of Gazan students (details supplied) permitted recently to study in Ireland is taking place on 9 November; and if her Department will allow for the Gazan students awaiting visa decisions to be put on the evacuation list prior to their visa decision. [73992/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/202/"
       }
     ]
   },
@@ -20391,6 +20391,14 @@
       {
         "date": "2026-12-17",
         "deputy": "Malcolm Byrne",
+        "department": "Further and Higher Education",
+        "heading": "Departmental Data",
+        "question": "717. Deputy Malcolm Byrne asked the Minister for Further and Higher Education, Research, Innovation and Science the number of data breaches that have been reported by his Department or agencies within the responsibility of his Department to the Data Protection Commission during each of the years 2021, 2022, 2023, 2024, 2025 and to date in 2026. [90912/26]",
+        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/717/"
+      },
+      {
+        "date": "2026-12-17",
+        "deputy": "Malcolm Byrne",
         "department": "Education",
         "heading": "Schools Building Projects",
         "question": "355. Deputy Malcolm Byrne asked the Minister for Education and Youth the regard given to the provision of sporting, recreational and cultural space required in planning the construction of new schools or redevelopment of existing schools. [91073/26]",
@@ -20819,14 +20827,6 @@
         "heading": "Third Level Costs",
         "question": "223. Deputy Malcolm Byrne asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the planned new funding model for students of graduate entry medicine. [71698/26]",
         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/223/"
-      },
-      {
-        "date": "2026-11-04",
-        "deputy": "Malcolm Byrne",
-        "department": "Finance",
-        "heading": "Dental Services",
-        "question": "40. Deputy Malcolm Byrne asked the Tánaiste and Minister for Finance if supports are available to parents/guardians who must undertake private dental assessments for their children as the service is not provided in their school; and if he will consider introducing reliefs for such measures. [78210/26]",
-        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-04/40/"
       }
     ]
   }
